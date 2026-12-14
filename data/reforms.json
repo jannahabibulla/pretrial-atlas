@@ -1,0 +1,281 @@
+[
+  {
+    "state": "CA",
+    "date": "2019-08-01",
+    "title": "Pretrial Pilot Program funded (Budget Act of 2019, Stats. 2019, ch. 23)",
+    "description": "Judicial Council approved and distributed $75 million to 16 pilot court projects for pretrial risk assessment, monitoring and release; pilots ran through FY 2021–22. Month confirmed (August 2019); exact day unconfirmed.",
+    "major": false,
+    "source": {
+      "title": "Report to the Legislature: Pretrial Services Program Year 4, 2026",
+      "url": "https://courts.ca.gov/system/files/legislative-reports/lr-2026-pretrial-release-program-ba2024-ch22.pdf",
+      "author": "Judicial Council of California",
+      "published": "2026-04-24",
+      "page": "p. 8, fn. 20"
+    },
+    "year": 2019,
+    "exactDate": false
+  },
+  {
+    "state": "CA",
+    "date": "2020-04-06",
+    "title": "Statewide emergency $0 bail schedule (Emergency rule 4) adopted",
+    "description": "Judicial Council adopted a COVID-19 emergency bail schedule setting presumptive $0 bail for most misdemeanors and lower-level felonies; the rule was repealed effective June 20, 2020, with many counties continuing local $0 schedules.",
+    "major": false,
+    "source": {
+      "title": "SB 36: Pretrial Pilot Program Aggregated Data Report",
+      "url": "https://courts.ca.gov/system/files/legislative-reports/cjs-2023-sb36-pretrial-pilot-program-aggregate-data-report.pdf",
+      "author": "Judicial Council of California",
+      "published": "2023-07",
+      "page": "p. 5"
+    },
+    "year": 2020,
+    "exactDate": true
+  },
+  {
+    "state": "CA",
+    "date": "2020-11-03",
+    "title": "Proposition 25 rejects SB 10 (2018 law ending money bail)",
+    "description": "Voters rejected the referendum on SB 10, so the law replacing money bail with a risk-based release system never took effect and money bail remained.",
+    "major": false,
+    "source": {
+      "title": "Proposition 25 (November 3, 2020 ballot) analysis",
+      "url": "https://lao.ca.gov/BallotAnalysis/Proposition?number=25&year=2020",
+      "author": "Legislative Analyst's Office",
+      "published": null
+    },
+    "year": 2020,
+    "exactDate": true
+  },
+  {
+    "state": "CA",
+    "date": "2021-03-25",
+    "title": "In re Humphrey (2021) 11 Cal.5th 135 decided",
+    "description": "Unanimous California Supreme Court decision requiring courts to consider an arrested person's financial situation (ability to pay) when setting bail; date is the opinion's filing date.",
+    "major": true,
+    "source": {
+      "title": "In re Kenneth Humphrey on Habeas Corpus, S247278 (opinion)",
+      "url": "https://www.courts.ca.gov/opinions/archive/S247278.PDF",
+      "author": "Supreme Court of California",
+      "published": "2021-03-25"
+    },
+    "year": 2021,
+    "exactDate": true
+  },
+  {
+    "state": "CA",
+    "date": "2021-07-01",
+    "title": "Statewide Pretrial Release Program begins (Budget Act of 2021)",
+    "description": "Ongoing state funding extended pretrial services to all 58 trial courts starting in fiscal year 2021–22. Fiscal-year start used; exact program start date unconfirmed.",
+    "major": false,
+    "source": {
+      "title": "SB 36: Pretrial Pilot Program Aggregated Data Report",
+      "url": "https://courts.ca.gov/system/files/legislative-reports/cjs-2023-sb36-pretrial-pilot-program-aggregate-data-report.pdf",
+      "author": "Judicial Council of California",
+      "published": "2023-07",
+      "page": "p. 4, fn. 4"
+    },
+    "year": 2021,
+    "exactDate": false
+  },
+  {
+    "state": "CO",
+    "date": "2013-01-01",
+    "title": "HB13-1236 bail statute rewrite",
+    "description": "Rewrote the bail statute: presumption of release under the least-restrictive conditions, encouraged actuarial risk assessment, and discouraged financial bonds and bond schedules. Signed May 2013; exact effective date unconfirmed.",
+    "major": false,
+    "source": {
+      "title": "H.B. 2013-1236: Bond Reform Impact Analysis (March 2018)",
+      "url": "https://cdpsdocs.state.co.us/ors/docs/impact/2018-03_ORS-BondReformImpact-HB13-1236.pdf",
+      "author": "Colorado Division of Criminal Justice, Office of Research and Statistics",
+      "published": "2018-03"
+    },
+    "year": 2013,
+    "exactDate": false
+  },
+  {
+    "state": "CO",
+    "date": "2019-04-25",
+    "title": "HB19-1225: no monetary bail for certain low-level offenses",
+    "description": "Bars courts from setting a monetary condition of release for most traffic offenses, petty offenses and lower-level misdemeanors, with exceptions. The legislature's page lists the effective date as 04/25/2019 (Session Laws ch. 132).",
+    "major": true,
+    "source": {
+      "title": "HB19-1225 No Monetary Bail For Certain Low-level Offenses",
+      "url": "https://leg.colorado.gov/bills/HB19-1225",
+      "author": "Colorado General Assembly",
+      "published": null
+    },
+    "year": 2019,
+    "exactDate": true
+  },
+  {
+    "state": "CO",
+    "date": "2022-04-01",
+    "title": "HB21-1280: 48-hour bond hearing requirement takes effect",
+    "description": "Requires a bond-setting hearing within 48 hours of an arrestee's arrival at a jail or holding facility, beginning April 1, 2022, with weekend and holiday bond hearing officers. The act's general effective date was September 7, 2021.",
+    "major": true,
+    "source": {
+      "title": "HB21-1280 Pre-trial Detention Reform",
+      "url": "https://leg.colorado.gov/bills/HB21-1280",
+      "author": "Colorado General Assembly",
+      "published": null
+    },
+    "year": 2022,
+    "exactDate": true
+  },
+  {
+    "state": "CO",
+    "date": "2024-12-17",
+    "title": "Amendment I (HCR24-1002): bail exception for first-degree murder",
+    "description": "Voter-approved constitutional amendment (Nov. 5, 2024) allowing bail to be denied for first-degree murder when proof is evident or presumption is great. Takes effect on the governor's proclamation. The December 17, 2024 date comes from an unofficial annotated constitution and is unconfirmed by an official source.",
+    "major": false,
+    "source": {
+      "title": "HCR24-1002 Constitutional Bail Exception First Degree Murder",
+      "url": "https://leg.colorado.gov/bills/HCR24-1002",
+      "author": "Colorado General Assembly",
+      "published": null
+    },
+    "year": 2024,
+    "exactDate": false
+  },
+  {
+    "state": "IL",
+    "date": "2017-09-18",
+    "title": "Cook County General Order 18.8A (bail hearings and pretrial release) takes effect for felonies",
+    "description": "Cook County Chief Judge's order directing that monetary bail not be oppressive and affirming the presumption of non-monetary release; effective for felonies Sept. 18, 2017 and misdemeanors Jan. 1, 2018. Cook County only.",
+    "major": false,
+    "source": {
+      "title": "Performance Annual Report 2020",
+      "url": "https://www.cookcountyil.gov/sites/g/files/ywwepo161/files/performance_annual_report_2020_final.pdf",
+      "author": "Cook County Government",
+      "published": null,
+      "page": "Chief Judge section, footnote 1"
+    },
+    "year": 2017,
+    "exactDate": true
+  },
+  {
+    "state": "IL",
+    "date": "2023-09-18",
+    "title": "Pretrial Fairness Act (SAFE-T Act, P.A. 101-652 as amended by P.A. 102-1104) takes effect; cash bail abolished",
+    "description": "Monetary bail eliminated statewide; defendants are presumed released, and prosecutors must file a petition and win a hearing to detain. Original Jan. 1, 2023 effective date was stayed until the Illinois Supreme Court upheld the law in Rowe v. Raoul, 2023 IL 129248 (July 18, 2023).",
+    "major": true,
+    "source": {
+      "title": "A new era coming for pretrial practices in Illinois",
+      "url": "https://illinoiscourts.gov/News/1262/A-new-era-coming-for-pretrial-practices-in-Illinois/news-detail",
+      "author": "Administrative Office of the Illinois Courts",
+      "published": "2023-07-26"
+    },
+    "year": 2023,
+    "exactDate": true
+  },
+  {
+    "state": "KY",
+    "date": "2024-01-01",
+    "title": "Pre-Arraignment Release Protocol replaces administrative release",
+    "description": "A Supreme Court Pre-Arraignment Release Protocol replaced the previously authorized administrative release protocols (later amended by Orders 2024-42 and 2025-22).",
+    "major": false,
+    "source": {
+      "title": "Kentucky Supreme Court Order 2025-22",
+      "url": "https://www.kycourts.gov/Courts/Supreme-Court/Supreme%20Court%20Orders/202522.pdf",
+      "author": "Supreme Court of Kentucky",
+      "published": null
+    },
+    "year": 2024,
+    "exactDate": true
+  },
+  {
+    "state": "MD",
+    "date": "2017-07-01",
+    "title": "Court of Appeals Rule 4-216.1 (pretrial release) takes effect",
+    "description": "New Maryland Rule 4-216.1, adopted by the Court of Appeals in February 2017, reduced reliance on cash bail by directing judges and commissioners to (1) release arrestees with conditions other than cash bail or (2) order them held without bond if they pose a threat to public safety. Effective July 1, 2017.",
+    "major": true,
+    "source": {
+      "title": "C00A00 Judiciary: Analysis of the FY 2021 Maryland Executive Budget, 2020",
+      "url": "https://mgaleg.maryland.gov/Pubs/BudgetFiscal/2021fy-budget-docs-operating-C00A00-Judiciary.pdf",
+      "author": "Maryland Department of Legislative Services",
+      "published": null,
+      "page": "p. 11"
+    },
+    "year": 2017,
+    "exactDate": true
+  },
+  {
+    "state": "NJ",
+    "date": "2017-01-01",
+    "title": "Criminal Justice Reform takes effect",
+    "description": "The Criminal Justice Reform Act (P.L.2014, c.31) took effect statewide, replacing reliance on money bail with risk-based release decisions and authorizing preventive detention.",
+    "major": true,
+    "source": {
+      "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2018",
+      "url": "https://www.njcourts.gov/sites/default/files/2018cjrannual.pdf",
+      "author": "New Jersey Judiciary",
+      "published": "2019-04"
+    },
+    "year": 2017,
+    "exactDate": true
+  },
+  {
+    "state": "NY",
+    "date": "2020-01-01",
+    "title": "Bail reform (L.2019, ch. 59, Part JJJ) takes effect",
+    "description": "Eliminated money bail and pretrial detention for most misdemeanors and non-violent felonies, requiring release on recognizance or least-restrictive non-monetary conditions for those charges.",
+    "major": true,
+    "source": {
+      "title": "Senate Bill S1509C, 2019-2020 Regular Session",
+      "url": "https://www.nysenate.gov/legislation/bills/2019/S1509",
+      "author": "New York State Senate",
+      "published": null,
+      "page": "Part JJJ"
+    },
+    "year": 2020,
+    "exactDate": true
+  },
+  {
+    "state": "NY",
+    "date": "2020-07-02",
+    "title": "2020 bail amendments (L.2020, ch. 56, Part UU) take effect",
+    "description": "Expanded the charges and circumstances for which judges may set bail or remand, and required detailed statewide pretrial release data reporting.",
+    "major": false,
+    "source": {
+      "title": "Senate Bill S7506B, 2019-2020 Regular Session",
+      "url": "https://www.nysenate.gov/legislation/bills/2019/S7506",
+      "author": "New York State Senate",
+      "published": null,
+      "page": "Part UU"
+    },
+    "year": 2020,
+    "exactDate": true
+  },
+  {
+    "state": "NY",
+    "date": "2022-05-09",
+    "title": "2022 bail amendments (L.2022, ch. 56, Part UU) take effect",
+    "description": "Amended the securing-order (bail) provisions of the Criminal Procedure Law, including CPL 510.10, expanding the circumstances in which bail may be set and the factors judges may consider (details per bill text).",
+    "major": false,
+    "source": {
+      "title": "Senate Bill S8006C, 2021-2022 Regular Session",
+      "url": "https://www.nysenate.gov/legislation/bills/2021/S8006",
+      "author": "New York State Senate",
+      "published": null,
+      "page": "Part UU, Subparts A-D"
+    },
+    "year": 2022,
+    "exactDate": true
+  },
+  {
+    "state": "NY",
+    "date": "2023-06-02",
+    "title": "2023 bail amendments (L.2023, ch. 56, Part VV, Subpart A) take effect",
+    "description": "Amended CPL 510.10 and related securing-order provisions, widely described as giving judges more discretion when setting bail on qualifying offenses (details per bill text).",
+    "major": false,
+    "source": {
+      "title": "Senate Bill S4006C, 2023-2024 Regular Session",
+      "url": "https://www.nysenate.gov/legislation/bills/2023/S4006",
+      "author": "New York State Senate",
+      "published": null,
+      "page": "Part VV, Subpart A"
+    },
+    "year": 2023,
+    "exactDate": true
+  }
+]

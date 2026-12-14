@@ -1,0 +1,584 @@
+{
+  "code": "CA",
+  "sourceIndexUrl": "https://www.bscc.ca.gov/s_fsojailprofilesurvey/",
+  "notes": "Jail series: BSCC Jail Profile Survey annual ADP, 2014-2021, all values taken from the single Q4 2021 edition (JPS data as of March 7, 2022) for internal consistency; earlier editions differ slightly (e.g., 2020). Non-sentenced = unsentenced, used as the pretrial proxy (it may include some people held on holds). Data are self-reported by counties; BSCC notes some counties report inconsistently or have missing months. 2022-2025 annual statewide figures not recorded: no static BSCC trend PDF after Q4 2021 was found; the BSCC JPS dashboard and trend tables are hosted on Tableau Public, which returned an AWS WAF captcha (skipped, not circumvented); the JPS online query tool gives only monthly county data, and BSCC warns that local calculations differ from its published totals, so no statewide averages were computed. Release-rate series: Judicial Council Pretrial Release/Services Program annual reports, FY 2021-22 through FY 2024-25, using the corrected new-offense-booking rates in the Year 4 report Appendix D. 'Release' includes non-pretrial releases, and FY 2024-25 excludes Los Angeles. Pretrial Pilot Program SB 36 outcome tables (appearance and no-new-charge rates) cover pilot courts only, are pooled over Oct 2019-Dec 2022, and appear as images, so they were not recorded. The Pretrial Pilot Program Final Report URL (courts.ca.gov/documents/Pretrial-Pilot-Program_Final-Report.pdf) returned 404.",
+  "metrics": [
+    {
+      "key": "pretrial_jail_population",
+      "label": "Non-sentenced (unsentenced) county jail population, statewide annual average daily population (BSCC Jail Profile Survey)",
+      "unit": "people",
+      "year": 2014,
+      "value": 50814,
+      "asOf": "2014 (annual average daily population)",
+      "source": {
+        "title": "Jail Profile Survey: Table 1. Statewide Jail Population Trends for 2006 through 2021 (Jail Pop Trends Through Q4 2021)",
+        "url": "https://www.bscc.ca.gov/wp-content/uploads/Jail-Pop-Trends-Through-Q4-2021.pdf",
+        "page": "p. 2, Table 1",
+        "author": "Board of State and Community Corrections (BSCC)",
+        "published": null
+      },
+      "notes": "Table 1 row 2014: total ADP 81,565; Sentenced ADP 30,751; Non-sentenced ADP 50,814 (62% of ADP). JPS data as of March 7, 2022. Non-sentenced = not yet sentenced (pretrial/unsentenced). County self-reported; some counties have missing months."
+    },
+    {
+      "key": "total_jail_population",
+      "label": "Total county jail population, statewide annual average daily population (BSCC Jail Profile Survey)",
+      "unit": "people",
+      "year": 2014,
+      "value": 81565,
+      "asOf": "2014 (annual average daily population)",
+      "source": {
+        "title": "Jail Profile Survey: Table 1. Statewide Jail Population Trends for 2006 through 2021 (Jail Pop Trends Through Q4 2021)",
+        "url": "https://www.bscc.ca.gov/wp-content/uploads/Jail-Pop-Trends-Through-Q4-2021.pdf",
+        "page": "p. 2, Table 1",
+        "author": "Board of State and Community Corrections (BSCC)",
+        "published": null
+      },
+      "notes": "Table 1 row 2014: total ADP 81,565; Sentenced ADP 30,751; Non-sentenced ADP 50,814 (62% of ADP). JPS data as of March 7, 2022. Non-sentenced = not yet sentenced (pretrial/unsentenced). County self-reported; some counties have missing months."
+    },
+    {
+      "key": "pretrial_share_of_jail_population_pct",
+      "label": "Non-sentenced share of statewide county jail ADP, annual (as printed, whole percent)",
+      "unit": "percent",
+      "year": 2014,
+      "value": 62,
+      "asOf": "2014 (annual average daily population)",
+      "source": {
+        "title": "Jail Profile Survey: Table 1. Statewide Jail Population Trends for 2006 through 2021 (Jail Pop Trends Through Q4 2021)",
+        "url": "https://www.bscc.ca.gov/wp-content/uploads/Jail-Pop-Trends-Through-Q4-2021.pdf",
+        "page": "p. 2, Table 1",
+        "author": "Board of State and Community Corrections (BSCC)",
+        "published": null
+      },
+      "notes": "Table 1 row 2014: total ADP 81,565; Sentenced ADP 30,751; Non-sentenced ADP 50,814 (62% of ADP). Percentage as printed by BSCC (rounded to whole percent)."
+    },
+    {
+      "key": "pretrial_jail_population",
+      "label": "Non-sentenced (unsentenced) county jail population, statewide annual average daily population (BSCC Jail Profile Survey)",
+      "unit": "people",
+      "year": 2015,
+      "value": 46374,
+      "asOf": "2015 (annual average daily population)",
+      "source": {
+        "title": "Jail Profile Survey: Table 1. Statewide Jail Population Trends for 2006 through 2021 (Jail Pop Trends Through Q4 2021)",
+        "url": "https://www.bscc.ca.gov/wp-content/uploads/Jail-Pop-Trends-Through-Q4-2021.pdf",
+        "page": "p. 2, Table 1",
+        "author": "Board of State and Community Corrections (BSCC)",
+        "published": null
+      },
+      "notes": "Table 1 row 2015: total ADP 73,714; Sentenced ADP 27,340; Non-sentenced ADP 46,374 (63% of ADP). JPS data as of March 7, 2022. Non-sentenced = not yet sentenced (pretrial/unsentenced). County self-reported; some counties have missing months."
+    },
+    {
+      "key": "total_jail_population",
+      "label": "Total county jail population, statewide annual average daily population (BSCC Jail Profile Survey)",
+      "unit": "people",
+      "year": 2015,
+      "value": 73714,
+      "asOf": "2015 (annual average daily population)",
+      "source": {
+        "title": "Jail Profile Survey: Table 1. Statewide Jail Population Trends for 2006 through 2021 (Jail Pop Trends Through Q4 2021)",
+        "url": "https://www.bscc.ca.gov/wp-content/uploads/Jail-Pop-Trends-Through-Q4-2021.pdf",
+        "page": "p. 2, Table 1",
+        "author": "Board of State and Community Corrections (BSCC)",
+        "published": null
+      },
+      "notes": "Table 1 row 2015: total ADP 73,714; Sentenced ADP 27,340; Non-sentenced ADP 46,374 (63% of ADP). JPS data as of March 7, 2022. Non-sentenced = not yet sentenced (pretrial/unsentenced). County self-reported; some counties have missing months."
+    },
+    {
+      "key": "pretrial_share_of_jail_population_pct",
+      "label": "Non-sentenced share of statewide county jail ADP, annual (as printed, whole percent)",
+      "unit": "percent",
+      "year": 2015,
+      "value": 63,
+      "asOf": "2015 (annual average daily population)",
+      "source": {
+        "title": "Jail Profile Survey: Table 1. Statewide Jail Population Trends for 2006 through 2021 (Jail Pop Trends Through Q4 2021)",
+        "url": "https://www.bscc.ca.gov/wp-content/uploads/Jail-Pop-Trends-Through-Q4-2021.pdf",
+        "page": "p. 2, Table 1",
+        "author": "Board of State and Community Corrections (BSCC)",
+        "published": null
+      },
+      "notes": "Table 1 row 2015: total ADP 73,714; Sentenced ADP 27,340; Non-sentenced ADP 46,374 (63% of ADP). Percentage as printed by BSCC (rounded to whole percent)."
+    },
+    {
+      "key": "pretrial_jail_population",
+      "label": "Non-sentenced (unsentenced) county jail population, statewide annual average daily population (BSCC Jail Profile Survey)",
+      "unit": "people",
+      "year": 2016,
+      "value": 48508,
+      "asOf": "2016 (annual average daily population)",
+      "source": {
+        "title": "Jail Profile Survey: Table 1. Statewide Jail Population Trends for 2006 through 2021 (Jail Pop Trends Through Q4 2021)",
+        "url": "https://www.bscc.ca.gov/wp-content/uploads/Jail-Pop-Trends-Through-Q4-2021.pdf",
+        "page": "p. 2, Table 1",
+        "author": "Board of State and Community Corrections (BSCC)",
+        "published": null
+      },
+      "notes": "Table 1 row 2016: total ADP 74,745; Sentenced ADP 26,236; Non-sentenced ADP 48,508 (65% of ADP). JPS data as of March 7, 2022. Non-sentenced = not yet sentenced (pretrial/unsentenced). County self-reported; some counties have missing months."
+    },
+    {
+      "key": "total_jail_population",
+      "label": "Total county jail population, statewide annual average daily population (BSCC Jail Profile Survey)",
+      "unit": "people",
+      "year": 2016,
+      "value": 74745,
+      "asOf": "2016 (annual average daily population)",
+      "source": {
+        "title": "Jail Profile Survey: Table 1. Statewide Jail Population Trends for 2006 through 2021 (Jail Pop Trends Through Q4 2021)",
+        "url": "https://www.bscc.ca.gov/wp-content/uploads/Jail-Pop-Trends-Through-Q4-2021.pdf",
+        "page": "p. 2, Table 1",
+        "author": "Board of State and Community Corrections (BSCC)",
+        "published": null
+      },
+      "notes": "Table 1 row 2016: total ADP 74,745; Sentenced ADP 26,236; Non-sentenced ADP 48,508 (65% of ADP). JPS data as of March 7, 2022. Non-sentenced = not yet sentenced (pretrial/unsentenced). County self-reported; some counties have missing months."
+    },
+    {
+      "key": "pretrial_share_of_jail_population_pct",
+      "label": "Non-sentenced share of statewide county jail ADP, annual (as printed, whole percent)",
+      "unit": "percent",
+      "year": 2016,
+      "value": 65,
+      "asOf": "2016 (annual average daily population)",
+      "source": {
+        "title": "Jail Profile Survey: Table 1. Statewide Jail Population Trends for 2006 through 2021 (Jail Pop Trends Through Q4 2021)",
+        "url": "https://www.bscc.ca.gov/wp-content/uploads/Jail-Pop-Trends-Through-Q4-2021.pdf",
+        "page": "p. 2, Table 1",
+        "author": "Board of State and Community Corrections (BSCC)",
+        "published": null
+      },
+      "notes": "Table 1 row 2016: total ADP 74,745; Sentenced ADP 26,236; Non-sentenced ADP 48,508 (65% of ADP). Percentage as printed by BSCC (rounded to whole percent)."
+    },
+    {
+      "key": "pretrial_jail_population",
+      "label": "Non-sentenced (unsentenced) county jail population, statewide annual average daily population (BSCC Jail Profile Survey)",
+      "unit": "people",
+      "year": 2017,
+      "value": 48585,
+      "asOf": "2017 (annual average daily population)",
+      "source": {
+        "title": "Jail Profile Survey: Table 1. Statewide Jail Population Trends for 2006 through 2021 (Jail Pop Trends Through Q4 2021)",
+        "url": "https://www.bscc.ca.gov/wp-content/uploads/Jail-Pop-Trends-Through-Q4-2021.pdf",
+        "page": "p. 2, Table 1",
+        "author": "Board of State and Community Corrections (BSCC)",
+        "published": null
+      },
+      "notes": "Table 1 row 2017: total ADP 75,065; Sentenced ADP 26,480; Non-sentenced ADP 48,585 (65% of ADP). JPS data as of March 7, 2022. Non-sentenced = not yet sentenced (pretrial/unsentenced). County self-reported; some counties have missing months."
+    },
+    {
+      "key": "total_jail_population",
+      "label": "Total county jail population, statewide annual average daily population (BSCC Jail Profile Survey)",
+      "unit": "people",
+      "year": 2017,
+      "value": 75065,
+      "asOf": "2017 (annual average daily population)",
+      "source": {
+        "title": "Jail Profile Survey: Table 1. Statewide Jail Population Trends for 2006 through 2021 (Jail Pop Trends Through Q4 2021)",
+        "url": "https://www.bscc.ca.gov/wp-content/uploads/Jail-Pop-Trends-Through-Q4-2021.pdf",
+        "page": "p. 2, Table 1",
+        "author": "Board of State and Community Corrections (BSCC)",
+        "published": null
+      },
+      "notes": "Table 1 row 2017: total ADP 75,065; Sentenced ADP 26,480; Non-sentenced ADP 48,585 (65% of ADP). JPS data as of March 7, 2022. Non-sentenced = not yet sentenced (pretrial/unsentenced). County self-reported; some counties have missing months."
+    },
+    {
+      "key": "pretrial_share_of_jail_population_pct",
+      "label": "Non-sentenced share of statewide county jail ADP, annual (as printed, whole percent)",
+      "unit": "percent",
+      "year": 2017,
+      "value": 65,
+      "asOf": "2017 (annual average daily population)",
+      "source": {
+        "title": "Jail Profile Survey: Table 1. Statewide Jail Population Trends for 2006 through 2021 (Jail Pop Trends Through Q4 2021)",
+        "url": "https://www.bscc.ca.gov/wp-content/uploads/Jail-Pop-Trends-Through-Q4-2021.pdf",
+        "page": "p. 2, Table 1",
+        "author": "Board of State and Community Corrections (BSCC)",
+        "published": null
+      },
+      "notes": "Table 1 row 2017: total ADP 75,065; Sentenced ADP 26,480; Non-sentenced ADP 48,585 (65% of ADP). Percentage as printed by BSCC (rounded to whole percent)."
+    },
+    {
+      "key": "pretrial_jail_population",
+      "label": "Non-sentenced (unsentenced) county jail population, statewide annual average daily population (BSCC Jail Profile Survey)",
+      "unit": "people",
+      "year": 2018,
+      "value": 47550,
+      "asOf": "2018 (annual average daily population)",
+      "source": {
+        "title": "Jail Profile Survey: Table 1. Statewide Jail Population Trends for 2006 through 2021 (Jail Pop Trends Through Q4 2021)",
+        "url": "https://www.bscc.ca.gov/wp-content/uploads/Jail-Pop-Trends-Through-Q4-2021.pdf",
+        "page": "p. 2, Table 1",
+        "author": "Board of State and Community Corrections (BSCC)",
+        "published": null
+      },
+      "notes": "Table 1 row 2018: total ADP 73,060; Sentenced ADP 25,510; Non-sentenced ADP 47,550 (65% of ADP). JPS data as of March 7, 2022. Non-sentenced = not yet sentenced (pretrial/unsentenced). County self-reported; some counties have missing months."
+    },
+    {
+      "key": "total_jail_population",
+      "label": "Total county jail population, statewide annual average daily population (BSCC Jail Profile Survey)",
+      "unit": "people",
+      "year": 2018,
+      "value": 73060,
+      "asOf": "2018 (annual average daily population)",
+      "source": {
+        "title": "Jail Profile Survey: Table 1. Statewide Jail Population Trends for 2006 through 2021 (Jail Pop Trends Through Q4 2021)",
+        "url": "https://www.bscc.ca.gov/wp-content/uploads/Jail-Pop-Trends-Through-Q4-2021.pdf",
+        "page": "p. 2, Table 1",
+        "author": "Board of State and Community Corrections (BSCC)",
+        "published": null
+      },
+      "notes": "Table 1 row 2018: total ADP 73,060; Sentenced ADP 25,510; Non-sentenced ADP 47,550 (65% of ADP). JPS data as of March 7, 2022. Non-sentenced = not yet sentenced (pretrial/unsentenced). County self-reported; some counties have missing months."
+    },
+    {
+      "key": "pretrial_share_of_jail_population_pct",
+      "label": "Non-sentenced share of statewide county jail ADP, annual (as printed, whole percent)",
+      "unit": "percent",
+      "year": 2018,
+      "value": 65,
+      "asOf": "2018 (annual average daily population)",
+      "source": {
+        "title": "Jail Profile Survey: Table 1. Statewide Jail Population Trends for 2006 through 2021 (Jail Pop Trends Through Q4 2021)",
+        "url": "https://www.bscc.ca.gov/wp-content/uploads/Jail-Pop-Trends-Through-Q4-2021.pdf",
+        "page": "p. 2, Table 1",
+        "author": "Board of State and Community Corrections (BSCC)",
+        "published": null
+      },
+      "notes": "Table 1 row 2018: total ADP 73,060; Sentenced ADP 25,510; Non-sentenced ADP 47,550 (65% of ADP). Percentage as printed by BSCC (rounded to whole percent)."
+    },
+    {
+      "key": "pretrial_jail_population",
+      "label": "Non-sentenced (unsentenced) county jail population, statewide annual average daily population (BSCC Jail Profile Survey)",
+      "unit": "people",
+      "year": 2019,
+      "value": 49313,
+      "asOf": "2019 (annual average daily population)",
+      "source": {
+        "title": "Jail Profile Survey: Table 1. Statewide Jail Population Trends for 2006 through 2021 (Jail Pop Trends Through Q4 2021)",
+        "url": "https://www.bscc.ca.gov/wp-content/uploads/Jail-Pop-Trends-Through-Q4-2021.pdf",
+        "page": "p. 2, Table 1",
+        "author": "Board of State and Community Corrections (BSCC)",
+        "published": null
+      },
+      "notes": "Table 1 row 2019: total ADP 73,531; Sentenced ADP 24,217; Non-sentenced ADP 49,313 (67% of ADP). JPS data as of March 7, 2022. Non-sentenced = not yet sentenced (pretrial/unsentenced). County self-reported; some counties have missing months."
+    },
+    {
+      "key": "total_jail_population",
+      "label": "Total county jail population, statewide annual average daily population (BSCC Jail Profile Survey)",
+      "unit": "people",
+      "year": 2019,
+      "value": 73531,
+      "asOf": "2019 (annual average daily population)",
+      "source": {
+        "title": "Jail Profile Survey: Table 1. Statewide Jail Population Trends for 2006 through 2021 (Jail Pop Trends Through Q4 2021)",
+        "url": "https://www.bscc.ca.gov/wp-content/uploads/Jail-Pop-Trends-Through-Q4-2021.pdf",
+        "page": "p. 2, Table 1",
+        "author": "Board of State and Community Corrections (BSCC)",
+        "published": null
+      },
+      "notes": "Table 1 row 2019: total ADP 73,531; Sentenced ADP 24,217; Non-sentenced ADP 49,313 (67% of ADP). JPS data as of March 7, 2022. Non-sentenced = not yet sentenced (pretrial/unsentenced). County self-reported; some counties have missing months."
+    },
+    {
+      "key": "pretrial_share_of_jail_population_pct",
+      "label": "Non-sentenced share of statewide county jail ADP, annual (as printed, whole percent)",
+      "unit": "percent",
+      "year": 2019,
+      "value": 67,
+      "asOf": "2019 (annual average daily population)",
+      "source": {
+        "title": "Jail Profile Survey: Table 1. Statewide Jail Population Trends for 2006 through 2021 (Jail Pop Trends Through Q4 2021)",
+        "url": "https://www.bscc.ca.gov/wp-content/uploads/Jail-Pop-Trends-Through-Q4-2021.pdf",
+        "page": "p. 2, Table 1",
+        "author": "Board of State and Community Corrections (BSCC)",
+        "published": null
+      },
+      "notes": "Table 1 row 2019: total ADP 73,531; Sentenced ADP 24,217; Non-sentenced ADP 49,313 (67% of ADP). Percentage as printed by BSCC (rounded to whole percent)."
+    },
+    {
+      "key": "pretrial_jail_population",
+      "label": "Non-sentenced (unsentenced) county jail population, statewide annual average daily population (BSCC Jail Profile Survey)",
+      "unit": "people",
+      "year": 2020,
+      "value": 43519,
+      "asOf": "2020 (annual average daily population)",
+      "source": {
+        "title": "Jail Profile Survey: Table 1. Statewide Jail Population Trends for 2006 through 2021 (Jail Pop Trends Through Q4 2021)",
+        "url": "https://www.bscc.ca.gov/wp-content/uploads/Jail-Pop-Trends-Through-Q4-2021.pdf",
+        "page": "p. 2, Table 1",
+        "author": "Board of State and Community Corrections (BSCC)",
+        "published": null
+      },
+      "notes": "Table 1 row 2020: total ADP 59,666; Sentenced ADP 16,148; Non-sentenced ADP 43,519 (73% of ADP). JPS data as of March 7, 2022. Non-sentenced = not yet sentenced (pretrial/unsentenced). County self-reported; some counties have missing months. 2020 values revised in this edition; the earlier Q4 2020 edition (JPS data as of March 4, 2021) printed Sentenced 16,131 and Non-sentenced 43,474."
+    },
+    {
+      "key": "total_jail_population",
+      "label": "Total county jail population, statewide annual average daily population (BSCC Jail Profile Survey)",
+      "unit": "people",
+      "year": 2020,
+      "value": 59666,
+      "asOf": "2020 (annual average daily population)",
+      "source": {
+        "title": "Jail Profile Survey: Table 1. Statewide Jail Population Trends for 2006 through 2021 (Jail Pop Trends Through Q4 2021)",
+        "url": "https://www.bscc.ca.gov/wp-content/uploads/Jail-Pop-Trends-Through-Q4-2021.pdf",
+        "page": "p. 2, Table 1",
+        "author": "Board of State and Community Corrections (BSCC)",
+        "published": null
+      },
+      "notes": "Table 1 row 2020: total ADP 59,666; Sentenced ADP 16,148; Non-sentenced ADP 43,519 (73% of ADP). JPS data as of March 7, 2022. Non-sentenced = not yet sentenced (pretrial/unsentenced). County self-reported; some counties have missing months. 2020 values revised in this edition; the earlier Q4 2020 edition (JPS data as of March 4, 2021) printed Sentenced 16,131 and Non-sentenced 43,474."
+    },
+    {
+      "key": "pretrial_share_of_jail_population_pct",
+      "label": "Non-sentenced share of statewide county jail ADP, annual (as printed, whole percent)",
+      "unit": "percent",
+      "year": 2020,
+      "value": 73,
+      "asOf": "2020 (annual average daily population)",
+      "source": {
+        "title": "Jail Profile Survey: Table 1. Statewide Jail Population Trends for 2006 through 2021 (Jail Pop Trends Through Q4 2021)",
+        "url": "https://www.bscc.ca.gov/wp-content/uploads/Jail-Pop-Trends-Through-Q4-2021.pdf",
+        "page": "p. 2, Table 1",
+        "author": "Board of State and Community Corrections (BSCC)",
+        "published": null
+      },
+      "notes": "Table 1 row 2020: total ADP 59,666; Sentenced ADP 16,148; Non-sentenced ADP 43,519 (73% of ADP). Percentage as printed by BSCC (rounded to whole percent). 2020 values revised in this edition; the earlier Q4 2020 edition (JPS data as of March 4, 2021) printed Sentenced 16,131 and Non-sentenced 43,474."
+    },
+    {
+      "key": "pretrial_jail_population",
+      "label": "Non-sentenced (unsentenced) county jail population, statewide annual average daily population (BSCC Jail Profile Survey)",
+      "unit": "people",
+      "year": 2021,
+      "value": 44440,
+      "asOf": "2021 (annual average daily population)",
+      "source": {
+        "title": "Jail Profile Survey: Table 1. Statewide Jail Population Trends for 2006 through 2021 (Jail Pop Trends Through Q4 2021)",
+        "url": "https://www.bscc.ca.gov/wp-content/uploads/Jail-Pop-Trends-Through-Q4-2021.pdf",
+        "page": "p. 2, Table 1",
+        "author": "Board of State and Community Corrections (BSCC)",
+        "published": null
+      },
+      "notes": "Table 1 row 2021: total ADP 58,865; Sentenced ADP 14,607; Non-sentenced ADP 44,440 (75% of ADP). JPS data as of March 7, 2022. Non-sentenced = not yet sentenced (pretrial/unsentenced). County self-reported; some counties have missing months. Caveat: sentenced + non-sentenced (59,047) exceeds the printed total ADP (58,865) in the source; values recorded as printed."
+    },
+    {
+      "key": "total_jail_population",
+      "label": "Total county jail population, statewide annual average daily population (BSCC Jail Profile Survey)",
+      "unit": "people",
+      "year": 2021,
+      "value": 58865,
+      "asOf": "2021 (annual average daily population)",
+      "source": {
+        "title": "Jail Profile Survey: Table 1. Statewide Jail Population Trends for 2006 through 2021 (Jail Pop Trends Through Q4 2021)",
+        "url": "https://www.bscc.ca.gov/wp-content/uploads/Jail-Pop-Trends-Through-Q4-2021.pdf",
+        "page": "p. 2, Table 1",
+        "author": "Board of State and Community Corrections (BSCC)",
+        "published": null
+      },
+      "notes": "Table 1 row 2021: total ADP 58,865; Sentenced ADP 14,607; Non-sentenced ADP 44,440 (75% of ADP). JPS data as of March 7, 2022. Non-sentenced = not yet sentenced (pretrial/unsentenced). County self-reported; some counties have missing months. Caveat: sentenced + non-sentenced (59,047) exceeds the printed total ADP (58,865) in the source; values recorded as printed."
+    },
+    {
+      "key": "pretrial_share_of_jail_population_pct",
+      "label": "Non-sentenced share of statewide county jail ADP, annual (as printed, whole percent)",
+      "unit": "percent",
+      "year": 2021,
+      "value": 75,
+      "asOf": "2021 (annual average daily population)",
+      "source": {
+        "title": "Jail Profile Survey: Table 1. Statewide Jail Population Trends for 2006 through 2021 (Jail Pop Trends Through Q4 2021)",
+        "url": "https://www.bscc.ca.gov/wp-content/uploads/Jail-Pop-Trends-Through-Q4-2021.pdf",
+        "page": "p. 2, Table 1",
+        "author": "Board of State and Community Corrections (BSCC)",
+        "published": null
+      },
+      "notes": "Table 1 row 2021: total ADP 58,865; Sentenced ADP 14,607; Non-sentenced ADP 44,440 (75% of ADP). Percentage as printed by BSCC (rounded to whole percent). Caveat: sentenced + non-sentenced (59,047) exceeds the printed total ADP (58,865) in the source; values recorded as printed."
+    },
+    {
+      "key": "booking_release_rate_pct",
+      "label": "Share of new-offense jail bookings released during the fiscal year (any release type), courts reporting to the Pretrial Release/Services Program",
+      "unit": "percent",
+      "year": 2022,
+      "value": 77,
+      "asOf": "FY 2021–22 (July–June); year = fiscal year end",
+      "source": {
+        "title": "Report to the Legislature: Pretrial Services Program Year 4, 2026",
+        "url": "https://courts.ca.gov/system/files/legislative-reports/lr-2026-pretrial-release-program-ba2024-ch22.pdf",
+        "author": "Judicial Council of California, Criminal Justice Services",
+        "published": "2026-04-24",
+        "page": "p. 27 (PDF p. 33), Appendix D, item 2"
+      },
+      "notes": "Year 1 Report (2023) corrected: new offense bookings 600,560; rate of release 77 percent; new offense releases 461,369; within two days 67 percent (310,978). Release = any release of a new-offense booking during the FY, including bail, cite-and-release, OR, pretrial monitoring, and also non-pretrial outcomes (no charges filed/dismissed, time served, transfers). Not a pretrial release-decision rate; do not compare with court decision-based release rates. These Appendix D figures replace the total-booking-based rates printed in the original Year 1-3 reports. Fiscal-year mapping inferred: Year 3 = July 2023–June 2024 and Year 2 = 2022–23 are stated; Year 1 = FY 2021–22 follows by sequence."
+    },
+    {
+      "key": "releases_within_2_days_pct",
+      "label": "Share of new-offense booking releases occurring within two days of booking (fiscal year)",
+      "unit": "percent",
+      "year": 2022,
+      "value": 67,
+      "asOf": "FY 2021–22 (July–June); year = fiscal year end",
+      "source": {
+        "title": "Report to the Legislature: Pretrial Services Program Year 4, 2026",
+        "url": "https://courts.ca.gov/system/files/legislative-reports/lr-2026-pretrial-release-program-ba2024-ch22.pdf",
+        "author": "Judicial Council of California, Criminal Justice Services",
+        "published": "2026-04-24",
+        "page": "p. 27 (PDF p. 33), Appendix D, item 2"
+      },
+      "notes": "Year 1 Report (2023) corrected: new offense bookings 600,560; rate of release 77 percent; new offense releases 461,369; within two days 67 percent (310,978). Denominator is releases, not bookings."
+    },
+    {
+      "key": "booking_release_rate_pct",
+      "label": "Share of new-offense jail bookings released during the fiscal year (any release type), courts reporting to the Pretrial Release/Services Program",
+      "unit": "percent",
+      "year": 2023,
+      "value": 86,
+      "asOf": "FY 2022–23 (July–June); year = fiscal year end",
+      "source": {
+        "title": "Report to the Legislature: Pretrial Services Program Year 4, 2026",
+        "url": "https://courts.ca.gov/system/files/legislative-reports/lr-2026-pretrial-release-program-ba2024-ch22.pdf",
+        "author": "Judicial Council of California, Criminal Justice Services",
+        "published": "2026-04-24",
+        "page": "p. 27 (PDF p. 33), Appendix D, item 2"
+      },
+      "notes": "Year 2 Report (2024) corrected: new offense bookings 559,395; rate of release 86 percent; new offense releases 482,071; within two days 66 percent (318,936). Release = any release of a new-offense booking during the FY, including bail, cite-and-release, OR, pretrial monitoring, and also non-pretrial outcomes (no charges filed/dismissed, time served, transfers). Not a pretrial release-decision rate; do not compare with court decision-based release rates. These Appendix D figures replace the total-booking-based rates printed in the original Year 1-3 reports."
+    },
+    {
+      "key": "releases_within_2_days_pct",
+      "label": "Share of new-offense booking releases occurring within two days of booking (fiscal year)",
+      "unit": "percent",
+      "year": 2023,
+      "value": 66,
+      "asOf": "FY 2022–23 (July–June); year = fiscal year end",
+      "source": {
+        "title": "Report to the Legislature: Pretrial Services Program Year 4, 2026",
+        "url": "https://courts.ca.gov/system/files/legislative-reports/lr-2026-pretrial-release-program-ba2024-ch22.pdf",
+        "author": "Judicial Council of California, Criminal Justice Services",
+        "published": "2026-04-24",
+        "page": "p. 27 (PDF p. 33), Appendix D, item 2"
+      },
+      "notes": "Year 2 Report (2024) corrected: new offense bookings 559,395; rate of release 86 percent; new offense releases 482,071; within two days 66 percent (318,936). Denominator is releases, not bookings."
+    },
+    {
+      "key": "booking_release_rate_pct",
+      "label": "Share of new-offense jail bookings released during the fiscal year (any release type), courts reporting to the Pretrial Release/Services Program",
+      "unit": "percent",
+      "year": 2024,
+      "value": 81,
+      "asOf": "FY 2023–24 (July–June); year = fiscal year end",
+      "source": {
+        "title": "Report to the Legislature: Pretrial Services Program Year 4, 2026",
+        "url": "https://courts.ca.gov/system/files/legislative-reports/lr-2026-pretrial-release-program-ba2024-ch22.pdf",
+        "author": "Judicial Council of California, Criminal Justice Services",
+        "published": "2026-04-24",
+        "page": "pp. 27–28 (PDF pp. 33–34), Appendix D, item 2"
+      },
+      "notes": "Year 3 Report (2025) corrected: new offense bookings 519,988; rate of release 81 percent; new offense releases 418,587; within two days 66 percent (276,180). Release = any release of a new-offense booking during the FY, including bail, cite-and-release, OR, pretrial monitoring, and also non-pretrial outcomes (no charges filed/dismissed, time served, transfers). Not a pretrial release-decision rate; do not compare with court decision-based release rates. These Appendix D figures replace the total-booking-based rates printed in the original Year 1-3 reports."
+    },
+    {
+      "key": "releases_within_2_days_pct",
+      "label": "Share of new-offense booking releases occurring within two days of booking (fiscal year)",
+      "unit": "percent",
+      "year": 2024,
+      "value": 66,
+      "asOf": "FY 2023–24 (July–June); year = fiscal year end",
+      "source": {
+        "title": "Report to the Legislature: Pretrial Services Program Year 4, 2026",
+        "url": "https://courts.ca.gov/system/files/legislative-reports/lr-2026-pretrial-release-program-ba2024-ch22.pdf",
+        "author": "Judicial Council of California, Criminal Justice Services",
+        "published": "2026-04-24",
+        "page": "pp. 27–28 (PDF pp. 33–34), Appendix D, item 2"
+      },
+      "notes": "Year 3 Report (2025) corrected: new offense bookings 519,988; rate of release 81 percent; new offense releases 418,587; within two days 66 percent (276,180). Denominator is releases, not bookings."
+    },
+    {
+      "key": "booking_release_rate_pct",
+      "label": "Share of new-offense jail bookings released during the fiscal year (any release type), courts reporting to the Pretrial Release/Services Program",
+      "unit": "percent",
+      "year": 2025,
+      "value": 77,
+      "asOf": "FY 2024–25 (July–June); year = fiscal year end",
+      "source": {
+        "title": "Report to the Legislature: Pretrial Services Program Year 4, 2026",
+        "url": "https://courts.ca.gov/system/files/legislative-reports/lr-2026-pretrial-release-program-ba2024-ch22.pdf",
+        "author": "Judicial Council of California, Criminal Justice Services",
+        "published": "2026-04-24",
+        "page": "p. 9 (PDF p. 15), Program Data"
+      },
+      "notes": "'Courts reported 521,564 new offense bookings ... 77 percent (403,339) of which resulted in releases ... more than 66 percent (266,327) took place within two or fewer days of the booking.' Excludes Los Angeles (case management transition, footnote 24). Release = any release of a new-offense booking during the FY, including bail, cite-and-release, OR, pretrial monitoring, and also non-pretrial outcomes (no charges filed/dismissed, time served, transfers). Not a pretrial release-decision rate; do not compare with court decision-based release rates. These Appendix D figures replace the total-booking-based rates printed in the original Year 1-3 reports."
+    },
+    {
+      "key": "releases_within_2_days_pct",
+      "label": "Share of new-offense booking releases occurring within two days of booking (fiscal year)",
+      "unit": "percent",
+      "year": 2025,
+      "value": 66,
+      "asOf": "FY 2024–25 (July–June); year = fiscal year end",
+      "source": {
+        "title": "Report to the Legislature: Pretrial Services Program Year 4, 2026",
+        "url": "https://courts.ca.gov/system/files/legislative-reports/lr-2026-pretrial-release-program-ba2024-ch22.pdf",
+        "author": "Judicial Council of California, Criminal Justice Services",
+        "published": "2026-04-24",
+        "page": "p. 9 (PDF p. 15), Program Data"
+      },
+      "notes": "'Courts reported 521,564 new offense bookings ... 77 percent (403,339) of which resulted in releases ... more than 66 percent (266,327) took place within two or fewer days of the booking.' Excludes Los Angeles (case management transition, footnote 24). Denominator is releases, not bookings."
+    }
+  ],
+  "reforms": [
+    {
+      "date": "2019-08-01",
+      "title": "Pretrial Pilot Program funded (Budget Act of 2019, Stats. 2019, ch. 23)",
+      "description": "Judicial Council approved and distributed $75 million to 16 pilot court projects for pretrial risk assessment, monitoring and release; pilots ran through FY 2021–22. Month confirmed (August 2019); exact day unconfirmed.",
+      "major": false,
+      "source": {
+        "title": "Report to the Legislature: Pretrial Services Program Year 4, 2026",
+        "url": "https://courts.ca.gov/system/files/legislative-reports/lr-2026-pretrial-release-program-ba2024-ch22.pdf",
+        "author": "Judicial Council of California",
+        "published": "2026-04-24",
+        "page": "p. 8, fn. 20"
+      }
+    },
+    {
+      "date": "2020-04-06",
+      "title": "Statewide emergency $0 bail schedule (Emergency rule 4) adopted",
+      "description": "Judicial Council adopted a COVID-19 emergency bail schedule setting presumptive $0 bail for most misdemeanors and lower-level felonies; the rule was repealed effective June 20, 2020, with many counties continuing local $0 schedules.",
+      "major": false,
+      "source": {
+        "title": "SB 36: Pretrial Pilot Program Aggregated Data Report",
+        "url": "https://courts.ca.gov/system/files/legislative-reports/cjs-2023-sb36-pretrial-pilot-program-aggregate-data-report.pdf",
+        "author": "Judicial Council of California",
+        "published": "2023-07",
+        "page": "p. 5"
+      }
+    },
+    {
+      "date": "2020-11-03",
+      "title": "Proposition 25 rejects SB 10 (2018 law ending money bail)",
+      "description": "Voters rejected the referendum on SB 10, so the law replacing money bail with a risk-based release system never took effect and money bail remained.",
+      "major": false,
+      "source": {
+        "title": "Proposition 25 (November 3, 2020 ballot) analysis",
+        "url": "https://lao.ca.gov/BallotAnalysis/Proposition?number=25&year=2020",
+        "author": "Legislative Analyst's Office",
+        "published": null
+      }
+    },
+    {
+      "date": "2021-03-25",
+      "title": "In re Humphrey (2021) 11 Cal.5th 135 decided",
+      "description": "Unanimous California Supreme Court decision requiring courts to consider an arrested person's financial situation (ability to pay) when setting bail; date is the opinion's filing date.",
+      "major": true,
+      "source": {
+        "title": "In re Kenneth Humphrey on Habeas Corpus, S247278 (opinion)",
+        "url": "https://www.courts.ca.gov/opinions/archive/S247278.PDF",
+        "author": "Supreme Court of California",
+        "published": "2021-03-25"
+      }
+    },
+    {
+      "date": "2021-07-01",
+      "title": "Statewide Pretrial Release Program begins (Budget Act of 2021)",
+      "description": "Ongoing state funding extended pretrial services to all 58 trial courts starting in fiscal year 2021–22. Fiscal-year start used; exact program start date unconfirmed.",
+      "major": false,
+      "source": {
+        "title": "SB 36: Pretrial Pilot Program Aggregated Data Report",
+        "url": "https://courts.ca.gov/system/files/legislative-reports/cjs-2023-sb36-pretrial-pilot-program-aggregate-data-report.pdf",
+        "author": "Judicial Council of California",
+        "published": "2023-07",
+        "page": "p. 4, fn. 4"
+      }
+    }
+  ]
+}

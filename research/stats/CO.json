@@ -1,0 +1,201 @@
+{
+  "code": "CO",
+  "sourceIndexUrl": "https://dcj.colorado.gov/dcj-offices/ors/dashb-jcs-jail",
+  "notes": "Statewide jail figures come from county jail counts reported to DCJ/ORS under HB19-1297, which started with the Q1 2020 report. No earlier statewide pretrial jail series was found. The quarterly figures for 2021 onward exist only on DCJ's Jail Data dashboard and its CSV downloads (dcj.colorado.gov), which returned HTTP 403 to automated access, so they were skipped. Guessed URLs for later 'Summary of County Jail Data' PDFs on cdpsdocs.state.co.us returned 404. The September 2020 DCJ summary covers only the first three quarters of 2020. Reporting was incomplete: not every county reported every quarter, and the Sentenced, Unsentenced-Hold and Pretrial categories do not always add up to the total, so the shares do not sum to 100%. DCJ says to 'view with caution'. 'Pretrial' in DCJ's usage means unsentenced with no hold (HB19-1297's 'Unsentenced-Without Hold' category); people held on probation, parole or other-agency holds are counted separately. The DCJ ORS bond-type analyses (2018 HB13-1236 impact report; 'Initial Bond Set CY 2011 to 2018') report bond type by judicial district/county, or as pooled pre/post periods (2011-13 vs 2014-16). They give no statewide annual totals, so no values were taken from them. The statewide pooled figures: PR bonds rose from 12% to 21% of felony cases and from 16% to 27% of misdemeanor/traffic cases, excluding Denver County Court. The Judicial Branch's CRS 16-4-106 pretrial services program reports are county-by-county and are explicitly not comparable across programs. Only Denver rows are recorded here, and they cover supervised released cases only. Denver Sheriff annual reports (2024, 2025) give bookings but no pretrial/sentenced split, so no Denver jail figures were recorded.",
+  "metrics": [
+    {
+      "key": "total_jail_population",
+      "label": "Total county jail population, average daily population over prior 365 days (reporting counties)",
+      "unit": "people",
+      "year": 2019,
+      "value": 12599,
+      "asOf": "Jan 1 - Dec 31, 2019 (365-day average daily population, Q1 2020 report)",
+      "source": {
+        "title": "Summary of County Jail Data Pursuant to House Bill 19-1297 (September 2020)",
+        "url": "https://cdpsdocs.state.co.us/ORS/Docs/Reports/2020_HB19-1297_Jail_Data_Rpt.pdf",
+        "page": "p. 44, 'Average Daily Population Last 365 Days' (Figure 50)",
+        "author": "Colorado Department of Public Safety, Division of Criminal Justice, Office of Research and Statistics",
+        "published": "2020-09"
+      },
+      "notes": "Quote: 'The average daily population dropped by 4% on January 1 to April 1 (12,599 to 12,153)...' Per Table 1 (p. 9), the Q1 report's 365-day period is January 1, 2019 - December 31, 2019. Only counties that reported are included."
+    },
+    {
+      "key": "total_jail_population",
+      "label": "Total county jail population, one-day snapshot on January 1 (reporting counties)",
+      "unit": "people",
+      "year": 2020,
+      "value": 11698,
+      "asOf": "2020-01-01 (snapshot)",
+      "source": {
+        "title": "Summary of County Jail Data Pursuant to House Bill 19-1297 (September 2020)",
+        "url": "https://cdpsdocs.state.co.us/ORS/Docs/Reports/2020_HB19-1297_Jail_Data_Rpt.pdf",
+        "page": "p. 17, 'Number of inmates' (Figure 8); also p. 6, Executive Summary",
+        "author": "Colorado Department of Public Safety, Division of Criminal Justice, Office of Research and Statistics",
+        "published": "2020-09"
+      },
+      "notes": "Quote: 'This number declined by 28% (11,698 to 8,455) from January 1 to April 1 and again by 15% (8,455 to 7,196) from April 1 to July 1.' Only counties that reported are included."
+    },
+    {
+      "key": "total_jail_population",
+      "label": "Total county jail population, one-day snapshot on July 1 (reporting counties)",
+      "unit": "people",
+      "year": 2020,
+      "value": 7196,
+      "asOf": "2020-07-01 (snapshot)",
+      "source": {
+        "title": "Summary of County Jail Data Pursuant to House Bill 19-1297 (September 2020)",
+        "url": "https://cdpsdocs.state.co.us/ORS/Docs/Reports/2020_HB19-1297_Jail_Data_Rpt.pdf",
+        "page": "p. 17, 'Number of inmates' (Figure 8)",
+        "author": "Colorado Department of Public Safety, Division of Criminal Justice, Office of Research and Statistics",
+        "published": "2020-09"
+      },
+      "notes": "Same sentence as the January 1 value ('...8,455 to 7,196 from April 1 to July 1'). This snapshot falls during the COVID-19 pandemic, and the report attributes much of the drop to it."
+    },
+    {
+      "key": "pretrial_share_of_jail_population_pct",
+      "label": "Pretrial (unsentenced, no hold) share of county jail population, January 1 snapshot (reporting counties)",
+      "unit": "percent",
+      "year": 2020,
+      "value": 42,
+      "asOf": "2020-01-01 (snapshot)",
+      "source": {
+        "title": "Summary of County Jail Data Pursuant to House Bill 19-1297 (September 2020)",
+        "url": "https://cdpsdocs.state.co.us/ORS/Docs/Reports/2020_HB19-1297_Jail_Data_Rpt.pdf",
+        "page": "p. 26, 'Pretrial' (Figure 22); also p. 6, Executive Summary",
+        "author": "Colorado Department of Public Safety, Division of Criminal Justice, Office of Research and Statistics",
+        "published": "2020-09"
+      },
+      "notes": "Quote: 'The percent of pretrial inmates increased from 42% on January 1 to 48% on July 1.' Excludes unsentenced people with a hold (20% on Jan 1). Categories do not sum to 100% because of county reporting gaps."
+    },
+    {
+      "key": "pretrial_share_of_jail_population_pct",
+      "label": "Pretrial (unsentenced, no hold) share of county jail population, July 1 snapshot (reporting counties)",
+      "unit": "percent",
+      "year": 2020,
+      "value": 48,
+      "asOf": "2020-07-01 (snapshot)",
+      "source": {
+        "title": "Summary of County Jail Data Pursuant to House Bill 19-1297 (September 2020)",
+        "url": "https://cdpsdocs.state.co.us/ORS/Docs/Reports/2020_HB19-1297_Jail_Data_Rpt.pdf",
+        "page": "p. 26, 'Pretrial' (Figure 22)",
+        "author": "Colorado Department of Public Safety, Division of Criminal Justice, Office of Research and Statistics",
+        "published": "2020-09"
+      },
+      "notes": "Quote: 'The percent of pretrial inmates increased from 42% on January 1 to 48% on July 1.' This snapshot falls during the COVID-19 pandemic. Unsentenced-hold was 29% on July 1 (p. 24)."
+    },
+    {
+      "key": "denver_pretrial_supervision_court_appearance_rate_pct",
+      "label": "Denver: Court appearance rate, closed pretrial supervision cases (Denver pretrial services program, state fiscal year)",
+      "unit": "percent",
+      "year": 2020,
+      "value": 69.7,
+      "asOf": "FY2020 (July 1, 2019 - June 30, 2020)",
+      "source": {
+        "title": "CRS 16-4-106 Pretrial Services Program Reporting: Annual Reporting to State Judicial Department - FY2020 (memo 'Concerning Pretrial Service Program Requirements')",
+        "url": "https://spl.cde.state.co.us/artemis/scserials/sc227internet/sc2272020internet.pdf",
+        "page": "Table, Denver row",
+        "author": "Colorado Judicial Department, Office of the State Court Administrator",
+        "published": "2020-11-01"
+      },
+      "notes": "Denver row: 10,375 assessments; 8,534 supervision cases closed; 5,944 with no FTA; 69.7% court appearance rate. Denominator: closed cases of defendants released and supervised by the program. The program data are self-reported. Copy hosted by the Colorado State Library (state publications depository)."
+    },
+    {
+      "key": "denver_pretrial_supervision_court_appearance_rate_pct",
+      "label": "Denver: Court appearance rate, closed pretrial supervision cases (Denver pretrial services program, state fiscal year)",
+      "unit": "percent",
+      "year": 2024,
+      "value": 75.6,
+      "asOf": "FY2024 (July 1, 2023 - June 30, 2024)",
+      "source": {
+        "title": "Pretrial Services Program Report FY24 (CRS 16-4-106 Pretrial Services Program Reporting: Annual Reporting to State Judicial Department - FY2024)",
+        "url": "https://spl.cde.state.co.us/artemis/scserials/sc227internet/sc2272024internet.pdf",
+        "page": "p. 2, table, Denver row",
+        "author": "Colorado Judicial Department, Office of the State Court Administrator",
+        "published": null
+      },
+      "notes": "Denver row: 6,767 assessments; 7,487 cases closed; 5,659 with no FTA; 75.6%. Caveat: in FY2024 Denver noted that FTA counts 'any supervision event where an FTA occurs and remains active or where the original bond is not reinstated', so the definition may differ from FY2020. Copy hosted by the Colorado State Library."
+    },
+    {
+      "key": "denver_pretrial_supervision_no_new_filing_pct",
+      "label": "Denver: 'Public safety rate' (closed pretrial supervision cases with no new filing), Denver pretrial services program",
+      "unit": "percent",
+      "year": 2020,
+      "value": 92.5,
+      "asOf": "FY2020 (July 1, 2019 - June 30, 2020)",
+      "source": {
+        "title": "CRS 16-4-106 Pretrial Services Program Reporting: Annual Reporting to State Judicial Department - FY2020 (memo 'Concerning Pretrial Service Program Requirements')",
+        "url": "https://spl.cde.state.co.us/artemis/scserials/sc227internet/sc2272020internet.pdf",
+        "page": "Table, Denver row",
+        "author": "Colorado Judicial Department, Office of the State Court Administrator",
+        "published": "2020-11-01"
+      },
+      "notes": "Denver row: 7,897 of 8,534 closed cases with no new filing; 92.5%."
+    },
+    {
+      "key": "denver_pretrial_supervision_no_new_filing_pct",
+      "label": "Denver: 'Public safety rate' (closed pretrial supervision cases with no new filing), Denver pretrial services program",
+      "unit": "percent",
+      "year": 2024,
+      "value": 88.1,
+      "asOf": "FY2024 (July 1, 2023 - June 30, 2024)",
+      "source": {
+        "title": "Pretrial Services Program Report FY24 (CRS 16-4-106 Pretrial Services Program Reporting: Annual Reporting to State Judicial Department - FY2024)",
+        "url": "https://spl.cde.state.co.us/artemis/scserials/sc227internet/sc2272024internet.pdf",
+        "page": "p. 2, table, Denver row",
+        "author": "Colorado Judicial Department, Office of the State Court Administrator",
+        "published": null
+      },
+      "notes": "Denver row: 6,595 of 7,487 closed cases with no new filing; 88.1%."
+    }
+  ],
+  "reforms": [
+    {
+      "date": "2013-01-01",
+      "title": "HB13-1236 bail statute rewrite",
+      "description": "Rewrote the bail statute: presumption of release under the least-restrictive conditions, encouraged actuarial risk assessment, and discouraged financial bonds and bond schedules. Signed May 2013; exact effective date unconfirmed.",
+      "major": false,
+      "source": {
+        "title": "H.B. 2013-1236: Bond Reform Impact Analysis (March 2018)",
+        "url": "https://cdpsdocs.state.co.us/ors/docs/impact/2018-03_ORS-BondReformImpact-HB13-1236.pdf",
+        "author": "Colorado Division of Criminal Justice, Office of Research and Statistics",
+        "published": "2018-03"
+      }
+    },
+    {
+      "date": "2019-04-25",
+      "title": "HB19-1225: no monetary bail for certain low-level offenses",
+      "description": "Bars courts from setting a monetary condition of release for most traffic offenses, petty offenses and lower-level misdemeanors, with exceptions. The legislature's page lists the effective date as 04/25/2019 (Session Laws ch. 132).",
+      "major": true,
+      "source": {
+        "title": "HB19-1225 No Monetary Bail For Certain Low-level Offenses",
+        "url": "https://leg.colorado.gov/bills/HB19-1225",
+        "author": "Colorado General Assembly",
+        "published": null
+      }
+    },
+    {
+      "date": "2022-04-01",
+      "title": "HB21-1280: 48-hour bond hearing requirement takes effect",
+      "description": "Requires a bond-setting hearing within 48 hours of an arrestee's arrival at a jail or holding facility, beginning April 1, 2022, with weekend and holiday bond hearing officers. The act's general effective date was September 7, 2021.",
+      "major": true,
+      "source": {
+        "title": "HB21-1280 Pre-trial Detention Reform",
+        "url": "https://leg.colorado.gov/bills/HB21-1280",
+        "author": "Colorado General Assembly",
+        "published": null
+      }
+    },
+    {
+      "date": "2024-12-17",
+      "title": "Amendment I (HCR24-1002): bail exception for first-degree murder",
+      "description": "Voter-approved constitutional amendment (Nov. 5, 2024) allowing bail to be denied for first-degree murder when proof is evident or presumption is great. Takes effect on the governor's proclamation. The December 17, 2024 date comes from an unofficial annotated constitution and is unconfirmed by an official source.",
+      "major": false,
+      "source": {
+        "title": "HCR24-1002 Constitutional Bail Exception First Degree Murder",
+        "url": "https://leg.colorado.gov/bills/HCR24-1002",
+        "author": "Colorado General Assembly",
+        "published": null
+      }
+    }
+  ]
+}

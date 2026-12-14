@@ -1,0 +1,290 @@
+{
+  "code": "IL",
+  "sourceIndexUrl": "https://www.cookcountyil.gov/service/performance-management",
+  "notes": "No official statewide multi-year jail-population series was found online: IDOC's Jail & Detention Standards Unit collects monthly county jail counts but publishes only blank reporting forms (it forwards data to ICJIA); the only published statewide PFA jail-trend analysis found is a Loyola University Chicago brief (NIJ-hosted), which is academic, not official, so not used. Cook County Sheriff daily population PDFs (cookcountysheriffil.gov) returned HTTP 429 to automated requests and were skipped. Cook County jail ADP series (2017-2025) is assembled from three County documents (FY2018 performance report, FY2021 appropriation bill, 2023 and FY2025 performance reports); overlapping years agree (2018: 6,094; 2022: 5,670; 2023: 5,307). No Cook County performance report for 2024 was published and the 2019-2022 reports omit jail ADP; 2015-2016 not found. Cook ADP is total jail (all statuses), fiscal year ending Nov. 30, excluding electronic monitoring. Detention-petition counts are OSPS-county-only and cover only ~3 months of 2023; statewide counts exist only on interactive dashboards (not used). OSPS 2025 annual report figures (investigations, supervision caseload, FTA-warrant %) intentionally not repeated.",
+  "metrics": [
+    {
+      "key": "cook_total_jail_population",
+      "label": "Cook County: Cook County Jail (CCDOC) average daily population, all custody statuses (fiscal year)",
+      "unit": "people",
+      "year": 2017,
+      "value": 6939,
+      "asOf": "FY2017 (annual average daily population)",
+      "source": {
+        "title": "FY2018 Performance Based Management and Budgeting Annual Report (Cook County Government 2018 Annual Report)",
+        "url": "https://www.cookcountyil.gov/sites/g/files/ywwepo161/files/fy2018_performance_based_management_and_budgeting_annual_report_1.pdf",
+        "page": "PDF p. 36 (printed 'Page 30'), Sheriff metrics table; repeated p. 47",
+        "author": "Cook County Government (Department of Budget and Management Services / Performance Management)",
+        "published": null
+      },
+      "notes": "Row: 'Average Daily Population 6,939 6,000 6,094 6,000' under columns '2017 Actual | 2018 Target | 2018 Actual | 2019 Target'. CCDOC is described by the County as primarily a pretrial detention facility, but this figure is total jail population, not pretrial-only. Year is the Cook County fiscal year as labeled in the report (county fiscal year ends Nov. 30). Excludes Sheriff's electronic monitoring (community corrections)."
+    },
+    {
+      "key": "cook_total_jail_population",
+      "label": "Cook County: Cook County Jail (CCDOC) average daily population, all custody statuses (fiscal year)",
+      "unit": "people",
+      "year": 2018,
+      "value": 6094,
+      "asOf": "FY2018 (annual average daily population)",
+      "source": {
+        "title": "FY2018 Performance Based Management and Budgeting Annual Report (Cook County Government 2018 Annual Report)",
+        "url": "https://www.cookcountyil.gov/sites/g/files/ywwepo161/files/fy2018_performance_based_management_and_budgeting_annual_report_1.pdf",
+        "page": "PDF p. 36 (printed 'Page 30'), Sheriff metrics table",
+        "author": "Cook County Government (Department of Budget and Management Services / Performance Management)",
+        "published": null
+      },
+      "notes": "Row: 'Average Daily Population 6,939 6,000 6,094 6,000' (2018 Actual = 6,094). Same value appears as '2018 Actual' in the FY2021 Appropriation Bill, Vol. 2, p. O-49. CCDOC is described by the County as primarily a pretrial detention facility, but this figure is total jail population, not pretrial-only. Year is the Cook County fiscal year as labeled in the report (county fiscal year ends Nov. 30). Excludes Sheriff's electronic monitoring (community corrections)."
+    },
+    {
+      "key": "cook_total_jail_population",
+      "label": "Cook County: Cook County Jail (CCDOC) average daily population, all custody statuses (fiscal year)",
+      "unit": "people",
+      "year": 2019,
+      "value": 5767,
+      "asOf": "FY2019 (annual average daily population)",
+      "source": {
+        "title": "Cook County Fiscal Year 2021 Annual Appropriation Bill, Volume 2 (Line Item Budget)",
+        "url": "https://www.cookcountyil.gov/sites/g/files/ywwepo161/files/service/volume-ii-department-line-item-budgets-fy21-annual-appropriation.pdf",
+        "page": "PDF p. 677 (p. O-49), 1239 Department of Corrections performance metrics",
+        "author": "Cook County Government",
+        "published": null
+      },
+      "notes": "Row: 'Average Daily Population 6,094 5,767 5,800 5,000 5,000' under columns '2018 Actual | 2019 Actual | 2020 Target | 2020 Projection | 2021 Target'. CCDOC is described by the County as primarily a pretrial detention facility, but this figure is total jail population, not pretrial-only. Year is the Cook County fiscal year as labeled in the report (county fiscal year ends Nov. 30). Excludes Sheriff's electronic monitoring (community corrections)."
+    },
+    {
+      "key": "cook_total_jail_population",
+      "label": "Cook County: Cook County Jail (CCDOC) average daily population, all custody statuses (fiscal year)",
+      "unit": "people",
+      "year": 2020,
+      "value": 5095,
+      "asOf": "FY2020 (annual average daily population)",
+      "source": {
+        "title": "2023 Performance Annual Report",
+        "url": "https://opendocs.cookcountyil.gov/performance/annual-report/2023_Performance_Annual_Report.pdf",
+        "page": "PDF p. 55 (printed p. 53), Department of Corrections",
+        "author": "Cook County Government",
+        "published": null
+      },
+      "notes": "Row: 'Average daily population 5,095 5,676 5,670 5,307 N/A' under columns '2020 Actual | 2021 Actual | 2022 Actual | 2023 Actual | 2024 Target'. CCDOC is described by the County as primarily a pretrial detention facility, but this figure is total jail population, not pretrial-only. Year is the Cook County fiscal year as labeled in the report (county fiscal year ends Nov. 30). Excludes Sheriff's electronic monitoring (community corrections)."
+    },
+    {
+      "key": "cook_total_jail_population",
+      "label": "Cook County: Cook County Jail (CCDOC) average daily population, all custody statuses (fiscal year)",
+      "unit": "people",
+      "year": 2021,
+      "value": 5676,
+      "asOf": "FY2021 (annual average daily population)",
+      "source": {
+        "title": "2023 Performance Annual Report",
+        "url": "https://opendocs.cookcountyil.gov/performance/annual-report/2023_Performance_Annual_Report.pdf",
+        "page": "PDF p. 55 (printed p. 53), Department of Corrections",
+        "author": "Cook County Government",
+        "published": null
+      },
+      "notes": "Row: 'Average daily population 5,095 5,676 5,670 5,307 N/A' (2021 Actual = 5,676). CCDOC is described by the County as primarily a pretrial detention facility, but this figure is total jail population, not pretrial-only. Year is the Cook County fiscal year as labeled in the report (county fiscal year ends Nov. 30). Excludes Sheriff's electronic monitoring (community corrections)."
+    },
+    {
+      "key": "cook_total_jail_population",
+      "label": "Cook County: Cook County Jail (CCDOC) average daily population, all custody statuses (fiscal year)",
+      "unit": "people",
+      "year": 2022,
+      "value": 5670,
+      "asOf": "FY2022 (annual average daily population)",
+      "source": {
+        "title": "Cook County Annual Performance Report, Fiscal Year 2025",
+        "url": "https://opendocs.cookcountyil.gov/performance/annual-report/2025_Annual_Performance_Report_v5.pdf",
+        "page": "p. 125, Department of Corrections metrics table",
+        "author": "Cook County Government",
+        "published": null
+      },
+      "notes": "Row: 'Average daily population 5,670 5,307 4,874 5,686 N/A N/A' under columns '2022 Actual | 2023 Actual | 2024 Actual | 2025 Actual | 2025 Target | 2026 Target'. Same value (5,670) in 2023 Performance Annual Report p. 53. CCDOC is described by the County as primarily a pretrial detention facility, but this figure is total jail population, not pretrial-only. Year is the Cook County fiscal year as labeled in the report (county fiscal year ends Nov. 30). Excludes Sheriff's electronic monitoring (community corrections)."
+    },
+    {
+      "key": "cook_total_jail_population",
+      "label": "Cook County: Cook County Jail (CCDOC) average daily population, all custody statuses (fiscal year)",
+      "unit": "people",
+      "year": 2023,
+      "value": 5307,
+      "asOf": "FY2023 (annual average daily population)",
+      "source": {
+        "title": "Cook County Annual Performance Report, Fiscal Year 2025",
+        "url": "https://opendocs.cookcountyil.gov/performance/annual-report/2025_Annual_Performance_Report_v5.pdf",
+        "page": "p. 125, Department of Corrections metrics table",
+        "author": "Cook County Government",
+        "published": null
+      },
+      "notes": "2023 Actual = 5,307 (same in 2023 Performance Annual Report p. 53). Pretrial Fairness Act took effect Sept. 18, 2023, so FY2023 is mostly pre-PFA. CCDOC is described by the County as primarily a pretrial detention facility, but this figure is total jail population, not pretrial-only. Year is the Cook County fiscal year as labeled in the report (county fiscal year ends Nov. 30). Excludes Sheriff's electronic monitoring (community corrections)."
+    },
+    {
+      "key": "cook_total_jail_population",
+      "label": "Cook County: Cook County Jail (CCDOC) average daily population, all custody statuses (fiscal year)",
+      "unit": "people",
+      "year": 2024,
+      "value": 4874,
+      "asOf": "FY2024 (annual average daily population)",
+      "source": {
+        "title": "Cook County Annual Performance Report, Fiscal Year 2025",
+        "url": "https://opendocs.cookcountyil.gov/performance/annual-report/2025_Annual_Performance_Report_v5.pdf",
+        "page": "p. 125, Department of Corrections metrics table",
+        "author": "Cook County Government",
+        "published": null
+      },
+      "notes": "Row: 'Average daily population 5,670 5,307 4,874 5,686 ...' (2024 Actual = 4,874). First full year under the PFA. CCDOC is described by the County as primarily a pretrial detention facility, but this figure is total jail population, not pretrial-only. Year is the Cook County fiscal year as labeled in the report (county fiscal year ends Nov. 30). Excludes Sheriff's electronic monitoring (community corrections)."
+    },
+    {
+      "key": "cook_total_jail_population",
+      "label": "Cook County: Cook County Jail (CCDOC) average daily population, all custody statuses (fiscal year)",
+      "unit": "people",
+      "year": 2025,
+      "value": 5686,
+      "asOf": "FY2025 (annual average daily population)",
+      "source": {
+        "title": "Cook County Annual Performance Report, Fiscal Year 2025",
+        "url": "https://opendocs.cookcountyil.gov/performance/annual-report/2025_Annual_Performance_Report_v5.pdf",
+        "page": "p. 125, Department of Corrections metrics table",
+        "author": "Cook County Government",
+        "published": null
+      },
+      "notes": "Row: 'Average daily population 5,670 5,307 4,874 5,686 ...' (2025 Actual = 5,686). CCDOC is described by the County as primarily a pretrial detention facility, but this figure is total jail population, not pretrial-only. Year is the Cook County fiscal year as labeled in the report (county fiscal year ends Nov. 30). Excludes Sheriff's electronic monitoring (community corrections)."
+    },
+    {
+      "key": "cook_pretrial_supervision_avg_daily_cases",
+      "label": "Cook County: Average daily active cases on pretrial supervision (Adult Probation Dept., Office of the Chief Judge)",
+      "unit": "cases",
+      "year": 2021,
+      "value": 7708,
+      "asOf": "FY2021 (average daily)",
+      "source": {
+        "title": "2023 Performance Annual Report",
+        "url": "https://opendocs.cookcountyil.gov/performance/annual-report/2023_Performance_Annual_Report.pdf",
+        "page": "PDF p. 59 (printed p. 57), Adult Probation; appendix PDF p. 86 lists it under 'Pretrial Services'",
+        "author": "Cook County Government",
+        "published": null
+      },
+      "notes": "Row: 'Average daily active cases on supervision N/A 7,708 6,789 5,485 N/A' (columns 2020-2023 Actual, 2024 Target); appendix row 'Pretrial Services | Average daily active cases on supervision | 7,708 | 6,789 | 5,485'. Active pretrial supervision cases ordered by Cook County courts and supervised by Cook County Adult Probation (not OSPS; Cook is a non-OSPS county). Fiscal-year average as labeled."
+    },
+    {
+      "key": "cook_pretrial_supervision_avg_daily_cases",
+      "label": "Cook County: Average daily active cases on pretrial supervision (Adult Probation Dept., Office of the Chief Judge)",
+      "unit": "cases",
+      "year": 2022,
+      "value": 6789,
+      "asOf": "FY2022 (average daily)",
+      "source": {
+        "title": "2023 Performance Annual Report",
+        "url": "https://opendocs.cookcountyil.gov/performance/annual-report/2023_Performance_Annual_Report.pdf",
+        "page": "PDF p. 59 (printed p. 57), Adult Probation; appendix PDF p. 86",
+        "author": "Cook County Government",
+        "published": null
+      },
+      "notes": "2022 Actual = 6,789 (appendix: 'Pretrial Services'). Active pretrial supervision cases ordered by Cook County courts and supervised by Cook County Adult Probation (not OSPS; Cook is a non-OSPS county). Fiscal-year average as labeled."
+    },
+    {
+      "key": "cook_pretrial_supervision_avg_daily_cases",
+      "label": "Cook County: Average daily active cases on pretrial supervision (Adult Probation Dept., Office of the Chief Judge)",
+      "unit": "cases",
+      "year": 2023,
+      "value": 5485,
+      "asOf": "FY2023 (average daily)",
+      "source": {
+        "title": "2023 Performance Annual Report",
+        "url": "https://opendocs.cookcountyil.gov/performance/annual-report/2023_Performance_Annual_Report.pdf",
+        "page": "PDF p. 59 (printed p. 57), Adult Probation; appendix PDF p. 86",
+        "author": "Cook County Government",
+        "published": null
+      },
+      "notes": "2023 Actual = 5,485 (appendix: 'Pretrial Services'); same 2023 value in FY2025 report p. 133. Active pretrial supervision cases ordered by Cook County courts and supervised by Cook County Adult Probation (not OSPS; Cook is a non-OSPS county). Fiscal-year average as labeled."
+    },
+    {
+      "key": "cook_pretrial_supervision_avg_daily_cases",
+      "label": "Cook County: Average daily active cases on pretrial supervision (Adult Probation Dept., Office of the Chief Judge)",
+      "unit": "cases",
+      "year": 2024,
+      "value": 5596,
+      "asOf": "FY2024 (average daily)",
+      "source": {
+        "title": "Cook County Annual Performance Report, Fiscal Year 2025",
+        "url": "https://opendocs.cookcountyil.gov/performance/annual-report/2025_Annual_Performance_Report_v5.pdf",
+        "page": "p. 133, Adult Probation Department metrics table",
+        "author": "Cook County Government",
+        "published": null
+      },
+      "notes": "Row: 'Average daily active cases on supervision 5,596' (2024 Actual); the separate row 'Number of cases active on pretrial supervision' also shows 5,596. CAVEAT: in the FY2025 report the row is not explicitly labelled pretrial; its 2023 value (5,485) matches the 2023 report's 'Pretrial Services' row, so treated as the same series. Active pretrial supervision cases ordered by Cook County courts and supervised by Cook County Adult Probation (not OSPS; Cook is a non-OSPS county). Fiscal-year average as labeled."
+    },
+    {
+      "key": "cook_pretrial_supervision_avg_daily_cases",
+      "label": "Cook County: Average daily active cases on pretrial supervision (Adult Probation Dept., Office of the Chief Judge)",
+      "unit": "cases",
+      "year": 2025,
+      "value": 7077,
+      "asOf": "FY2025 (average daily)",
+      "source": {
+        "title": "Cook County Annual Performance Report, Fiscal Year 2025",
+        "url": "https://opendocs.cookcountyil.gov/performance/annual-report/2025_Annual_Performance_Report_v5.pdf",
+        "page": "p. 133, Adult Probation Department metrics table",
+        "author": "Cook County Government",
+        "published": null
+      },
+      "notes": "Row: 'Average daily active cases on supervision 5,485 5,596 7,077 ...' (2025 Actual = 7,077); 'Number of cases active on pretrial supervision' also 7,077. Same caveat as 2024. Active pretrial supervision cases ordered by Cook County courts and supervised by Cook County Adult Probation (not OSPS; Cook is a non-OSPS county). Fiscal-year average as labeled."
+    },
+    {
+      "key": "detention_motions_filed",
+      "label": "OSPS-served counties only (71 of 102; excludes Cook): petitions for pretrial detention filed, cumulative since Sept. 18, 2023",
+      "unit": "motions",
+      "year": 2023,
+      "value": 1496,
+      "asOf": "Cumulative Sept. 18, 2023 to roughly Dec. 2023 (release dated 2023-12-19; no explicit end date)",
+      "source": {
+        "title": "Office of Statewide Pretrial Services releases first sets of data related to pretrial legislation",
+        "url": "https://www.illinoiscourts.gov/News/1309/Office-of-Statewide-Pretrial-Services-releases-first-sets-of-data-related-to-pretrial-legislation/news-detail/",
+        "page": "news release (web page)",
+        "author": "Illinois Supreme Court / Administrative Office of the Illinois Courts",
+        "published": "2023-12-19"
+      },
+      "notes": "Quote: 'There were 1,496 petitions for detention filed in OSPS involved cases filed on or after Sept. 18, with 976 petitions granted, 469 petitions denied and 51 petitions waiting to be heard.' Not statewide; partial year."
+    },
+    {
+      "key": "detention_motions_granted",
+      "label": "OSPS-served counties only (71 of 102; excludes Cook): petitions for pretrial detention granted, cumulative since Sept. 18, 2023",
+      "unit": "motions",
+      "year": 2023,
+      "value": 976,
+      "asOf": "Cumulative Sept. 18, 2023 to roughly Dec. 2023 (release dated 2023-12-19)",
+      "source": {
+        "title": "Office of Statewide Pretrial Services releases first sets of data related to pretrial legislation",
+        "url": "https://www.illinoiscourts.gov/News/1309/Office-of-Statewide-Pretrial-Services-releases-first-sets-of-data-related-to-pretrial-legislation/news-detail/",
+        "page": "news release (web page)",
+        "author": "Illinois Supreme Court / Administrative Office of the Illinois Courts",
+        "published": "2023-12-19"
+      },
+      "notes": "Same sentence as filed count: 976 granted, 469 denied, 51 pending. No grant rate recorded (would be 976/1,445 decided = 67.5% if computed on decided petitions)."
+    }
+  ],
+  "reforms": [
+    {
+      "date": "2017-09-18",
+      "title": "Cook County General Order 18.8A (bail hearings and pretrial release) takes effect for felonies",
+      "description": "Cook County Chief Judge's order directing that monetary bail not be oppressive and affirming the presumption of non-monetary release; effective for felonies Sept. 18, 2017 and misdemeanors Jan. 1, 2018. Cook County only.",
+      "major": false,
+      "source": {
+        "title": "Performance Annual Report 2020",
+        "url": "https://www.cookcountyil.gov/sites/g/files/ywwepo161/files/performance_annual_report_2020_final.pdf",
+        "author": "Cook County Government",
+        "published": null,
+        "page": "Chief Judge section, footnote 1"
+      }
+    },
+    {
+      "date": "2023-09-18",
+      "title": "Pretrial Fairness Act (SAFE-T Act, P.A. 101-652 as amended by P.A. 102-1104) takes effect; cash bail abolished",
+      "description": "Monetary bail eliminated statewide; defendants are presumed released, and prosecutors must file a petition and win a hearing to detain. Original Jan. 1, 2023 effective date was stayed until the Illinois Supreme Court upheld the law in Rowe v. Raoul, 2023 IL 129248 (July 18, 2023).",
+      "major": true,
+      "source": {
+        "title": "A new era coming for pretrial practices in Illinois",
+        "url": "https://illinoiscourts.gov/News/1262/A-new-era-coming-for-pretrial-practices-in-Illinois/news-detail",
+        "author": "Administrative Office of the Illinois Courts",
+        "published": "2023-07-26"
+      }
+    }
+  ]
+}

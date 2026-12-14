@@ -1,26 +1,50 @@
 {
-  "name": "pa-tmp",
+  "name": "pretrial-atlas",
   "version": "0.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "monitor": "tsx --env-file-if-exists=.env.local scripts/monitor.ts",
+    "build:data": "node scripts/build-data.mjs"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
+    "@react-pdf/renderer": "^4.9.2",
+    "cheerio": "^1.2.0",
+    "d3-geo": "^3.1.2",
+    "exceljs": "^4.4.0",
+    "mammoth": "^1.13.1",
+    "marked": "^18.4.1",
     "next": "16.5.1",
+    "papaparse": "^5.7.1",
+    "pdfjs-dist": "^5.7.284",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "react-markdown": "^10.1.0",
+    "recharts": "^3.11.3",
+    "remark-gfm": "^4.0.1",
+    "server-only": "^0.0.1",
+    "topojson-client": "^3.1.0",
+    "us-atlas": "^3.0.1",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
+    "@types/d3-geo": "^3.1.1",
+    "@types/geojson": "^7946.0.16",
     "@types/node": "^20",
+    "@types/papaparse": "^5.5.2",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "@types/topojson-client": "^3.1.5",
+    "@types/topojson-specification": "^1.0.5",
     "eslint": "^10",
     "eslint-config-next": "16.5.1",
     "tailwindcss": "4.3.3",
+    "tsx": "^4.23.15",
     "typescript": "^5"
   }
 }

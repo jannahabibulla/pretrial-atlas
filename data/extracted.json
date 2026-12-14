@@ -1,0 +1,11 @@
+[
+  {
+    "id": "22306d88-dd87-4b75-922b-cf0bdc4bcb1d",
+    "stateCode": "AK",
+    "documentUrl": "https://ajc.alaska.gov/publications/docs/Research/sexual-offenses_2026.pdf",
+    "detectedAt": "2026-12-13T16:00:34.070Z",
+    "status": "failed",
+    "summary": "AI features are turned off because no Claude API key is set up. Everything else on the site still works.",
+    "metrics": []
+  }
+]

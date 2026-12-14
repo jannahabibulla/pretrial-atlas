@@ -1,0 +1,1270 @@
+{
+  "code": "MD",
+  "sourceIndexUrl": "https://mgaleg.maryland.gov/pubs/budgetfiscal/2027fy-budget-docs-operating-C00A00-Judiciary.pdf",
+  "notes": "Maryland Judiciary site (mdcourts.gov and courts.state.md.us) returned HTTP 403 to automated fetches, so the Judiciary's own reports (e.g. 'Impact of Changes to Pretrial Release Rules', Nov 2017) and the Rules Order could not be read; not worked around. Statewide disposition shares (unsecured release / assigned bail / held without bail) are Maryland Judiciary figures as republished by the Department of Legislative Services in its annual Judiciary (C00A00) budget analyses; available only for fiscal 2016-2021 (DLS analyses for FY2024-FY2027 dropped the exhibit). Shares are by Maryland fiscal year (July-June): FY2017 ends June 30, 2017, before Rule 4-216.1 took effect, so FY2016 is the cleanest pre-reform year and FY2018 the first full post-reform year. The FY2023 exhibit printed labels only for 2017 and 2021, so 2021 is taken from it and earlier years from the FY2021/FY2022 analyses. Denominator for the disposition shares is not stated. Baltimore City series come from DPSCS Managing for Results (MFR) tables in the Governor's budget (DBM site); DPSCS runs the Baltimore City jail, so these are city-only. The 'custody of Division of Pretrial Detention' row includes some sentenced individuals and is not explicitly an ADP; it is not comparable with other states' pretrial_jail_population. MFR row labels changed wording in the FY2027 edition ('Offenders under Detention Jurisdiction' -> 'Individuals in the custody of the Division of Pre-trial Detention Services'); overlapping years match across editions. No statewide local-jail pretrial population series was found (county jails are locally run). The Maryland Judiciary press release (Nov 2017) figures quoted in news (e.g. cash-bail holds at commissioner stage 40.2% -> 20.8%) could not be verified from the official site and are not recorded.",
+  "metrics": [
+    {
+      "key": "released_nonmonetary_pct",
+      "label": "Released without money bail (Judiciary 'Unsecured Release'), % of pretrial dispositions, statewide, fiscal year",
+      "unit": "percent",
+      "year": 2016,
+      "value": 49,
+      "asOf": "Fiscal 2016 (Jul 2015-Jun 2016)",
+      "source": {
+        "title": "C00A00 Judiciary - Analysis of the FY 2021 Maryland Executive Budget, 2020",
+        "url": "https://mgaleg.maryland.gov/Pubs/BudgetFiscal/2021fy-budget-docs-operating-C00A00-Judiciary.pdf",
+        "page": "p. 11, Exhibit 6 'Bail Reform: Pretrial Dispositions, Fiscal 2016-2019' (printed data labels; Source: Maryland Judiciary)",
+        "author": "Maryland Department of Legislative Services",
+        "published": null
+      },
+      "notes": "Exhibit 6 data labels, fiscal 2016: Unsecured Release 49%, Assigned Bail 43%, Held without Bail 7%. Statewide pretrial dispositions as reported by the Maryland Judiciary to DLS; denominator not stated (Judiciary's pretrial dispositions, presumably all initial/bail decisions). Fiscal 2017 ends June 30, 2017, i.e. BEFORE Rule 4-216.1 took effect (July 1, 2017); shifts in FY2017 likely reflect practice changes after the Oct 2016 Attorney General advice and the Feb 2017 rule adoption."
+    },
+    {
+      "key": "monetary_bail_set_pct",
+      "label": "Assigned (cash/financial) bail, % of pretrial dispositions, statewide, fiscal year",
+      "unit": "percent",
+      "year": 2016,
+      "value": 43,
+      "asOf": "Fiscal 2016 (Jul 2015-Jun 2016)",
+      "source": {
+        "title": "C00A00 Judiciary - Analysis of the FY 2021 Maryland Executive Budget, 2020",
+        "url": "https://mgaleg.maryland.gov/Pubs/BudgetFiscal/2021fy-budget-docs-operating-C00A00-Judiciary.pdf",
+        "page": "p. 11, Exhibit 6 'Bail Reform: Pretrial Dispositions, Fiscal 2016-2019' (printed data labels; Source: Maryland Judiciary)",
+        "author": "Maryland Department of Legislative Services",
+        "published": null
+      },
+      "notes": "Exhibit 6 data labels, fiscal 2016: Unsecured Release 49%, Assigned Bail 43%, Held without Bail 7%. Statewide pretrial dispositions as reported by the Maryland Judiciary to DLS; denominator not stated (Judiciary's pretrial dispositions, presumably all initial/bail decisions). Fiscal 2017 ends June 30, 2017, i.e. BEFORE Rule 4-216.1 took effect (July 1, 2017); shifts in FY2017 likely reflect practice changes after the Oct 2016 Attorney General advice and the Feb 2017 rule adoption."
+    },
+    {
+      "key": "detained_pct",
+      "label": "Held without bail, % of pretrial dispositions, statewide, fiscal year",
+      "unit": "percent",
+      "year": 2016,
+      "value": 7,
+      "asOf": "Fiscal 2016 (Jul 2015-Jun 2016)",
+      "source": {
+        "title": "C00A00 Judiciary - Analysis of the FY 2021 Maryland Executive Budget, 2020",
+        "url": "https://mgaleg.maryland.gov/Pubs/BudgetFiscal/2021fy-budget-docs-operating-C00A00-Judiciary.pdf",
+        "page": "p. 11, Exhibit 6 'Bail Reform: Pretrial Dispositions, Fiscal 2016-2019' (printed data labels; Source: Maryland Judiciary)",
+        "author": "Maryland Department of Legislative Services",
+        "published": null
+      },
+      "notes": "Exhibit 6 data labels, fiscal 2016: Unsecured Release 49%, Assigned Bail 43%, Held without Bail 7%. Statewide pretrial dispositions as reported by the Maryland Judiciary to DLS; denominator not stated (Judiciary's pretrial dispositions, presumably all initial/bail decisions). Fiscal 2017 ends June 30, 2017, i.e. BEFORE Rule 4-216.1 took effect (July 1, 2017); shifts in FY2017 likely reflect practice changes after the Oct 2016 Attorney General advice and the Feb 2017 rule adoption."
+    },
+    {
+      "key": "released_nonmonetary_pct",
+      "label": "Released without money bail (Judiciary 'Unsecured Release'), % of pretrial dispositions, statewide, fiscal year",
+      "unit": "percent",
+      "year": 2017,
+      "value": 57,
+      "asOf": "Fiscal 2017 (Jul 2016-Jun 2017)",
+      "source": {
+        "title": "C00A00 Judiciary - Analysis of the FY 2021 Maryland Executive Budget, 2020",
+        "url": "https://mgaleg.maryland.gov/Pubs/BudgetFiscal/2021fy-budget-docs-operating-C00A00-Judiciary.pdf",
+        "page": "p. 11, Exhibit 6 'Bail Reform: Pretrial Dispositions, Fiscal 2016-2019' (printed data labels; Source: Maryland Judiciary)",
+        "author": "Maryland Department of Legislative Services",
+        "published": null
+      },
+      "notes": "Exhibit 6 data labels, fiscal 2017: Unsecured Release 57%, Assigned Bail 23%, Held without Bail 19%. Statewide pretrial dispositions as reported by the Maryland Judiciary to DLS; denominator not stated (Judiciary's pretrial dispositions, presumably all initial/bail decisions). Fiscal 2017 ends June 30, 2017, i.e. BEFORE Rule 4-216.1 took effect (July 1, 2017); shifts in FY2017 likely reflect practice changes after the Oct 2016 Attorney General advice and the Feb 2017 rule adoption."
+    },
+    {
+      "key": "monetary_bail_set_pct",
+      "label": "Assigned (cash/financial) bail, % of pretrial dispositions, statewide, fiscal year",
+      "unit": "percent",
+      "year": 2017,
+      "value": 23,
+      "asOf": "Fiscal 2017 (Jul 2016-Jun 2017)",
+      "source": {
+        "title": "C00A00 Judiciary - Analysis of the FY 2021 Maryland Executive Budget, 2020",
+        "url": "https://mgaleg.maryland.gov/Pubs/BudgetFiscal/2021fy-budget-docs-operating-C00A00-Judiciary.pdf",
+        "page": "p. 11, Exhibit 6 'Bail Reform: Pretrial Dispositions, Fiscal 2016-2019' (printed data labels; Source: Maryland Judiciary)",
+        "author": "Maryland Department of Legislative Services",
+        "published": null
+      },
+      "notes": "Exhibit 6 data labels, fiscal 2017: Unsecured Release 57%, Assigned Bail 23%, Held without Bail 19%. Statewide pretrial dispositions as reported by the Maryland Judiciary to DLS; denominator not stated (Judiciary's pretrial dispositions, presumably all initial/bail decisions). Fiscal 2017 ends June 30, 2017, i.e. BEFORE Rule 4-216.1 took effect (July 1, 2017); shifts in FY2017 likely reflect practice changes after the Oct 2016 Attorney General advice and the Feb 2017 rule adoption."
+    },
+    {
+      "key": "detained_pct",
+      "label": "Held without bail, % of pretrial dispositions, statewide, fiscal year",
+      "unit": "percent",
+      "year": 2017,
+      "value": 19,
+      "asOf": "Fiscal 2017 (Jul 2016-Jun 2017)",
+      "source": {
+        "title": "C00A00 Judiciary - Analysis of the FY 2021 Maryland Executive Budget, 2020",
+        "url": "https://mgaleg.maryland.gov/Pubs/BudgetFiscal/2021fy-budget-docs-operating-C00A00-Judiciary.pdf",
+        "page": "p. 11, Exhibit 6 'Bail Reform: Pretrial Dispositions, Fiscal 2016-2019' (printed data labels; Source: Maryland Judiciary)",
+        "author": "Maryland Department of Legislative Services",
+        "published": null
+      },
+      "notes": "Exhibit 6 data labels, fiscal 2017: Unsecured Release 57%, Assigned Bail 23%, Held without Bail 19%. Statewide pretrial dispositions as reported by the Maryland Judiciary to DLS; denominator not stated (Judiciary's pretrial dispositions, presumably all initial/bail decisions). Fiscal 2017 ends June 30, 2017, i.e. BEFORE Rule 4-216.1 took effect (July 1, 2017); shifts in FY2017 likely reflect practice changes after the Oct 2016 Attorney General advice and the Feb 2017 rule adoption."
+    },
+    {
+      "key": "released_nonmonetary_pct",
+      "label": "Released without money bail (Judiciary 'Unsecured Release'), % of pretrial dispositions, statewide, fiscal year",
+      "unit": "percent",
+      "year": 2018,
+      "value": 57,
+      "asOf": "Fiscal 2018 (Jul 2017-Jun 2018)",
+      "source": {
+        "title": "C00A00 Judiciary - Analysis of the FY 2021 Maryland Executive Budget, 2020",
+        "url": "https://mgaleg.maryland.gov/Pubs/BudgetFiscal/2021fy-budget-docs-operating-C00A00-Judiciary.pdf",
+        "page": "p. 11, Exhibit 6 'Bail Reform: Pretrial Dispositions, Fiscal 2016-2019' (printed data labels; Source: Maryland Judiciary)",
+        "author": "Maryland Department of Legislative Services",
+        "published": null
+      },
+      "notes": "Exhibit 6 data labels, fiscal 2018: Unsecured Release 57%, Assigned Bail 18%, Held without Bail 23%. Statewide pretrial dispositions as reported by the Maryland Judiciary to DLS; denominator not stated (Judiciary's pretrial dispositions, presumably all initial/bail decisions). Fiscal 2017 ends June 30, 2017, i.e. BEFORE Rule 4-216.1 took effect (July 1, 2017); shifts in FY2017 likely reflect practice changes after the Oct 2016 Attorney General advice and the Feb 2017 rule adoption."
+    },
+    {
+      "key": "monetary_bail_set_pct",
+      "label": "Assigned (cash/financial) bail, % of pretrial dispositions, statewide, fiscal year",
+      "unit": "percent",
+      "year": 2018,
+      "value": 18,
+      "asOf": "Fiscal 2018 (Jul 2017-Jun 2018)",
+      "source": {
+        "title": "C00A00 Judiciary - Analysis of the FY 2021 Maryland Executive Budget, 2020",
+        "url": "https://mgaleg.maryland.gov/Pubs/BudgetFiscal/2021fy-budget-docs-operating-C00A00-Judiciary.pdf",
+        "page": "p. 11, Exhibit 6 'Bail Reform: Pretrial Dispositions, Fiscal 2016-2019' (printed data labels; Source: Maryland Judiciary)",
+        "author": "Maryland Department of Legislative Services",
+        "published": null
+      },
+      "notes": "Exhibit 6 data labels, fiscal 2018: Unsecured Release 57%, Assigned Bail 18%, Held without Bail 23%. Statewide pretrial dispositions as reported by the Maryland Judiciary to DLS; denominator not stated (Judiciary's pretrial dispositions, presumably all initial/bail decisions). Fiscal 2017 ends June 30, 2017, i.e. BEFORE Rule 4-216.1 took effect (July 1, 2017); shifts in FY2017 likely reflect practice changes after the Oct 2016 Attorney General advice and the Feb 2017 rule adoption."
+    },
+    {
+      "key": "detained_pct",
+      "label": "Held without bail, % of pretrial dispositions, statewide, fiscal year",
+      "unit": "percent",
+      "year": 2018,
+      "value": 23,
+      "asOf": "Fiscal 2018 (Jul 2017-Jun 2018)",
+      "source": {
+        "title": "C00A00 Judiciary - Analysis of the FY 2021 Maryland Executive Budget, 2020",
+        "url": "https://mgaleg.maryland.gov/Pubs/BudgetFiscal/2021fy-budget-docs-operating-C00A00-Judiciary.pdf",
+        "page": "p. 11, Exhibit 6 'Bail Reform: Pretrial Dispositions, Fiscal 2016-2019' (printed data labels; Source: Maryland Judiciary)",
+        "author": "Maryland Department of Legislative Services",
+        "published": null
+      },
+      "notes": "Exhibit 6 data labels, fiscal 2018: Unsecured Release 57%, Assigned Bail 18%, Held without Bail 23%. Statewide pretrial dispositions as reported by the Maryland Judiciary to DLS; denominator not stated (Judiciary's pretrial dispositions, presumably all initial/bail decisions). Fiscal 2017 ends June 30, 2017, i.e. BEFORE Rule 4-216.1 took effect (July 1, 2017); shifts in FY2017 likely reflect practice changes after the Oct 2016 Attorney General advice and the Feb 2017 rule adoption."
+    },
+    {
+      "key": "released_nonmonetary_pct",
+      "label": "Released without money bail (Judiciary 'Unsecured Release'), % of pretrial dispositions, statewide, fiscal year",
+      "unit": "percent",
+      "year": 2019,
+      "value": 58,
+      "asOf": "Fiscal 2019 (Jul 2018-Jun 2019)",
+      "source": {
+        "title": "C00A00 Judiciary - Analysis of the FY 2021 Maryland Executive Budget, 2020",
+        "url": "https://mgaleg.maryland.gov/Pubs/BudgetFiscal/2021fy-budget-docs-operating-C00A00-Judiciary.pdf",
+        "page": "p. 11, Exhibit 6 'Bail Reform: Pretrial Dispositions, Fiscal 2016-2019' (printed data labels; Source: Maryland Judiciary)",
+        "author": "Maryland Department of Legislative Services",
+        "published": null
+      },
+      "notes": "Exhibit 6 data labels, fiscal 2019: Unsecured Release 58%, Assigned Bail 16%, Held without Bail 24%. Statewide pretrial dispositions as reported by the Maryland Judiciary to DLS; denominator not stated (Judiciary's pretrial dispositions, presumably all initial/bail decisions). Fiscal 2017 ends June 30, 2017, i.e. BEFORE Rule 4-216.1 took effect (July 1, 2017); shifts in FY2017 likely reflect practice changes after the Oct 2016 Attorney General advice and the Feb 2017 rule adoption."
+    },
+    {
+      "key": "monetary_bail_set_pct",
+      "label": "Assigned (cash/financial) bail, % of pretrial dispositions, statewide, fiscal year",
+      "unit": "percent",
+      "year": 2019,
+      "value": 16,
+      "asOf": "Fiscal 2019 (Jul 2018-Jun 2019)",
+      "source": {
+        "title": "C00A00 Judiciary - Analysis of the FY 2021 Maryland Executive Budget, 2020",
+        "url": "https://mgaleg.maryland.gov/Pubs/BudgetFiscal/2021fy-budget-docs-operating-C00A00-Judiciary.pdf",
+        "page": "p. 11, Exhibit 6 'Bail Reform: Pretrial Dispositions, Fiscal 2016-2019' (printed data labels; Source: Maryland Judiciary)",
+        "author": "Maryland Department of Legislative Services",
+        "published": null
+      },
+      "notes": "Exhibit 6 data labels, fiscal 2019: Unsecured Release 58%, Assigned Bail 16%, Held without Bail 24%. Statewide pretrial dispositions as reported by the Maryland Judiciary to DLS; denominator not stated (Judiciary's pretrial dispositions, presumably all initial/bail decisions). Fiscal 2017 ends June 30, 2017, i.e. BEFORE Rule 4-216.1 took effect (July 1, 2017); shifts in FY2017 likely reflect practice changes after the Oct 2016 Attorney General advice and the Feb 2017 rule adoption."
+    },
+    {
+      "key": "detained_pct",
+      "label": "Held without bail, % of pretrial dispositions, statewide, fiscal year",
+      "unit": "percent",
+      "year": 2019,
+      "value": 24,
+      "asOf": "Fiscal 2019 (Jul 2018-Jun 2019)",
+      "source": {
+        "title": "C00A00 Judiciary - Analysis of the FY 2021 Maryland Executive Budget, 2020",
+        "url": "https://mgaleg.maryland.gov/Pubs/BudgetFiscal/2021fy-budget-docs-operating-C00A00-Judiciary.pdf",
+        "page": "p. 11, Exhibit 6 'Bail Reform: Pretrial Dispositions, Fiscal 2016-2019' (printed data labels; Source: Maryland Judiciary)",
+        "author": "Maryland Department of Legislative Services",
+        "published": null
+      },
+      "notes": "Exhibit 6 data labels, fiscal 2019: Unsecured Release 58%, Assigned Bail 16%, Held without Bail 24%. Statewide pretrial dispositions as reported by the Maryland Judiciary to DLS; denominator not stated (Judiciary's pretrial dispositions, presumably all initial/bail decisions). Fiscal 2017 ends June 30, 2017, i.e. BEFORE Rule 4-216.1 took effect (July 1, 2017); shifts in FY2017 likely reflect practice changes after the Oct 2016 Attorney General advice and the Feb 2017 rule adoption."
+    },
+    {
+      "key": "released_nonmonetary_pct",
+      "label": "Released without money bail (Judiciary 'Unsecured Release'), % of pretrial dispositions, statewide, fiscal year",
+      "unit": "percent",
+      "year": 2020,
+      "value": 56,
+      "asOf": "Fiscal 2020 (Jul 2019-Jun 2020)",
+      "source": {
+        "title": "C00A00 Judiciary - Analysis of the FY 2022 Maryland Executive Budget, 2021",
+        "url": "https://mgaleg.maryland.gov/pubs/budgetfiscal/2022fy-budget-docs-operating-C00A00-Judiciary.pdf",
+        "page": "p. 9, Exhibit 6 'Bail Reform: Pretrial Dispositions, Fiscal 2016-2020' (printed data labels; Source: Maryland Judiciary)",
+        "author": "Maryland Department of Legislative Services",
+        "published": null
+      },
+      "notes": "Exhibit 6 data labels, fiscal 2020: Unsecured Release 56%, Assigned Bail 14%, Held without Bail 29%. Text: 'released without bail (unsecured release) has increased from 49% to 56% ... cash bail ... from 43% to 14% ... held without bail ... from 7% to 29%.' Statewide pretrial dispositions as reported by the Maryland Judiciary to DLS; denominator not stated (Judiciary's pretrial dispositions, presumably all initial/bail decisions). Fiscal 2017 ends June 30, 2017, i.e. BEFORE Rule 4-216.1 took effect (July 1, 2017); shifts in FY2017 likely reflect practice changes after the Oct 2016 Attorney General advice and the Feb 2017 rule adoption."
+    },
+    {
+      "key": "monetary_bail_set_pct",
+      "label": "Assigned (cash/financial) bail, % of pretrial dispositions, statewide, fiscal year",
+      "unit": "percent",
+      "year": 2020,
+      "value": 14,
+      "asOf": "Fiscal 2020 (Jul 2019-Jun 2020)",
+      "source": {
+        "title": "C00A00 Judiciary - Analysis of the FY 2022 Maryland Executive Budget, 2021",
+        "url": "https://mgaleg.maryland.gov/pubs/budgetfiscal/2022fy-budget-docs-operating-C00A00-Judiciary.pdf",
+        "page": "p. 9, Exhibit 6 'Bail Reform: Pretrial Dispositions, Fiscal 2016-2020' (printed data labels; Source: Maryland Judiciary)",
+        "author": "Maryland Department of Legislative Services",
+        "published": null
+      },
+      "notes": "Exhibit 6 data labels, fiscal 2020: Unsecured Release 56%, Assigned Bail 14%, Held without Bail 29%. Text: 'released without bail (unsecured release) has increased from 49% to 56% ... cash bail ... from 43% to 14% ... held without bail ... from 7% to 29%.' Statewide pretrial dispositions as reported by the Maryland Judiciary to DLS; denominator not stated (Judiciary's pretrial dispositions, presumably all initial/bail decisions). Fiscal 2017 ends June 30, 2017, i.e. BEFORE Rule 4-216.1 took effect (July 1, 2017); shifts in FY2017 likely reflect practice changes after the Oct 2016 Attorney General advice and the Feb 2017 rule adoption."
+    },
+    {
+      "key": "detained_pct",
+      "label": "Held without bail, % of pretrial dispositions, statewide, fiscal year",
+      "unit": "percent",
+      "year": 2020,
+      "value": 29,
+      "asOf": "Fiscal 2020 (Jul 2019-Jun 2020)",
+      "source": {
+        "title": "C00A00 Judiciary - Analysis of the FY 2022 Maryland Executive Budget, 2021",
+        "url": "https://mgaleg.maryland.gov/pubs/budgetfiscal/2022fy-budget-docs-operating-C00A00-Judiciary.pdf",
+        "page": "p. 9, Exhibit 6 'Bail Reform: Pretrial Dispositions, Fiscal 2016-2020' (printed data labels; Source: Maryland Judiciary)",
+        "author": "Maryland Department of Legislative Services",
+        "published": null
+      },
+      "notes": "Exhibit 6 data labels, fiscal 2020: Unsecured Release 56%, Assigned Bail 14%, Held without Bail 29%. Text: 'released without bail (unsecured release) has increased from 49% to 56% ... cash bail ... from 43% to 14% ... held without bail ... from 7% to 29%.' Statewide pretrial dispositions as reported by the Maryland Judiciary to DLS; denominator not stated (Judiciary's pretrial dispositions, presumably all initial/bail decisions). Fiscal 2017 ends June 30, 2017, i.e. BEFORE Rule 4-216.1 took effect (July 1, 2017); shifts in FY2017 likely reflect practice changes after the Oct 2016 Attorney General advice and the Feb 2017 rule adoption."
+    },
+    {
+      "key": "released_nonmonetary_pct",
+      "label": "Released without money bail (Judiciary 'Unsecured Release'), % of pretrial dispositions, statewide, fiscal year",
+      "unit": "percent",
+      "year": 2021,
+      "value": 51,
+      "asOf": "Fiscal 2021 (Jul 2020-Jun 2021)",
+      "source": {
+        "title": "C00A00 Judiciary - Analysis of the FY 2023 Maryland Executive Budget, 2022",
+        "url": "https://mgaleg.maryland.gov/Pubs/BudgetFiscal/2023fy-budget-docs-operating-C00A00-Judiciary.pdf",
+        "page": "pp. 9-10, text and Exhibit 6 'Bail Reform: Pretrial Dispositions, Fiscal 2017-2021' (Source: Maryland Judiciary)",
+        "author": "Maryland Department of Legislative Services",
+        "published": null
+      },
+      "notes": "Text p. 9: 'the number of unsecured releases has decreased since 2017, from 57% to 51%. During the same period, the number assigned bail declined from 23% to 12%, and the number held without bail has risen dramatically from 19% to 36%.' Exhibit 6 labels for 2021: 51%, 12%, 36%. Statewide pretrial dispositions as reported by the Maryland Judiciary to DLS; denominator not stated (Judiciary's pretrial dispositions, presumably all initial/bail decisions). Fiscal 2017 ends June 30, 2017, i.e. BEFORE Rule 4-216.1 took effect (July 1, 2017); shifts in FY2017 likely reflect practice changes after the Oct 2016 Attorney General advice and the Feb 2017 rule adoption."
+    },
+    {
+      "key": "monetary_bail_set_pct",
+      "label": "Assigned (cash/financial) bail, % of pretrial dispositions, statewide, fiscal year",
+      "unit": "percent",
+      "year": 2021,
+      "value": 12,
+      "asOf": "Fiscal 2021 (Jul 2020-Jun 2021)",
+      "source": {
+        "title": "C00A00 Judiciary - Analysis of the FY 2023 Maryland Executive Budget, 2022",
+        "url": "https://mgaleg.maryland.gov/Pubs/BudgetFiscal/2023fy-budget-docs-operating-C00A00-Judiciary.pdf",
+        "page": "pp. 9-10, text and Exhibit 6 'Bail Reform: Pretrial Dispositions, Fiscal 2017-2021' (Source: Maryland Judiciary)",
+        "author": "Maryland Department of Legislative Services",
+        "published": null
+      },
+      "notes": "Text p. 9: 'the number of unsecured releases has decreased since 2017, from 57% to 51%. During the same period, the number assigned bail declined from 23% to 12%, and the number held without bail has risen dramatically from 19% to 36%.' Exhibit 6 labels for 2021: 51%, 12%, 36%. Statewide pretrial dispositions as reported by the Maryland Judiciary to DLS; denominator not stated (Judiciary's pretrial dispositions, presumably all initial/bail decisions). Fiscal 2017 ends June 30, 2017, i.e. BEFORE Rule 4-216.1 took effect (July 1, 2017); shifts in FY2017 likely reflect practice changes after the Oct 2016 Attorney General advice and the Feb 2017 rule adoption."
+    },
+    {
+      "key": "detained_pct",
+      "label": "Held without bail, % of pretrial dispositions, statewide, fiscal year",
+      "unit": "percent",
+      "year": 2021,
+      "value": 36,
+      "asOf": "Fiscal 2021 (Jul 2020-Jun 2021)",
+      "source": {
+        "title": "C00A00 Judiciary - Analysis of the FY 2023 Maryland Executive Budget, 2022",
+        "url": "https://mgaleg.maryland.gov/Pubs/BudgetFiscal/2023fy-budget-docs-operating-C00A00-Judiciary.pdf",
+        "page": "pp. 9-10, text and Exhibit 6 'Bail Reform: Pretrial Dispositions, Fiscal 2017-2021' (Source: Maryland Judiciary)",
+        "author": "Maryland Department of Legislative Services",
+        "published": null
+      },
+      "notes": "Text p. 9: 'the number of unsecured releases has decreased since 2017, from 57% to 51%. During the same period, the number assigned bail declined from 23% to 12%, and the number held without bail has risen dramatically from 19% to 36%.' Exhibit 6 labels for 2021: 51%, 12%, 36%. Statewide pretrial dispositions as reported by the Maryland Judiciary to DLS; denominator not stated (Judiciary's pretrial dispositions, presumably all initial/bail decisions). Fiscal 2017 ends June 30, 2017, i.e. BEFORE Rule 4-216.1 took effect (July 1, 2017); shifts in FY2017 likely reflect practice changes after the Oct 2016 Attorney General advice and the Feb 2017 rule adoption."
+    },
+    {
+      "key": "baltimore_detention_custody_population",
+      "label": "Baltimore City: people in custody of DPSCS Division of Pretrial Detention and Services (state-run Baltimore City jail; mostly pretrial, includes some sentenced), fiscal year",
+      "unit": "people",
+      "year": 2014,
+      "value": 3005,
+      "asOf": "Fiscal 2014 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2018 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2018/DepartmentofPublicSafetyandCorrectionalServices.pdf",
+        "page": "p. 1, Summary of Key Operational Data",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Offenders under Detention Jurisdiction', 2014 Act.: 3,005. Listed under the MFR 'Average Daily Population (ADP)' block but the sub-rows are not explicitly labelled as ADP; not purely pretrial. Values overlapping across MFR editions (FY2015-2021) match. Differs from DLS 'local detainee ADP' figures (DLS FY2027 Q00T04 analysis says FY2025 local detainee ADP was 273 below FY2016), so do not mix."
+    },
+    {
+      "key": "baltimore_arrestees_processed",
+      "label": "Baltimore City: arrestees processed at Baltimore Central Booking and Intake Center, fiscal year",
+      "unit": "people",
+      "year": 2014,
+      "value": 46001,
+      "asOf": "Fiscal 2014 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2018 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2018/DepartmentofPublicSafetyandCorrectionalServices.pdf",
+        "page": "p. 1, Summary of Key Operational Data",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Arrestees processed (Baltimore Central Booking and Intake Center)', 2014 Act.: 46,001."
+    },
+    {
+      "key": "baltimore_pretrial_commitments_processed",
+      "label": "Baltimore City: commitments to pretrial detention processed at BCBIC, fiscal year",
+      "unit": "people",
+      "year": 2014,
+      "value": 25683,
+      "asOf": "Fiscal 2014 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2018 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2018/DepartmentofPublicSafetyandCorrectionalServices.pdf",
+        "page": "p. 1, Summary of Key Operational Data",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Commitments processed', 2014 Act.: 25,683. DLS describes commitments as individuals 'required by court order to be detained until their trial'."
+    },
+    {
+      "key": "baltimore_fta_rate_pct",
+      "label": "Baltimore City: % of defendants under Pretrial Release Services Program (PRSP) supervision who fail to appear for scheduled court date, fiscal year",
+      "unit": "percent",
+      "year": 2014,
+      "value": 6.0,
+      "asOf": "Fiscal 2014 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2018 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2018/DepartmentofPublicSafetyandCorrectionalServices.pdf",
+        "page": "p. 3, PRSP objectives",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Percent of defendants under PRSP supervision who fail to appear for their scheduled court date', 2014 Act.: 6.0%. Supervised-release population only (DPSCS PRSP, Baltimore City), not all released defendants."
+    },
+    {
+      "key": "baltimore_new_criminal_activity_pct",
+      "label": "Baltimore City: % of defendants under PRSP supervision arrested on new charges (monthly-rate objective), fiscal year",
+      "unit": "percent",
+      "year": 2014,
+      "value": 3.0,
+      "asOf": "Fiscal 2014 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2018 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2018/DepartmentofPublicSafetyandCorrectionalServices.pdf",
+        "page": "p. 3, PRSP objectives",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Percent of defendants under PRSP supervision arrested on new charges', 2014 Act.: 3.0%. Objective is phrased as a monthly percentage; supervised population only."
+    },
+    {
+      "key": "baltimore_detention_custody_population",
+      "label": "Baltimore City: people in custody of DPSCS Division of Pretrial Detention and Services (state-run Baltimore City jail; mostly pretrial, includes some sentenced), fiscal year",
+      "unit": "people",
+      "year": 2015,
+      "value": 2504,
+      "asOf": "Fiscal 2015 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2021 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2021/Dept-of-Public-Safety-and-Corr-Services-MFR.pdf",
+        "page": "p. 1, Summary of Key Operational Data",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Offenders under Detention Jurisdiction', 2015 Act.: 2,504. Listed under the MFR 'Average Daily Population (ADP)' block but the sub-rows are not explicitly labelled as ADP; not purely pretrial. Values overlapping across MFR editions (FY2015-2021) match. Differs from DLS 'local detainee ADP' figures (DLS FY2027 Q00T04 analysis says FY2025 local detainee ADP was 273 below FY2016), so do not mix."
+    },
+    {
+      "key": "baltimore_arrestees_processed",
+      "label": "Baltimore City: arrestees processed at Baltimore Central Booking and Intake Center, fiscal year",
+      "unit": "people",
+      "year": 2015,
+      "value": 36602,
+      "asOf": "Fiscal 2015 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2021 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2021/Dept-of-Public-Safety-and-Corr-Services-MFR.pdf",
+        "page": "p. 1, Summary of Key Operational Data",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Arrestees processed (Baltimore Central Booking and Intake Center)', 2015 Act.: 36,602."
+    },
+    {
+      "key": "baltimore_pretrial_commitments_processed",
+      "label": "Baltimore City: commitments to pretrial detention processed at BCBIC, fiscal year",
+      "unit": "people",
+      "year": 2015,
+      "value": 19145,
+      "asOf": "Fiscal 2015 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2021 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2021/Dept-of-Public-Safety-and-Corr-Services-MFR.pdf",
+        "page": "p. 1, Summary of Key Operational Data",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Commitments processed', 2015 Act.: 19,145. DLS describes commitments as individuals 'required by court order to be detained until their trial'."
+    },
+    {
+      "key": "baltimore_fta_rate_pct",
+      "label": "Baltimore City: % of defendants under Pretrial Release Services Program (PRSP) supervision who fail to appear for scheduled court date, fiscal year",
+      "unit": "percent",
+      "year": 2015,
+      "value": 6.0,
+      "asOf": "Fiscal 2015 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2021 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2021/Dept-of-Public-Safety-and-Corr-Services-MFR.pdf",
+        "page": "p. 3, PRSP objectives",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Percent of defendants under PRSP supervision who fail to appear for their scheduled court date', 2015 Act.: 6.0%. Supervised-release population only (DPSCS PRSP, Baltimore City), not all released defendants."
+    },
+    {
+      "key": "baltimore_new_criminal_activity_pct",
+      "label": "Baltimore City: % of defendants under PRSP supervision arrested on new charges (monthly-rate objective), fiscal year",
+      "unit": "percent",
+      "year": 2015,
+      "value": 3.0,
+      "asOf": "Fiscal 2015 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2021 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2021/Dept-of-Public-Safety-and-Corr-Services-MFR.pdf",
+        "page": "p. 3, PRSP objectives",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Percent of defendants under PRSP supervision arrested on new charges', 2015 Act.: 3.0%. Objective is phrased as a monthly percentage; supervised population only."
+    },
+    {
+      "key": "baltimore_detention_custody_population",
+      "label": "Baltimore City: people in custody of DPSCS Division of Pretrial Detention and Services (state-run Baltimore City jail; mostly pretrial, includes some sentenced), fiscal year",
+      "unit": "people",
+      "year": 2016,
+      "value": 2059,
+      "asOf": "Fiscal 2016 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2021 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2021/Dept-of-Public-Safety-and-Corr-Services-MFR.pdf",
+        "page": "p. 1, Summary of Key Operational Data",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Offenders under Detention Jurisdiction', 2016 Act.: 2,059. Listed under the MFR 'Average Daily Population (ADP)' block but the sub-rows are not explicitly labelled as ADP; not purely pretrial. Values overlapping across MFR editions (FY2015-2021) match. Differs from DLS 'local detainee ADP' figures (DLS FY2027 Q00T04 analysis says FY2025 local detainee ADP was 273 below FY2016), so do not mix."
+    },
+    {
+      "key": "baltimore_arrestees_processed",
+      "label": "Baltimore City: arrestees processed at Baltimore Central Booking and Intake Center, fiscal year",
+      "unit": "people",
+      "year": 2016,
+      "value": 32164,
+      "asOf": "Fiscal 2016 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2021 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2021/Dept-of-Public-Safety-and-Corr-Services-MFR.pdf",
+        "page": "p. 1, Summary of Key Operational Data",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Arrestees processed (Baltimore Central Booking and Intake Center)', 2016 Act.: 32,164."
+    },
+    {
+      "key": "baltimore_pretrial_commitments_processed",
+      "label": "Baltimore City: commitments to pretrial detention processed at BCBIC, fiscal year",
+      "unit": "people",
+      "year": 2016,
+      "value": 18388,
+      "asOf": "Fiscal 2016 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2021 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2021/Dept-of-Public-Safety-and-Corr-Services-MFR.pdf",
+        "page": "p. 1, Summary of Key Operational Data",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Commitments processed', 2016 Act.: 18,388. DLS describes commitments as individuals 'required by court order to be detained until their trial'."
+    },
+    {
+      "key": "baltimore_fta_rate_pct",
+      "label": "Baltimore City: % of defendants under Pretrial Release Services Program (PRSP) supervision who fail to appear for scheduled court date, fiscal year",
+      "unit": "percent",
+      "year": 2016,
+      "value": 6.0,
+      "asOf": "Fiscal 2016 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2021 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2021/Dept-of-Public-Safety-and-Corr-Services-MFR.pdf",
+        "page": "p. 3, PRSP objectives",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Percent of defendants under PRSP supervision who fail to appear for their scheduled court date', 2016 Act.: 6.0%. Supervised-release population only (DPSCS PRSP, Baltimore City), not all released defendants."
+    },
+    {
+      "key": "baltimore_new_criminal_activity_pct",
+      "label": "Baltimore City: % of defendants under PRSP supervision arrested on new charges (monthly-rate objective), fiscal year",
+      "unit": "percent",
+      "year": 2016,
+      "value": 3.0,
+      "asOf": "Fiscal 2016 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2021 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2021/Dept-of-Public-Safety-and-Corr-Services-MFR.pdf",
+        "page": "p. 3, PRSP objectives",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Percent of defendants under PRSP supervision arrested on new charges', 2016 Act.: 3.0%. Objective is phrased as a monthly percentage; supervised population only."
+    },
+    {
+      "key": "baltimore_detention_custody_population",
+      "label": "Baltimore City: people in custody of DPSCS Division of Pretrial Detention and Services (state-run Baltimore City jail; mostly pretrial, includes some sentenced), fiscal year",
+      "unit": "people",
+      "year": 2017,
+      "value": 2320,
+      "asOf": "Fiscal 2017 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2021 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2021/Dept-of-Public-Safety-and-Corr-Services-MFR.pdf",
+        "page": "p. 1, Summary of Key Operational Data",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Offenders under Detention Jurisdiction', 2017 Act.: 2,320. Listed under the MFR 'Average Daily Population (ADP)' block but the sub-rows are not explicitly labelled as ADP; not purely pretrial. Values overlapping across MFR editions (FY2015-2021) match. Differs from DLS 'local detainee ADP' figures (DLS FY2027 Q00T04 analysis says FY2025 local detainee ADP was 273 below FY2016), so do not mix."
+    },
+    {
+      "key": "baltimore_arrestees_processed",
+      "label": "Baltimore City: arrestees processed at Baltimore Central Booking and Intake Center, fiscal year",
+      "unit": "people",
+      "year": 2017,
+      "value": 27404,
+      "asOf": "Fiscal 2017 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2021 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2021/Dept-of-Public-Safety-and-Corr-Services-MFR.pdf",
+        "page": "p. 1, Summary of Key Operational Data",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Arrestees processed (Baltimore Central Booking and Intake Center)', 2017 Act.: 27,404."
+    },
+    {
+      "key": "baltimore_pretrial_commitments_processed",
+      "label": "Baltimore City: commitments to pretrial detention processed at BCBIC, fiscal year",
+      "unit": "people",
+      "year": 2017,
+      "value": 14527,
+      "asOf": "Fiscal 2017 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2021 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2021/Dept-of-Public-Safety-and-Corr-Services-MFR.pdf",
+        "page": "p. 1, Summary of Key Operational Data",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Commitments processed', 2017 Act.: 14,527. DLS describes commitments as individuals 'required by court order to be detained until their trial'."
+    },
+    {
+      "key": "baltimore_fta_rate_pct",
+      "label": "Baltimore City: % of defendants under Pretrial Release Services Program (PRSP) supervision who fail to appear for scheduled court date, fiscal year",
+      "unit": "percent",
+      "year": 2017,
+      "value": 6.4,
+      "asOf": "Fiscal 2017 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2021 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2021/Dept-of-Public-Safety-and-Corr-Services-MFR.pdf",
+        "page": "p. 3, PRSP objectives",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Percent of defendants under PRSP supervision who fail to appear for their scheduled court date', 2017 Act.: 6.4%. Supervised-release population only (DPSCS PRSP, Baltimore City), not all released defendants."
+    },
+    {
+      "key": "baltimore_new_criminal_activity_pct",
+      "label": "Baltimore City: % of defendants under PRSP supervision arrested on new charges (monthly-rate objective), fiscal year",
+      "unit": "percent",
+      "year": 2017,
+      "value": 2.4,
+      "asOf": "Fiscal 2017 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2021 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2021/Dept-of-Public-Safety-and-Corr-Services-MFR.pdf",
+        "page": "p. 3, PRSP objectives",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Percent of defendants under PRSP supervision arrested on new charges', 2017 Act.: 2.4%. Objective is phrased as a monthly percentage; supervised population only."
+    },
+    {
+      "key": "baltimore_detention_custody_population",
+      "label": "Baltimore City: people in custody of DPSCS Division of Pretrial Detention and Services (state-run Baltimore City jail; mostly pretrial, includes some sentenced), fiscal year",
+      "unit": "people",
+      "year": 2018,
+      "value": 2045,
+      "asOf": "Fiscal 2018 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2021 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2021/Dept-of-Public-Safety-and-Corr-Services-MFR.pdf",
+        "page": "p. 1, Summary of Key Operational Data",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Offenders under Detention Jurisdiction', 2018 Act.: 2,045. Listed under the MFR 'Average Daily Population (ADP)' block but the sub-rows are not explicitly labelled as ADP; not purely pretrial. Values overlapping across MFR editions (FY2015-2021) match. Differs from DLS 'local detainee ADP' figures (DLS FY2027 Q00T04 analysis says FY2025 local detainee ADP was 273 below FY2016), so do not mix."
+    },
+    {
+      "key": "baltimore_arrestees_processed",
+      "label": "Baltimore City: arrestees processed at Baltimore Central Booking and Intake Center, fiscal year",
+      "unit": "people",
+      "year": 2018,
+      "value": 25180,
+      "asOf": "Fiscal 2018 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2021 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2021/Dept-of-Public-Safety-and-Corr-Services-MFR.pdf",
+        "page": "p. 1, Summary of Key Operational Data",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Arrestees processed (Baltimore Central Booking and Intake Center)', 2018 Act.: 25,180."
+    },
+    {
+      "key": "baltimore_pretrial_commitments_processed",
+      "label": "Baltimore City: commitments to pretrial detention processed at BCBIC, fiscal year",
+      "unit": "people",
+      "year": 2018,
+      "value": 12504,
+      "asOf": "Fiscal 2018 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2021 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2021/Dept-of-Public-Safety-and-Corr-Services-MFR.pdf",
+        "page": "p. 1, Summary of Key Operational Data",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Commitments processed', 2018 Act.: 12,504. DLS describes commitments as individuals 'required by court order to be detained until their trial'."
+    },
+    {
+      "key": "baltimore_fta_rate_pct",
+      "label": "Baltimore City: % of defendants under Pretrial Release Services Program (PRSP) supervision who fail to appear for scheduled court date, fiscal year",
+      "unit": "percent",
+      "year": 2018,
+      "value": 6.0,
+      "asOf": "Fiscal 2018 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2021 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2021/Dept-of-Public-Safety-and-Corr-Services-MFR.pdf",
+        "page": "p. 3, PRSP objectives",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Percent of defendants under PRSP supervision who fail to appear for their scheduled court date', 2018 Act.: 6.0%. Supervised-release population only (DPSCS PRSP, Baltimore City), not all released defendants."
+    },
+    {
+      "key": "baltimore_new_criminal_activity_pct",
+      "label": "Baltimore City: % of defendants under PRSP supervision arrested on new charges (monthly-rate objective), fiscal year",
+      "unit": "percent",
+      "year": 2018,
+      "value": 2.0,
+      "asOf": "Fiscal 2018 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2021 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2021/Dept-of-Public-Safety-and-Corr-Services-MFR.pdf",
+        "page": "p. 3, PRSP objectives",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Percent of defendants under PRSP supervision arrested on new charges', 2018 Act.: 2.0%. Objective is phrased as a monthly percentage; supervised population only."
+    },
+    {
+      "key": "baltimore_detention_custody_population",
+      "label": "Baltimore City: people in custody of DPSCS Division of Pretrial Detention and Services (state-run Baltimore City jail; mostly pretrial, includes some sentenced), fiscal year",
+      "unit": "people",
+      "year": 2019,
+      "value": 1914,
+      "asOf": "Fiscal 2019 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2021 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2021/Dept-of-Public-Safety-and-Corr-Services-MFR.pdf",
+        "page": "p. 1, Summary of Key Operational Data",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Offenders under Detention Jurisdiction', 2019 Act.: 1,914. Listed under the MFR 'Average Daily Population (ADP)' block but the sub-rows are not explicitly labelled as ADP; not purely pretrial. Values overlapping across MFR editions (FY2015-2021) match. Differs from DLS 'local detainee ADP' figures (DLS FY2027 Q00T04 analysis says FY2025 local detainee ADP was 273 below FY2016), so do not mix."
+    },
+    {
+      "key": "baltimore_arrestees_processed",
+      "label": "Baltimore City: arrestees processed at Baltimore Central Booking and Intake Center, fiscal year",
+      "unit": "people",
+      "year": 2019,
+      "value": 24450,
+      "asOf": "Fiscal 2019 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2021 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2021/Dept-of-Public-Safety-and-Corr-Services-MFR.pdf",
+        "page": "p. 1, Summary of Key Operational Data",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Arrestees processed (Baltimore Central Booking and Intake Center)', 2019 Act.: 24,450."
+    },
+    {
+      "key": "baltimore_pretrial_commitments_processed",
+      "label": "Baltimore City: commitments to pretrial detention processed at BCBIC, fiscal year",
+      "unit": "people",
+      "year": 2019,
+      "value": 11422,
+      "asOf": "Fiscal 2019 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2021 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2021/Dept-of-Public-Safety-and-Corr-Services-MFR.pdf",
+        "page": "p. 1, Summary of Key Operational Data",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Commitments processed', 2019 Act.: 11,422. DLS describes commitments as individuals 'required by court order to be detained until their trial'."
+    },
+    {
+      "key": "baltimore_fta_rate_pct",
+      "label": "Baltimore City: % of defendants under Pretrial Release Services Program (PRSP) supervision who fail to appear for scheduled court date, fiscal year",
+      "unit": "percent",
+      "year": 2019,
+      "value": 5.0,
+      "asOf": "Fiscal 2019 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2021 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2021/Dept-of-Public-Safety-and-Corr-Services-MFR.pdf",
+        "page": "p. 3, PRSP objectives",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Percent of defendants under PRSP supervision who fail to appear for their scheduled court date', 2019 Act.: 5.0%. Supervised-release population only (DPSCS PRSP, Baltimore City), not all released defendants."
+    },
+    {
+      "key": "baltimore_new_criminal_activity_pct",
+      "label": "Baltimore City: % of defendants under PRSP supervision arrested on new charges (monthly-rate objective), fiscal year",
+      "unit": "percent",
+      "year": 2019,
+      "value": 1.0,
+      "asOf": "Fiscal 2019 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2021 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2021/Dept-of-Public-Safety-and-Corr-Services-MFR.pdf",
+        "page": "p. 3, PRSP objectives",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Percent of defendants under PRSP supervision arrested on new charges', 2019 Act.: 1.0%. Objective is phrased as a monthly percentage; supervised population only."
+    },
+    {
+      "key": "baltimore_detention_custody_population",
+      "label": "Baltimore City: people in custody of DPSCS Division of Pretrial Detention and Services (state-run Baltimore City jail; mostly pretrial, includes some sentenced), fiscal year",
+      "unit": "people",
+      "year": 2020,
+      "value": 1815,
+      "asOf": "Fiscal 2020 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2023 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2023/Department-of-Public-Safety-and-Correctional-Services-MFR.pdf",
+        "page": "p. 1, Summary of Key Operational Data",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Offenders under Detention Jurisdiction', 2020 Act.: 1,815. Listed under the MFR 'Average Daily Population (ADP)' block but the sub-rows are not explicitly labelled as ADP; not purely pretrial. Values overlapping across MFR editions (FY2015-2021) match. Differs from DLS 'local detainee ADP' figures (DLS FY2027 Q00T04 analysis says FY2025 local detainee ADP was 273 below FY2016), so do not mix."
+    },
+    {
+      "key": "baltimore_arrestees_processed",
+      "label": "Baltimore City: arrestees processed at Baltimore Central Booking and Intake Center, fiscal year",
+      "unit": "people",
+      "year": 2020,
+      "value": 19529,
+      "asOf": "Fiscal 2020 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2023 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2023/Department-of-Public-Safety-and-Correctional-Services-MFR.pdf",
+        "page": "p. 1, Summary of Key Operational Data",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Arrestees processed (Baltimore Central Booking and Intake Center)', 2020 Act.: 19,529."
+    },
+    {
+      "key": "baltimore_pretrial_commitments_processed",
+      "label": "Baltimore City: commitments to pretrial detention processed at BCBIC, fiscal year",
+      "unit": "people",
+      "year": 2020,
+      "value": 9682,
+      "asOf": "Fiscal 2020 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2023 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2023/Department-of-Public-Safety-and-Correctional-Services-MFR.pdf",
+        "page": "p. 1, Summary of Key Operational Data",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Commitments processed', 2020 Act.: 9,682. DLS describes commitments as individuals 'required by court order to be detained until their trial'."
+    },
+    {
+      "key": "baltimore_fta_rate_pct",
+      "label": "Baltimore City: % of defendants under Pretrial Release Services Program (PRSP) supervision who fail to appear for scheduled court date, fiscal year",
+      "unit": "percent",
+      "year": 2020,
+      "value": 3.0,
+      "asOf": "Fiscal 2020 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2023 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2023/Department-of-Public-Safety-and-Correctional-Services-MFR.pdf",
+        "page": "p. 3, PRSP objectives",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Percent of defendants under PRSP supervision who fail to appear for their scheduled court date', 2020 Act.: 3.0%. Supervised-release population only (DPSCS PRSP, Baltimore City), not all released defendants."
+    },
+    {
+      "key": "baltimore_new_criminal_activity_pct",
+      "label": "Baltimore City: % of defendants under PRSP supervision arrested on new charges (monthly-rate objective), fiscal year",
+      "unit": "percent",
+      "year": 2020,
+      "value": 1.0,
+      "asOf": "Fiscal 2020 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2023 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2023/Department-of-Public-Safety-and-Correctional-Services-MFR.pdf",
+        "page": "p. 3, PRSP objectives",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Percent of defendants under PRSP supervision arrested on new charges', 2020 Act.: 1.0%. Objective is phrased as a monthly percentage; supervised population only."
+    },
+    {
+      "key": "baltimore_detention_custody_population",
+      "label": "Baltimore City: people in custody of DPSCS Division of Pretrial Detention and Services (state-run Baltimore City jail; mostly pretrial, includes some sentenced), fiscal year",
+      "unit": "people",
+      "year": 2021,
+      "value": 1999,
+      "asOf": "Fiscal 2021 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2027 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2027/Department-of-Public-Safety-and-Correctional-Services-MFR.pdf",
+        "page": "p. 1, Summary of Key Operational Data",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Individuals in the custody of the Division of Pre-trial Detention Services', 2021 Act.: 1,999. Listed under the MFR 'Average Daily Population (ADP)' block but the sub-rows are not explicitly labelled as ADP; not purely pretrial. Values overlapping across MFR editions (FY2015-2021) match. Differs from DLS 'local detainee ADP' figures (DLS FY2027 Q00T04 analysis says FY2025 local detainee ADP was 273 below FY2016), so do not mix."
+    },
+    {
+      "key": "baltimore_arrestees_processed",
+      "label": "Baltimore City: arrestees processed at Baltimore Central Booking and Intake Center, fiscal year",
+      "unit": "people",
+      "year": 2021,
+      "value": 14312,
+      "asOf": "Fiscal 2021 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2027 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2027/Department-of-Public-Safety-and-Correctional-Services-MFR.pdf",
+        "page": "p. 1, Summary of Key Operational Data",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Arrestees processed (Baltimore Central Booking and Intake Center)', 2021 Act.: 14,312."
+    },
+    {
+      "key": "baltimore_pretrial_commitments_processed",
+      "label": "Baltimore City: commitments to pretrial detention processed at BCBIC, fiscal year",
+      "unit": "people",
+      "year": 2021,
+      "value": 7834,
+      "asOf": "Fiscal 2021 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2027 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2027/Department-of-Public-Safety-and-Correctional-Services-MFR.pdf",
+        "page": "p. 1, Summary of Key Operational Data",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Commitments processed', 2021 Act.: 7,834. DLS describes commitments as individuals 'required by court order to be detained until their trial'."
+    },
+    {
+      "key": "baltimore_fta_rate_pct",
+      "label": "Baltimore City: % of defendants under Pretrial Release Services Program (PRSP) supervision who fail to appear for scheduled court date, fiscal year",
+      "unit": "percent",
+      "year": 2021,
+      "value": 1.5,
+      "asOf": "Fiscal 2021 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2027 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2027/Department-of-Public-Safety-and-Correctional-Services-MFR.pdf",
+        "page": "p. 4, Obj. 1.6-1.7",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Percent of defendants under PRSP supervision who fail to appear for their scheduled court date', 2021 Act.: 1.5%. Supervised-release population only (DPSCS PRSP, Baltimore City), not all released defendants."
+    },
+    {
+      "key": "baltimore_new_criminal_activity_pct",
+      "label": "Baltimore City: % of defendants under PRSP supervision arrested on new charges (monthly-rate objective), fiscal year",
+      "unit": "percent",
+      "year": 2021,
+      "value": 1.0,
+      "asOf": "Fiscal 2021 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2027 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2027/Department-of-Public-Safety-and-Correctional-Services-MFR.pdf",
+        "page": "p. 4, Obj. 1.6-1.7",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Percent of defendants under PRSP supervision arrested on new charges', 2021 Act.: 1.0%. Objective is phrased as a monthly percentage; supervised population only."
+    },
+    {
+      "key": "baltimore_detention_custody_population",
+      "label": "Baltimore City: people in custody of DPSCS Division of Pretrial Detention and Services (state-run Baltimore City jail; mostly pretrial, includes some sentenced), fiscal year",
+      "unit": "people",
+      "year": 2022,
+      "value": 1988,
+      "asOf": "Fiscal 2022 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2027 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2027/Department-of-Public-Safety-and-Correctional-Services-MFR.pdf",
+        "page": "p. 1, Summary of Key Operational Data",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Individuals in the custody of the Division of Pre-trial Detention Services', 2022 Act.: 1,988. Listed under the MFR 'Average Daily Population (ADP)' block but the sub-rows are not explicitly labelled as ADP; not purely pretrial. Values overlapping across MFR editions (FY2015-2021) match. Differs from DLS 'local detainee ADP' figures (DLS FY2027 Q00T04 analysis says FY2025 local detainee ADP was 273 below FY2016), so do not mix."
+    },
+    {
+      "key": "baltimore_arrestees_processed",
+      "label": "Baltimore City: arrestees processed at Baltimore Central Booking and Intake Center, fiscal year",
+      "unit": "people",
+      "year": 2022,
+      "value": 12928,
+      "asOf": "Fiscal 2022 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2027 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2027/Department-of-Public-Safety-and-Correctional-Services-MFR.pdf",
+        "page": "p. 1, Summary of Key Operational Data",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Arrestees processed (Baltimore Central Booking and Intake Center)', 2022 Act.: 12,928."
+    },
+    {
+      "key": "baltimore_pretrial_commitments_processed",
+      "label": "Baltimore City: commitments to pretrial detention processed at BCBIC, fiscal year",
+      "unit": "people",
+      "year": 2022,
+      "value": 7881,
+      "asOf": "Fiscal 2022 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2027 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2027/Department-of-Public-Safety-and-Correctional-Services-MFR.pdf",
+        "page": "p. 1, Summary of Key Operational Data",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Commitments processed', 2022 Act.: 7,881. DLS describes commitments as individuals 'required by court order to be detained until their trial'."
+    },
+    {
+      "key": "baltimore_fta_rate_pct",
+      "label": "Baltimore City: % of defendants under Pretrial Release Services Program (PRSP) supervision who fail to appear for scheduled court date, fiscal year",
+      "unit": "percent",
+      "year": 2022,
+      "value": 2.3,
+      "asOf": "Fiscal 2022 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2027 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2027/Department-of-Public-Safety-and-Correctional-Services-MFR.pdf",
+        "page": "p. 4, Obj. 1.6-1.7",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Percent of defendants under PRSP supervision who fail to appear for their scheduled court date', 2022 Act.: 2.3%. Supervised-release population only (DPSCS PRSP, Baltimore City), not all released defendants."
+    },
+    {
+      "key": "baltimore_new_criminal_activity_pct",
+      "label": "Baltimore City: % of defendants under PRSP supervision arrested on new charges (monthly-rate objective), fiscal year",
+      "unit": "percent",
+      "year": 2022,
+      "value": 2.0,
+      "asOf": "Fiscal 2022 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2027 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2027/Department-of-Public-Safety-and-Correctional-Services-MFR.pdf",
+        "page": "p. 4, Obj. 1.6-1.7",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Percent of defendants under PRSP supervision arrested on new charges', 2022 Act.: 2.0%. Objective is phrased as a monthly percentage; supervised population only."
+    },
+    {
+      "key": "baltimore_detention_custody_population",
+      "label": "Baltimore City: people in custody of DPSCS Division of Pretrial Detention and Services (state-run Baltimore City jail; mostly pretrial, includes some sentenced), fiscal year",
+      "unit": "people",
+      "year": 2023,
+      "value": 1925,
+      "asOf": "Fiscal 2023 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2027 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2027/Department-of-Public-Safety-and-Correctional-Services-MFR.pdf",
+        "page": "p. 1, Summary of Key Operational Data",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Individuals in the custody of the Division of Pre-trial Detention Services', 2023 Act.: 1,925. Listed under the MFR 'Average Daily Population (ADP)' block but the sub-rows are not explicitly labelled as ADP; not purely pretrial. Values overlapping across MFR editions (FY2015-2021) match. Differs from DLS 'local detainee ADP' figures (DLS FY2027 Q00T04 analysis says FY2025 local detainee ADP was 273 below FY2016), so do not mix."
+    },
+    {
+      "key": "baltimore_arrestees_processed",
+      "label": "Baltimore City: arrestees processed at Baltimore Central Booking and Intake Center, fiscal year",
+      "unit": "people",
+      "year": 2023,
+      "value": 15702,
+      "asOf": "Fiscal 2023 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2027 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2027/Department-of-Public-Safety-and-Correctional-Services-MFR.pdf",
+        "page": "p. 1, Summary of Key Operational Data",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Arrestees processed (Baltimore Central Booking and Intake Center)', 2023 Act.: 15,702."
+    },
+    {
+      "key": "baltimore_pretrial_commitments_processed",
+      "label": "Baltimore City: commitments to pretrial detention processed at BCBIC, fiscal year",
+      "unit": "people",
+      "year": 2023,
+      "value": 8364,
+      "asOf": "Fiscal 2023 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2027 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2027/Department-of-Public-Safety-and-Correctional-Services-MFR.pdf",
+        "page": "p. 1, Summary of Key Operational Data",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Commitments processed', 2023 Act.: 8,364. DLS describes commitments as individuals 'required by court order to be detained until their trial'."
+    },
+    {
+      "key": "baltimore_fta_rate_pct",
+      "label": "Baltimore City: % of defendants under Pretrial Release Services Program (PRSP) supervision who fail to appear for scheduled court date, fiscal year",
+      "unit": "percent",
+      "year": 2023,
+      "value": 2.0,
+      "asOf": "Fiscal 2023 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2027 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2027/Department-of-Public-Safety-and-Correctional-Services-MFR.pdf",
+        "page": "p. 4, Obj. 1.6-1.7",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Percent of defendants under PRSP supervision who fail to appear for their scheduled court date', 2023 Act.: 2.0%. Supervised-release population only (DPSCS PRSP, Baltimore City), not all released defendants."
+    },
+    {
+      "key": "baltimore_new_criminal_activity_pct",
+      "label": "Baltimore City: % of defendants under PRSP supervision arrested on new charges (monthly-rate objective), fiscal year",
+      "unit": "percent",
+      "year": 2023,
+      "value": 2.0,
+      "asOf": "Fiscal 2023 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2027 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2027/Department-of-Public-Safety-and-Correctional-Services-MFR.pdf",
+        "page": "p. 4, Obj. 1.6-1.7",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Percent of defendants under PRSP supervision arrested on new charges', 2023 Act.: 2.0%. Objective is phrased as a monthly percentage; supervised population only."
+    },
+    {
+      "key": "baltimore_detention_custody_population",
+      "label": "Baltimore City: people in custody of DPSCS Division of Pretrial Detention and Services (state-run Baltimore City jail; mostly pretrial, includes some sentenced), fiscal year",
+      "unit": "people",
+      "year": 2024,
+      "value": 1926,
+      "asOf": "Fiscal 2024 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2027 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2027/Department-of-Public-Safety-and-Correctional-Services-MFR.pdf",
+        "page": "p. 1, Summary of Key Operational Data",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Individuals in the custody of the Division of Pre-trial Detention Services', 2024 Act.: 1,926. Listed under the MFR 'Average Daily Population (ADP)' block but the sub-rows are not explicitly labelled as ADP; not purely pretrial. Values overlapping across MFR editions (FY2015-2021) match. Differs from DLS 'local detainee ADP' figures (DLS FY2027 Q00T04 analysis says FY2025 local detainee ADP was 273 below FY2016), so do not mix."
+    },
+    {
+      "key": "baltimore_arrestees_processed",
+      "label": "Baltimore City: arrestees processed at Baltimore Central Booking and Intake Center, fiscal year",
+      "unit": "people",
+      "year": 2024,
+      "value": 15385,
+      "asOf": "Fiscal 2024 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2027 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2027/Department-of-Public-Safety-and-Correctional-Services-MFR.pdf",
+        "page": "p. 1, Summary of Key Operational Data",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Arrestees processed (Baltimore Central Booking and Intake Center)', 2024 Act.: 15,385."
+    },
+    {
+      "key": "baltimore_pretrial_commitments_processed",
+      "label": "Baltimore City: commitments to pretrial detention processed at BCBIC, fiscal year",
+      "unit": "people",
+      "year": 2024,
+      "value": 9055,
+      "asOf": "Fiscal 2024 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2027 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2027/Department-of-Public-Safety-and-Correctional-Services-MFR.pdf",
+        "page": "p. 1, Summary of Key Operational Data",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Commitments processed', 2024 Act.: 9,055. DLS describes commitments as individuals 'required by court order to be detained until their trial'."
+    },
+    {
+      "key": "baltimore_fta_rate_pct",
+      "label": "Baltimore City: % of defendants under Pretrial Release Services Program (PRSP) supervision who fail to appear for scheduled court date, fiscal year",
+      "unit": "percent",
+      "year": 2024,
+      "value": 2.0,
+      "asOf": "Fiscal 2024 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2027 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2027/Department-of-Public-Safety-and-Correctional-Services-MFR.pdf",
+        "page": "p. 4, Obj. 1.6-1.7",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Percent of defendants under PRSP supervision who fail to appear for their scheduled court date', 2024 Act.: 2.0%. Supervised-release population only (DPSCS PRSP, Baltimore City), not all released defendants."
+    },
+    {
+      "key": "baltimore_new_criminal_activity_pct",
+      "label": "Baltimore City: % of defendants under PRSP supervision arrested on new charges (monthly-rate objective), fiscal year",
+      "unit": "percent",
+      "year": 2024,
+      "value": 3.0,
+      "asOf": "Fiscal 2024 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2027 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2027/Department-of-Public-Safety-and-Correctional-Services-MFR.pdf",
+        "page": "p. 4, Obj. 1.6-1.7",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Percent of defendants under PRSP supervision arrested on new charges', 2024 Act.: 3.0%. Objective is phrased as a monthly percentage; supervised population only."
+    },
+    {
+      "key": "baltimore_detention_custody_population",
+      "label": "Baltimore City: people in custody of DPSCS Division of Pretrial Detention and Services (state-run Baltimore City jail; mostly pretrial, includes some sentenced), fiscal year",
+      "unit": "people",
+      "year": 2025,
+      "value": 1817,
+      "asOf": "Fiscal 2025 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2027 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2027/Department-of-Public-Safety-and-Correctional-Services-MFR.pdf",
+        "page": "p. 1, Summary of Key Operational Data",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Individuals in the custody of the Division of Pre-trial Detention Services', 2025 Act.: 1,817. Listed under the MFR 'Average Daily Population (ADP)' block but the sub-rows are not explicitly labelled as ADP; not purely pretrial. Values overlapping across MFR editions (FY2015-2021) match. Differs from DLS 'local detainee ADP' figures (DLS FY2027 Q00T04 analysis says FY2025 local detainee ADP was 273 below FY2016), so do not mix."
+    },
+    {
+      "key": "baltimore_arrestees_processed",
+      "label": "Baltimore City: arrestees processed at Baltimore Central Booking and Intake Center, fiscal year",
+      "unit": "people",
+      "year": 2025,
+      "value": 16149,
+      "asOf": "Fiscal 2025 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2027 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2027/Department-of-Public-Safety-and-Correctional-Services-MFR.pdf",
+        "page": "p. 1, Summary of Key Operational Data",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Arrestees processed (Baltimore Central Booking and Intake Center)', 2025 Act.: 16,149."
+    },
+    {
+      "key": "baltimore_pretrial_commitments_processed",
+      "label": "Baltimore City: commitments to pretrial detention processed at BCBIC, fiscal year",
+      "unit": "people",
+      "year": 2025,
+      "value": 9544,
+      "asOf": "Fiscal 2025 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2027 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2027/Department-of-Public-Safety-and-Correctional-Services-MFR.pdf",
+        "page": "p. 1, Summary of Key Operational Data",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Commitments processed', 2025 Act.: 9,544. DLS describes commitments as individuals 'required by court order to be detained until their trial'."
+    },
+    {
+      "key": "baltimore_fta_rate_pct",
+      "label": "Baltimore City: % of defendants under Pretrial Release Services Program (PRSP) supervision who fail to appear for scheduled court date, fiscal year",
+      "unit": "percent",
+      "year": 2025,
+      "value": 2.4,
+      "asOf": "Fiscal 2025 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2027 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2027/Department-of-Public-Safety-and-Correctional-Services-MFR.pdf",
+        "page": "p. 4, Obj. 1.6-1.7",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Percent of defendants under PRSP supervision who fail to appear for their scheduled court date', 2025 Act.: 2.4%. Supervised-release population only (DPSCS PRSP, Baltimore City), not all released defendants."
+    },
+    {
+      "key": "baltimore_new_criminal_activity_pct",
+      "label": "Baltimore City: % of defendants under PRSP supervision arrested on new charges (monthly-rate objective), fiscal year",
+      "unit": "percent",
+      "year": 2025,
+      "value": 2.1,
+      "asOf": "Fiscal 2025 (actual)",
+      "source": {
+        "title": "Department of Public Safety and Correctional Services - Managing for Results (FY 2027 budget)",
+        "url": "https://dbm.maryland.gov/Documents/MFR_documents/2027/Department-of-Public-Safety-and-Correctional-Services-MFR.pdf",
+        "page": "p. 4, Obj. 1.6-1.7",
+        "author": "Maryland Department of Budget and Management / Department of Public Safety and Correctional Services",
+        "published": null
+      },
+      "notes": "Row 'Percent of defendants under PRSP supervision arrested on new charges', 2025 Act.: 2.1%. Objective is phrased as a monthly percentage; supervised population only."
+    }
+  ],
+  "reforms": [
+    {
+      "date": "2017-07-01",
+      "title": "Court of Appeals Rule 4-216.1 (pretrial release) takes effect",
+      "description": "New Maryland Rule 4-216.1, adopted by the Court of Appeals in February 2017, reduced reliance on cash bail by directing judges and commissioners to (1) release arrestees with conditions other than cash bail or (2) order them held without bond if they pose a threat to public safety. Effective July 1, 2017.",
+      "major": true,
+      "source": {
+        "title": "C00A00 Judiciary: Analysis of the FY 2021 Maryland Executive Budget, 2020",
+        "url": "https://mgaleg.maryland.gov/Pubs/BudgetFiscal/2021fy-budget-docs-operating-C00A00-Judiciary.pdf",
+        "author": "Maryland Department of Legislative Services",
+        "published": null,
+        "page": "p. 11"
+      }
+    }
+  ]
+}

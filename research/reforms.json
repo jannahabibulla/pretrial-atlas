@@ -1,0 +1,28 @@
+[
+  {
+    "state": "NJ",
+    "date": "2017-01-01",
+    "title": "Criminal Justice Reform takes effect",
+    "description": "The Criminal Justice Reform Act (P.L.2014, c.31) took effect statewide, replacing reliance on money bail with risk-based release decisions and authorizing preventive detention.",
+    "major": true,
+    "source": {
+      "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2018",
+      "url": "https://www.njcourts.gov/sites/default/files/2018cjrannual.pdf",
+      "author": "New Jersey Judiciary",
+      "published": "2019-04"
+    }
+  },
+  {
+    "state": "KY",
+    "date": "2024-01-01",
+    "title": "Pre-Arraignment Release Protocol replaces administrative release",
+    "description": "A Supreme Court Pre-Arraignment Release Protocol replaced the previously authorized administrative release protocols (later amended by Orders 2024-42 and 2025-22).",
+    "major": false,
+    "source": {
+      "title": "Kentucky Supreme Court Order 2025-22",
+      "url": "https://www.kycourts.gov/Courts/Supreme-Court/Supreme%20Court%20Orders/202522.pdf",
+      "author": "Supreme Court of Kentucky",
+      "published": null
+    }
+  }
+]

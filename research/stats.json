@@ -1,0 +1,2440 @@
+{
+  "NJ": {
+    "metrics": [
+      {
+        "key": "pretrial_jail_population",
+        "label": "Pretrial jail population (Dec 31 count)",
+        "unit": "people",
+        "year": 2015,
+        "value": 8899,
+        "asOf": "2015-12-31",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2018",
+          "url": "https://www.njcourts.gov/sites/default/files/2018cjrannual.pdf",
+          "page": "PDF p. 39-40 (Fig. 17)",
+          "author": "New Jersey Judiciary",
+          "published": "2019-04"
+        },
+        "notes": "Statewide county-jail pretrial population on Dec 31, from the 2018 report's chart. Not comparable to the October one-day snapshot used from 2019 on. The 2017 report gives slightly different figures for nearby dates (8,894 to 7,173 to 5,743), which appear to be Jan 1 counts."
+      },
+      {
+        "key": "pretrial_jail_population",
+        "label": "Pretrial jail population (Dec 31 count)",
+        "unit": "people",
+        "year": 2016,
+        "value": 7058,
+        "asOf": "2016-12-31",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2018",
+          "url": "https://www.njcourts.gov/sites/default/files/2018cjrannual.pdf",
+          "page": "PDF p. 39-40 (Fig. 17)",
+          "author": "New Jersey Judiciary",
+          "published": "2019-04"
+        },
+        "notes": "Statewide county-jail pretrial population on Dec 31, from the 2018 report's chart. Not comparable to the October one-day snapshot used from 2019 on. The 2017 report gives slightly different figures for nearby dates (8,894 to 7,173 to 5,743), which appear to be Jan 1 counts."
+      },
+      {
+        "key": "pretrial_jail_population",
+        "label": "Pretrial jail population (Dec 31 count)",
+        "unit": "people",
+        "year": 2017,
+        "value": 5718,
+        "asOf": "2017-12-31",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2018",
+          "url": "https://www.njcourts.gov/sites/default/files/2018cjrannual.pdf",
+          "page": "PDF p. 39-40 (Fig. 17)",
+          "author": "New Jersey Judiciary",
+          "published": "2019-04"
+        },
+        "notes": "Statewide county-jail pretrial population on Dec 31, from the 2018 report's chart. Not comparable to the October one-day snapshot used from 2019 on. The 2017 report gives slightly different figures for nearby dates (8,894 to 7,173 to 5,743), which appear to be Jan 1 counts."
+      },
+      {
+        "key": "pretrial_jail_population",
+        "label": "Pretrial jail population (Dec 31 count)",
+        "unit": "people",
+        "year": 2018,
+        "value": 4995,
+        "asOf": "2018-12-31",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2018",
+          "url": "https://www.njcourts.gov/sites/default/files/2018cjrannual.pdf",
+          "page": "PDF p. 39-40 (Fig. 17)",
+          "author": "New Jersey Judiciary",
+          "published": "2019-04"
+        },
+        "notes": "Statewide county-jail pretrial population on Dec 31, from the 2018 report's chart. Not comparable to the October one-day snapshot used from 2019 on. The 2017 report gives slightly different figures for nearby dates (8,894 to 7,173 to 5,743), which appear to be Jan 1 counts."
+      },
+      {
+        "key": "pretrial_population_change_pct",
+        "label": "Change in pretrial jail population vs. Jan 1, 2017",
+        "unit": "percent",
+        "year": 2017,
+        "value": -20,
+        "asOf": "Jan 1, 2017 to Jan 1, 2018",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, Calendar Year 2017",
+          "url": "https://www.njcourts.gov/sites/default/files/2017cjrannual.pdf",
+          "page": "PDF p. 5 (printed p. 4); PDF p. 20",
+          "author": "New Jersey Judiciary",
+          "published": "2018-02"
+        },
+        "notes": "Baseline: Jan 1, 2017. Same report: -35% from Jan 1, 2015 to Jan 1, 2018."
+      },
+      {
+        "key": "pretrial_population_change_pct_since_2015",
+        "label": "Change in pretrial jail population vs. Jan 1, 2015",
+        "unit": "percent",
+        "year": 2017,
+        "value": -35,
+        "asOf": "Jan 1, 2015 to Jan 1, 2018",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, Calendar Year 2017",
+          "url": "https://www.njcourts.gov/sites/default/files/2017cjrannual.pdf",
+          "page": "PDF p. 5 (printed p. 4)",
+          "author": "New Jersey Judiciary",
+          "published": "2018-02"
+        },
+        "notes": "Baseline: Jan 1, 2015."
+      },
+      {
+        "key": "pretrial_population_change_pct",
+        "label": "Change in pretrial jail population vs. Dec 31, 2017",
+        "unit": "percent",
+        "year": 2018,
+        "value": -13,
+        "asOf": "Dec 31, 2017 to Dec 31, 2018",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2018",
+          "url": "https://www.njcourts.gov/sites/default/files/2018cjrannual.pdf",
+          "page": "PDF p. 39",
+          "author": "New Jersey Judiciary",
+          "published": "2019-04"
+        },
+        "notes": "Baseline: Dec 31, 2017 (5,718 to 4,995)."
+      },
+      {
+        "key": "pretrial_population_change_pct_since_2015",
+        "label": "Change in pretrial jail population vs. Dec 31, 2015",
+        "unit": "percent",
+        "year": 2018,
+        "value": -43.9,
+        "asOf": "Dec 31, 2015 to Dec 31, 2018",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2018",
+          "url": "https://www.njcourts.gov/sites/default/files/2018cjrannual.pdf",
+          "page": "PDF p. 39-40",
+          "author": "New Jersey Judiciary",
+          "published": "2019-04"
+        },
+        "notes": "Baseline: Dec 31, 2015."
+      },
+      {
+        "key": "total_jail_population",
+        "label": "Total county jail population (one-day October snapshot)",
+        "unit": "people",
+        "year": 2018,
+        "value": 8482,
+        "asOf": "2018-10-03",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2019",
+          "url": "https://www.njcourts.gov/sites/default/files/cjrannualreport2019.pdf",
+          "page": "PDF p. 17",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "All inmates (pretrial, sentenced, and other), on the first Wednesday in October. 2012 pre-reform baseline from the same study: 15,006 (Oct 3, 2012)."
+      },
+      {
+        "key": "total_jail_population",
+        "label": "Total county jail population (one-day October snapshot)",
+        "unit": "people",
+        "year": 2019,
+        "value": 7937,
+        "asOf": "2019-10-02",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2019",
+          "url": "https://www.njcourts.gov/sites/default/files/cjrannualreport2019.pdf",
+          "page": "PDF p. 17",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "All inmates (pretrial, sentenced, and other), on the first Wednesday in October. 2012 pre-reform baseline from the same study: 15,006 (Oct 3, 2012)."
+      },
+      {
+        "key": "total_jail_population",
+        "label": "Total county jail population (one-day October snapshot)",
+        "unit": "people",
+        "year": 2020,
+        "value": 8930,
+        "asOf": "2020-10-07",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2020",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/2020cjrannual.pdf",
+          "page": "PDF p. 19",
+          "author": "New Jersey Judiciary",
+          "published": "2021-10"
+        },
+        "notes": "All inmates (pretrial, sentenced, and other), on the first Wednesday in October. 2012 pre-reform baseline from the same study: 15,006 (Oct 3, 2012)."
+      },
+      {
+        "key": "total_jail_population",
+        "label": "Total county jail population (one-day October snapshot)",
+        "unit": "people",
+        "year": 2021,
+        "value": 8643,
+        "asOf": "2021-10-06",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2021",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr2021.pdf",
+          "page": "PDF p. 26",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "All inmates (pretrial, sentenced, and other), on the first Wednesday in October. 2012 pre-reform baseline from the same study: 15,006 (Oct 3, 2012)."
+      },
+      {
+        "key": "total_jail_population",
+        "label": "Total county jail population (one-day October snapshot)",
+        "unit": "people",
+        "year": 2022,
+        "value": 9340,
+        "asOf": "2022-10-05",
+        "source": {
+          "title": "Criminal Justice Reform Report to the Governor and the Legislature, 2022-2024",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr-report-2022-2024.pdf",
+          "page": "PDF p. 23-24 (Fig. 10)",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "All inmates (pretrial, sentenced, and other), on the first Wednesday in October. 2012 pre-reform baseline from the same study: 15,006 (Oct 3, 2012)."
+      },
+      {
+        "key": "total_jail_population",
+        "label": "Total county jail population (one-day October snapshot)",
+        "unit": "people",
+        "year": 2023,
+        "value": 8750,
+        "asOf": "2023-10-04",
+        "source": {
+          "title": "Criminal Justice Reform Report to the Governor and the Legislature, 2022-2024",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr-report-2022-2024.pdf",
+          "page": "PDF p. 24 (Fig. 10)",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "All inmates (pretrial, sentenced, and other), on the first Wednesday in October. 2012 pre-reform baseline from the same study: 15,006 (Oct 3, 2012)."
+      },
+      {
+        "key": "total_jail_population",
+        "label": "Total county jail population (one-day October snapshot)",
+        "unit": "people",
+        "year": 2024,
+        "value": 8883,
+        "asOf": "2024-10-02",
+        "source": {
+          "title": "Criminal Justice Reform Report to the Governor and the Legislature, 2022-2024",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr-report-2022-2024.pdf",
+          "page": "PDF p. 24 (Fig. 10)",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "All inmates (pretrial, sentenced, and other), on the first Wednesday in October. 2012 pre-reform baseline from the same study: 15,006 (Oct 3, 2012)."
+      },
+      {
+        "key": "total_jail_population",
+        "label": "Total county jail population (one-day October snapshot)",
+        "unit": "people",
+        "year": 2025,
+        "value": 8971,
+        "asOf": "2025-10-01",
+        "source": {
+          "title": "Criminal Justice Reform 2024-2025 Annual Report to the Governor and the Legislature",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr-report-2025.pdf",
+          "page": "PDF p. 13",
+          "author": "New Jersey Judiciary",
+          "published": "2026-11"
+        },
+        "notes": "All inmates (pretrial, sentenced, and other), on the first Wednesday in October. 2012 pre-reform baseline from the same study: 15,006 (Oct 3, 2012)."
+      },
+      {
+        "key": "pretrial_jail_population_superior",
+        "label": "Pretrial jail population, pending Superior Court case (October snapshot)",
+        "unit": "people",
+        "year": 2019,
+        "value": 5556,
+        "asOf": "2019-10-02",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2019",
+          "url": "https://www.njcourts.gov/sites/default/files/cjrannualreport2019.pdf",
+          "page": "PDF p. 19 (Fig. 11)",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "Report says 75.4% of the jail population was pretrial."
+      },
+      {
+        "key": "pretrial_jail_population_municipal",
+        "label": "Pretrial jail population, pending Municipal Court case (October snapshot)",
+        "unit": "people",
+        "year": 2019,
+        "value": 381,
+        "asOf": "2019-10-02",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2019",
+          "url": "https://www.njcourts.gov/sites/default/files/cjrannualreport2019.pdf",
+          "page": "PDF p. 19 (Fig. 11)",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "Report says 75.4% of the jail population was pretrial."
+      },
+      {
+        "key": "pretrial_jail_population_superior",
+        "label": "Pretrial jail population, pending Superior Court case (October snapshot)",
+        "unit": "people",
+        "year": 2020,
+        "value": 7139,
+        "asOf": "2020-10-07",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2020",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/2020cjrannual.pdf",
+          "page": "PDF p. 20-21 (Fig. 11)",
+          "author": "New Jersey Judiciary",
+          "published": "2021-10"
+        },
+        "notes": "Report says 82.6% of the jail population was pretrial."
+      },
+      {
+        "key": "pretrial_jail_population_municipal",
+        "label": "Pretrial jail population, pending Municipal Court case (October snapshot)",
+        "unit": "people",
+        "year": 2020,
+        "value": 202,
+        "asOf": "2020-10-07",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2020",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/2020cjrannual.pdf",
+          "page": "PDF p. 20-21 (Fig. 11)",
+          "author": "New Jersey Judiciary",
+          "published": "2021-10"
+        },
+        "notes": "Report says 82.6% of the jail population was pretrial."
+      },
+      {
+        "key": "pretrial_jail_population_superior",
+        "label": "Pretrial jail population, pending Superior Court case (October snapshot)",
+        "unit": "people",
+        "year": 2021,
+        "value": 7096,
+        "asOf": "2021-10-06",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2021",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr2021.pdf",
+          "page": "PDF p. 28",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "Report says 85.0% of the jail population was pretrial."
+      },
+      {
+        "key": "pretrial_jail_population_municipal",
+        "label": "Pretrial jail population, pending Municipal Court case (October snapshot)",
+        "unit": "people",
+        "year": 2021,
+        "value": 210,
+        "asOf": "2021-10-06",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2021",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr2021.pdf",
+          "page": "PDF p. 28",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "Report says 85.0% of the jail population was pretrial."
+      },
+      {
+        "key": "pretrial_jail_population_superior",
+        "label": "Pretrial jail population, pending Superior Court case (October snapshot)",
+        "unit": "people",
+        "year": 2022,
+        "value": 7253,
+        "asOf": "2022-10-05",
+        "source": {
+          "title": "Criminal Justice Reform Report to the Governor and the Legislature, 2022-2024",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr-report-2022-2024.pdf",
+          "page": "PDF p. 26 (Fig. 12)",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "Read from chart labels. The custody-status chart total (9,268) is lower than the headline population of 9,340."
+      },
+      {
+        "key": "pretrial_jail_population_municipal",
+        "label": "Pretrial jail population, pending Municipal Court case (October snapshot)",
+        "unit": "people",
+        "year": 2022,
+        "value": 248,
+        "asOf": "2022-10-05",
+        "source": {
+          "title": "Criminal Justice Reform Report to the Governor and the Legislature, 2022-2024",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr-report-2022-2024.pdf",
+          "page": "PDF p. 26 (Fig. 12)",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "Read from chart labels. The custody-status chart total (9,268) is lower than the headline population of 9,340."
+      },
+      {
+        "key": "pretrial_jail_population_superior",
+        "label": "Pretrial jail population, pending Superior Court case (October snapshot)",
+        "unit": "people",
+        "year": 2023,
+        "value": 6912,
+        "asOf": "2023-10-04",
+        "source": {
+          "title": "Criminal Justice Reform Report to the Governor and the Legislature, 2022-2024",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr-report-2022-2024.pdf",
+          "page": "PDF p. 26 (Fig. 12A)",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "Read from chart labels. The custody-status chart total (8,662) is lower than the headline population of 8,750."
+      },
+      {
+        "key": "pretrial_jail_population_municipal",
+        "label": "Pretrial jail population, pending Municipal Court case (October snapshot)",
+        "unit": "people",
+        "year": 2023,
+        "value": 349,
+        "asOf": "2023-10-04",
+        "source": {
+          "title": "Criminal Justice Reform Report to the Governor and the Legislature, 2022-2024",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr-report-2022-2024.pdf",
+          "page": "PDF p. 26 (Fig. 12A)",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "Read from chart labels. The custody-status chart total (8,662) is lower than the headline population of 8,750."
+      },
+      {
+        "key": "pretrial_jail_population_superior",
+        "label": "Pretrial jail population, pending Superior Court case (October snapshot)",
+        "unit": "people",
+        "year": 2024,
+        "value": 6949,
+        "asOf": "2024-10-02",
+        "source": {
+          "title": "Criminal Justice Reform Report to the Governor and the Legislature, 2022-2024",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr-report-2022-2024.pdf",
+          "page": "PDF p. 27 (Fig. 12B)",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "Read from chart labels. The custody-status chart total (8,792) is lower than the headline population of 8,883."
+      },
+      {
+        "key": "pretrial_jail_population_municipal",
+        "label": "Pretrial jail population, pending Municipal Court case (October snapshot)",
+        "unit": "people",
+        "year": 2024,
+        "value": 368,
+        "asOf": "2024-10-02",
+        "source": {
+          "title": "Criminal Justice Reform Report to the Governor and the Legislature, 2022-2024",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr-report-2022-2024.pdf",
+          "page": "PDF p. 27 (Fig. 12B)",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "Read from chart labels. The custody-status chart total (8,792) is lower than the headline population of 8,883."
+      },
+      {
+        "key": "pretrial_jail_population_superior",
+        "label": "Pretrial jail population, pending Superior Court case (October snapshot)",
+        "unit": "people",
+        "year": 2025,
+        "value": 6597,
+        "asOf": "2025-10-01",
+        "source": {
+          "title": "Criminal Justice Reform 2024-2025 Annual Report to the Governor and the Legislature",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr-report-2025.pdf",
+          "page": "PDF p. 15 (Fig. 12)",
+          "author": "New Jersey Judiciary",
+          "published": "2026-11"
+        },
+        "notes": "The custody-status chart total (8,715) is lower than the headline population of 8,971."
+      },
+      {
+        "key": "pretrial_jail_population_municipal",
+        "label": "Pretrial jail population, pending Municipal Court case (October snapshot)",
+        "unit": "people",
+        "year": 2025,
+        "value": 408,
+        "asOf": "2025-10-01",
+        "source": {
+          "title": "Criminal Justice Reform 2024-2025 Annual Report to the Governor and the Legislature",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr-report-2025.pdf",
+          "page": "PDF p. 15 (Fig. 12)",
+          "author": "New Jersey Judiciary",
+          "published": "2026-11"
+        },
+        "notes": "The custody-status chart total (8,715) is lower than the headline population of 8,971."
+      },
+      {
+        "key": "pretrial_share_of_jail_population_pct",
+        "label": "Share of jail population that was pretrial (October snapshot)",
+        "unit": "percent",
+        "year": 2019,
+        "value": 75.4,
+        "asOf": "2019-10-02",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2019",
+          "url": "https://www.njcourts.gov/sites/default/files/cjrannualreport2019.pdf",
+          "page": "PDF p. 19",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": ""
+      },
+      {
+        "key": "pretrial_share_of_jail_population_pct",
+        "label": "Share of jail population that was pretrial (October snapshot)",
+        "unit": "percent",
+        "year": 2020,
+        "value": 82.6,
+        "asOf": "2020-10-07",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2020",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/2020cjrannual.pdf",
+          "page": "PDF p. 20",
+          "author": "New Jersey Judiciary",
+          "published": "2021-10"
+        },
+        "notes": ""
+      },
+      {
+        "key": "pretrial_share_of_jail_population_pct",
+        "label": "Share of jail population that was pretrial (October snapshot)",
+        "unit": "percent",
+        "year": 2021,
+        "value": 85.0,
+        "asOf": "2021-10-06",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2021",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr2021.pdf",
+          "page": "PDF p. 28",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": ""
+      },
+      {
+        "key": "defendants_processed",
+        "label": "Defendants issued a complaint-warrant (CJR-eligible)",
+        "unit": "people",
+        "year": 2017,
+        "value": 44319,
+        "asOf": "calendar year 2017",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, Calendar Year 2017",
+          "url": "https://www.njcourts.gov/sites/default/files/2017cjrannual.pdf",
+          "page": "PDF p. 5 (printed p. 4)",
+          "author": "New Jersey Judiciary",
+          "published": "2018-02"
+        },
+        "notes": "CJR-eligible defendants issued a complaint-warrant. The 2017 report gives 142,663 total defendants (warrants plus summonses). Later reports revise 2017 down (e.g. 2020 report: 138,763 total, 29.1% warrants) because of data refreshes and expungements."
+      },
+      {
+        "key": "defendants_processed",
+        "label": "Defendants issued a complaint-warrant (CJR-eligible)",
+        "unit": "people",
+        "year": 2018,
+        "value": 44383,
+        "asOf": "calendar year 2018",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2018",
+          "url": "https://www.njcourts.gov/sites/default/files/2018cjrannual.pdf",
+          "page": "PDF p. 8-9",
+          "author": "New Jersey Judiciary",
+          "published": "2019-04"
+        },
+        "notes": "CJR-eligible defendants issued a complaint-warrant, out of 135,009 total. The 2019 report later gives 40,750 for 2018."
+      },
+      {
+        "key": "defendants_processed",
+        "label": "Defendants issued a complaint-warrant (CJR-eligible)",
+        "unit": "people",
+        "year": 2019,
+        "value": 36866,
+        "asOf": "calendar year 2019",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2020",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/2020cjrannual.pdf",
+          "page": "PDF p. 15",
+          "author": "New Jersey Judiciary",
+          "published": "2021-10"
+        },
+        "notes": "Reported in the 2020 report: 36,866 of 117,393 defendants (31.4%) received a complaint-warrant."
+      },
+      {
+        "key": "defendants_processed",
+        "label": "Defendants issued a complaint-warrant (CJR-eligible)",
+        "unit": "people",
+        "year": 2020,
+        "value": 32896,
+        "asOf": "calendar year 2020",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2020",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/2020cjrannual.pdf",
+          "page": "PDF p. 33-34",
+          "author": "New Jersey Judiciary",
+          "published": "2021-10"
+        },
+        "notes": "Defendants charged on a warrant Jan 1-Dec 31, 2020, out of 95,231 charged by summons or warrant."
+      },
+      {
+        "key": "defendants_processed",
+        "label": "Defendants issued a complaint-warrant (CJR-eligible)",
+        "unit": "people",
+        "year": 2021,
+        "value": 32880,
+        "asOf": "calendar year 2021",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2021",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr2021.pdf",
+          "page": "PDF p. 40",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "Defendants charged on a complaint-warrant in 2021. Another 41,604 were issued a complaint-summons."
+      },
+      {
+        "key": "defendants_processed",
+        "label": "Defendants issued a complaint-warrant (CJR-eligible)",
+        "unit": "people",
+        "year": 2022,
+        "value": 32998,
+        "asOf": "calendar year 2022",
+        "source": {
+          "title": "Criminal Justice Reform Report to the Governor and the Legislature, 2022-2024",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr-report-2022-2024.pdf",
+          "page": "PDF p. 12",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "Excludes complaints expunged at the time of data extraction."
+      },
+      {
+        "key": "defendants_processed",
+        "label": "Defendants issued a complaint-warrant (CJR-eligible)",
+        "unit": "people",
+        "year": 2023,
+        "value": 25505,
+        "asOf": "calendar year 2023",
+        "source": {
+          "title": "Criminal Justice Reform Report to the Governor and the Legislature, 2022-2024",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr-report-2022-2024.pdf",
+          "page": "PDF p. 11",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "Low point in the series. Excludes complaints expunged at the time of extraction."
+      },
+      {
+        "key": "defendants_processed",
+        "label": "Defendants issued a complaint-warrant (CJR-eligible)",
+        "unit": "people",
+        "year": 2024,
+        "value": 39111,
+        "asOf": "calendar year 2024",
+        "source": {
+          "title": "Criminal Justice Reform 2024-2025 Annual Report to the Governor and the Legislature",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr-report-2025.pdf",
+          "page": "PDF p. 4",
+          "author": "New Jersey Judiciary",
+          "published": "2026-11"
+        },
+        "notes": "Excludes complaints expunged at the time of extraction. The same report's Fig. 7 (race breakdown) shows 32,298 warrants for 2024. That count may be built differently; the text figure is used here."
+      },
+      {
+        "key": "defendants_charged_total",
+        "label": "Defendants charged (complaint-warrant or complaint-summons)",
+        "unit": "people",
+        "year": 2017,
+        "value": 142663,
+        "asOf": "calendar year 2017",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, Calendar Year 2017",
+          "url": "https://www.njcourts.gov/sites/default/files/2017cjrannual.pdf",
+          "page": "PDF p. 5 (printed p. 4)",
+          "author": "New Jersey Judiciary",
+          "published": "2018-02"
+        },
+        "notes": ""
+      },
+      {
+        "key": "defendants_charged_total",
+        "label": "Defendants charged (complaint-warrant or complaint-summons)",
+        "unit": "people",
+        "year": 2018,
+        "value": 135009,
+        "asOf": "calendar year 2018",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2018",
+          "url": "https://www.njcourts.gov/sites/default/files/2018cjrannual.pdf",
+          "page": "PDF p. 9",
+          "author": "New Jersey Judiciary",
+          "published": "2019-04"
+        },
+        "notes": ""
+      },
+      {
+        "key": "defendants_charged_total",
+        "label": "Defendants charged (complaint-warrant or complaint-summons)",
+        "unit": "people",
+        "year": 2019,
+        "value": 117393,
+        "asOf": "calendar year 2019",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2020",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/2020cjrannual.pdf",
+          "page": "PDF p. 15 (Fig. 5)",
+          "author": "New Jersey Judiciary",
+          "published": "2021-10"
+        },
+        "notes": ""
+      },
+      {
+        "key": "defendants_charged_total",
+        "label": "Defendants charged (complaint-warrant or complaint-summons)",
+        "unit": "people",
+        "year": 2020,
+        "value": 95231,
+        "asOf": "calendar year 2020",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2020",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/2020cjrannual.pdf",
+          "page": "PDF p. 34 (Fig. 23)",
+          "author": "New Jersey Judiciary",
+          "published": "2021-10"
+        },
+        "notes": ""
+      },
+      {
+        "key": "detention_motions_filed",
+        "label": "Motions for pretrial detention filed",
+        "unit": "motions",
+        "year": 2017,
+        "value": 19366,
+        "asOf": "calendar year 2017",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, Calendar Year 2017",
+          "url": "https://www.njcourts.gov/sites/default/files/2017cjrannual.pdf",
+          "page": "PDF p. 5, 15",
+          "author": "New Jersey Judiciary",
+          "published": "2018-02"
+        },
+        "notes": "Of the 19,366 motions, 5,350 were withdrawn or dismissed. Judges granted 8,043 (57.4% of decided motions) and denied 5,973."
+      },
+      {
+        "key": "defendants_detained",
+        "label": "Defendants ordered detained (detention motions granted)",
+        "unit": "people",
+        "year": 2017,
+        "value": 8043,
+        "asOf": "calendar year 2017",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, Calendar Year 2017",
+          "url": "https://www.njcourts.gov/sites/default/files/2017cjrannual.pdf",
+          "page": "PDF p. 5, 15",
+          "author": "New Jersey Judiciary",
+          "published": "2018-02"
+        },
+        "notes": "Of the 19,366 motions, 5,350 were withdrawn or dismissed. Judges granted 8,043 (57.4% of decided motions) and denied 5,973."
+      },
+      {
+        "key": "detention_motions_filed",
+        "label": "Motions for pretrial detention filed",
+        "unit": "motions",
+        "year": 2018,
+        "value": 21749,
+        "asOf": "calendar year 2018",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2018",
+          "url": "https://www.njcourts.gov/sites/default/files/2018cjrannual.pdf",
+          "page": "PDF p. 9, 35",
+          "author": "New Jersey Judiciary",
+          "published": "2019-04"
+        },
+        "notes": "4,819 withdrawn or dismissed. Granted 8,669 (51.2% of decided), denied 8,261. The 2019 report later revises 2018 to 21,422 filed and 8,797 granted."
+      },
+      {
+        "key": "defendants_detained",
+        "label": "Defendants ordered detained (detention motions granted)",
+        "unit": "people",
+        "year": 2018,
+        "value": 8669,
+        "asOf": "calendar year 2018",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2018",
+          "url": "https://www.njcourts.gov/sites/default/files/2018cjrannual.pdf",
+          "page": "PDF p. 9, 35",
+          "author": "New Jersey Judiciary",
+          "published": "2019-04"
+        },
+        "notes": "4,819 withdrawn or dismissed. Granted 8,669 (51.2% of decided), denied 8,261. The 2019 report later revises 2018 to 21,422 filed and 8,797 granted."
+      },
+      {
+        "key": "detention_motions_filed",
+        "label": "Motions for pretrial detention filed",
+        "unit": "motions",
+        "year": 2019,
+        "value": 19487,
+        "asOf": "calendar year 2019",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2019",
+          "url": "https://www.njcourts.gov/sites/default/files/cjrannualreport2019.pdf",
+          "page": "PDF p. 28",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "4,454 withdrawn or dismissed. Granted 7,456 (49.6% of decided), denied 7,577."
+      },
+      {
+        "key": "defendants_detained",
+        "label": "Defendants ordered detained (detention motions granted)",
+        "unit": "people",
+        "year": 2019,
+        "value": 7456,
+        "asOf": "calendar year 2019",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2019",
+          "url": "https://www.njcourts.gov/sites/default/files/cjrannualreport2019.pdf",
+          "page": "PDF p. 28",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "4,454 withdrawn or dismissed. Granted 7,456 (49.6% of decided), denied 7,577."
+      },
+      {
+        "key": "detention_motions_filed",
+        "label": "Motions for pretrial detention filed",
+        "unit": "motions",
+        "year": 2020,
+        "value": 15267,
+        "asOf": "calendar year 2020",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2020",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/2020cjrannual.pdf",
+          "page": "PDF p. 31",
+          "author": "New Jersey Judiciary",
+          "published": "2021-10"
+        },
+        "notes": "2,616 withdrawn or dismissed. Granted 6,604 (47.8% of decided), denied 6,047."
+      },
+      {
+        "key": "defendants_detained",
+        "label": "Defendants ordered detained (detention motions granted)",
+        "unit": "people",
+        "year": 2020,
+        "value": 6604,
+        "asOf": "calendar year 2020",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2020",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/2020cjrannual.pdf",
+          "page": "PDF p. 31",
+          "author": "New Jersey Judiciary",
+          "published": "2021-10"
+        },
+        "notes": "2,616 withdrawn or dismissed. Granted 6,604 (47.8% of decided), denied 6,047."
+      },
+      {
+        "key": "detention_motions_filed",
+        "label": "Motions for pretrial detention filed",
+        "unit": "motions",
+        "year": 2021,
+        "value": 15439,
+        "asOf": "calendar year 2021",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2021",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr2021.pdf",
+          "page": "PDF p. 39-40",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "2,613 withdrawn or dismissed. Granted 6,817 (53.1% of decided), denied 6,009."
+      },
+      {
+        "key": "defendants_detained",
+        "label": "Defendants ordered detained (detention motions granted)",
+        "unit": "people",
+        "year": 2021,
+        "value": 6817,
+        "asOf": "calendar year 2021",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2021",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr2021.pdf",
+          "page": "PDF p. 39-40",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "2,613 withdrawn or dismissed. Granted 6,817 (53.1% of decided), denied 6,009."
+      },
+      {
+        "key": "detention_motion_grant_rate_pct",
+        "label": "Detention motions granted, % of decided motions",
+        "unit": "percent",
+        "year": 2017,
+        "value": 57.4,
+        "asOf": "calendar year 2017",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, Calendar Year 2017",
+          "url": "https://www.njcourts.gov/sites/default/files/2017cjrannual.pdf",
+          "page": "PDF p. 15",
+          "author": "New Jersey Judiciary",
+          "published": "2018-02"
+        },
+        "notes": "Denominator excludes motions withdrawn or dismissed."
+      },
+      {
+        "key": "detention_motion_grant_rate_pct",
+        "label": "Detention motions granted, % of decided motions",
+        "unit": "percent",
+        "year": 2018,
+        "value": 51.2,
+        "asOf": "calendar year 2018",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2018",
+          "url": "https://www.njcourts.gov/sites/default/files/2018cjrannual.pdf",
+          "page": "PDF p. 35",
+          "author": "New Jersey Judiciary",
+          "published": "2019-04"
+        },
+        "notes": "Denominator excludes motions withdrawn or dismissed."
+      },
+      {
+        "key": "detention_motion_grant_rate_pct",
+        "label": "Detention motions granted, % of decided motions",
+        "unit": "percent",
+        "year": 2019,
+        "value": 49.6,
+        "asOf": "calendar year 2019",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2019",
+          "url": "https://www.njcourts.gov/sites/default/files/cjrannualreport2019.pdf",
+          "page": "PDF p. 28",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "Denominator excludes motions withdrawn or dismissed."
+      },
+      {
+        "key": "detention_motion_grant_rate_pct",
+        "label": "Detention motions granted, % of decided motions",
+        "unit": "percent",
+        "year": 2020,
+        "value": 47.8,
+        "asOf": "calendar year 2020",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2020",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/2020cjrannual.pdf",
+          "page": "PDF p. 31",
+          "author": "New Jersey Judiciary",
+          "published": "2021-10"
+        },
+        "notes": "Denominator excludes motions withdrawn or dismissed."
+      },
+      {
+        "key": "detention_motion_grant_rate_pct",
+        "label": "Detention motions granted, % of decided motions",
+        "unit": "percent",
+        "year": 2021,
+        "value": 53.1,
+        "asOf": "calendar year 2021",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2021",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr2021.pdf",
+          "page": "PDF p. 39",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "Denominator excludes motions withdrawn or dismissed."
+      },
+      {
+        "key": "detention_motion_filing_rate_pct",
+        "label": "Detention motions filed, % of complaint-warrant cases",
+        "unit": "percent",
+        "year": 2017,
+        "value": 43.7,
+        "asOf": "calendar year 2017",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2018",
+          "url": "https://www.njcourts.gov/sites/default/files/2018cjrannual.pdf",
+          "page": "PDF p. 35",
+          "author": "New Jersey Judiciary",
+          "published": "2019-04"
+        },
+        "notes": "Reports revise prior years: the 2019 report gives 46% for 2019, while the 2020 report gives 44% for 2019; the 2021 report gives 46.4% for 2020. 2019 is left out because of that conflict."
+      },
+      {
+        "key": "detention_motion_filing_rate_pct",
+        "label": "Detention motions filed, % of complaint-warrant cases",
+        "unit": "percent",
+        "year": 2018,
+        "value": 49,
+        "asOf": "calendar year 2018",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2018",
+          "url": "https://www.njcourts.gov/sites/default/files/2018cjrannual.pdf",
+          "page": "PDF p. 35",
+          "author": "New Jersey Judiciary",
+          "published": "2019-04"
+        },
+        "notes": "Reports revise prior years: the 2019 report gives 46% for 2019, while the 2020 report gives 44% for 2019; the 2021 report gives 46.4% for 2020. 2019 is left out because of that conflict."
+      },
+      {
+        "key": "detention_motion_filing_rate_pct",
+        "label": "Detention motions filed, % of complaint-warrant cases",
+        "unit": "percent",
+        "year": 2020,
+        "value": 44.6,
+        "asOf": "calendar year 2020",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2020",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/2020cjrannual.pdf",
+          "page": "PDF p. 31",
+          "author": "New Jersey Judiciary",
+          "published": "2021-10"
+        },
+        "notes": "Reports revise prior years: the 2019 report gives 46% for 2019, while the 2020 report gives 44% for 2019; the 2021 report gives 46.4% for 2020. 2019 is left out because of that conflict."
+      },
+      {
+        "key": "detention_motion_filing_rate_pct",
+        "label": "Detention motions filed, % of complaint-warrant cases",
+        "unit": "percent",
+        "year": 2021,
+        "value": 47.0,
+        "asOf": "calendar year 2021",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2021",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr2021.pdf",
+          "page": "PDF p. 39-40",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "Reports revise prior years: the 2019 report gives 46% for 2019, while the 2020 report gives 44% for 2019; the 2021 report gives 46.4% for 2020. 2019 is left out because of that conflict."
+      },
+      {
+        "key": "release_rate_pct",
+        "label": "Released pretrial, % of complaint-warrant defendants",
+        "unit": "percent",
+        "year": 2017,
+        "value": 81.3,
+        "asOf": "calendar year 2017",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, Calendar Year 2017",
+          "url": "https://www.njcourts.gov/sites/default/files/2017cjrannual.pdf",
+          "page": "PDF p. 5",
+          "author": "New Jersey Judiciary",
+          "published": "2018-02"
+        },
+        "notes": "Detention rate 18.1%."
+      },
+      {
+        "key": "release_rate_pct",
+        "label": "Released pretrial, % of complaint-warrant defendants",
+        "unit": "percent",
+        "year": 2018,
+        "value": 80.2,
+        "asOf": "calendar year 2018",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2018",
+          "url": "https://www.njcourts.gov/sites/default/files/2018cjrannual.pdf",
+          "page": "PDF p. 9",
+          "author": "New Jersey Judiciary",
+          "published": "2019-04"
+        },
+        "notes": "Detention rate 19.5%."
+      },
+      {
+        "key": "release_rate_pct",
+        "label": "Released pretrial, % of complaint-warrant defendants",
+        "unit": "percent",
+        "year": 2021,
+        "value": 79.0,
+        "asOf": "calendar year 2021",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2021",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr2021.pdf",
+          "page": "PDF p. 40",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "Detention rate 20.7%."
+      },
+      {
+        "key": "release_rate_all_defendants_pct",
+        "label": "Released pretrial, % of all defendants (summons + warrant)",
+        "unit": "percent",
+        "year": 2017,
+        "value": 94.2,
+        "asOf": "calendar year 2017",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, Calendar Year 2017",
+          "url": "https://www.njcourts.gov/sites/default/files/2017cjrannual.pdf",
+          "page": "PDF p. 5, 16",
+          "author": "New Jersey Judiciary",
+          "published": "2018-02"
+        },
+        "notes": ""
+      },
+      {
+        "key": "release_rate_all_defendants_pct",
+        "label": "Released pretrial, % of all defendants (summons + warrant)",
+        "unit": "percent",
+        "year": 2018,
+        "value": 93.5,
+        "asOf": "calendar year 2018",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2018",
+          "url": "https://www.njcourts.gov/sites/default/files/2018cjrannual.pdf",
+          "page": "PDF p. 9",
+          "author": "New Jersey Judiciary",
+          "published": "2019-04"
+        },
+        "notes": ""
+      },
+      {
+        "key": "detention_rate_all_defendants_pct",
+        "label": "Ordered detained, % of all defendants (summons + warrant)",
+        "unit": "percent",
+        "year": 2017,
+        "value": 5.6,
+        "asOf": "calendar year 2017",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, Calendar Year 2017",
+          "url": "https://www.njcourts.gov/sites/default/files/2017cjrannual.pdf",
+          "page": "PDF p. 5",
+          "author": "New Jersey Judiciary",
+          "published": "2018-02"
+        },
+        "notes": ""
+      },
+      {
+        "key": "detention_rate_all_defendants_pct",
+        "label": "Ordered detained, % of all defendants (summons + warrant)",
+        "unit": "percent",
+        "year": 2018,
+        "value": 6.4,
+        "asOf": "calendar year 2018",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2018",
+          "url": "https://www.njcourts.gov/sites/default/files/2018cjrannual.pdf",
+          "page": "PDF p. 9, 37",
+          "author": "New Jersey Judiciary",
+          "published": "2019-04"
+        },
+        "notes": "The 2019 report later states 6.6% for 2018."
+      },
+      {
+        "key": "detention_rate_all_defendants_pct",
+        "label": "Ordered detained, % of all defendants (summons + warrant)",
+        "unit": "percent",
+        "year": 2019,
+        "value": 5.7,
+        "asOf": "calendar year 2019",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2019",
+          "url": "https://www.njcourts.gov/sites/default/files/cjrannualreport2019.pdf",
+          "page": "PDF p. 30",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "The 2020 report later states 5.9% for 2019."
+      },
+      {
+        "key": "detention_rate_all_defendants_pct",
+        "label": "Ordered detained, % of all defendants (summons + warrant)",
+        "unit": "percent",
+        "year": 2020,
+        "value": 6.9,
+        "asOf": "calendar year 2020",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2020",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/2020cjrannual.pdf",
+          "page": "PDF p. 34",
+          "author": "New Jersey Judiciary",
+          "published": "2021-10"
+        },
+        "notes": ""
+      },
+      {
+        "key": "detention_rate_all_defendants_pct",
+        "label": "Ordered detained, % of all defendants (summons + warrant)",
+        "unit": "percent",
+        "year": 2021,
+        "value": 9.2,
+        "asOf": "calendar year 2021",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2021",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr2021.pdf",
+          "page": "PDF p. 41",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": ""
+      },
+      {
+        "key": "released_ror_pct",
+        "label": "Released on own recognizance (no monitoring), % of initial release decisions",
+        "unit": "percent",
+        "year": 2017,
+        "value": 7.8,
+        "asOf": "calendar year 2017",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, Calendar Year 2017",
+          "url": "https://www.njcourts.gov/sites/default/files/2017cjrannual.pdf",
+          "page": "PDF p. 14",
+          "author": "New Jersey Judiciary",
+          "published": "2018-02"
+        },
+        "notes": "Share of initial release decisions for CJR-eligible complaint-warrant defendants (chart total 42,487). All other release categories are non-monetary pretrial monitoring levels (PML1-PML3+)."
+      },
+      {
+        "key": "initial_decision_detention_pct",
+        "label": "Detention, % of initial release decisions",
+        "unit": "percent",
+        "year": 2017,
+        "value": 18.9,
+        "asOf": "calendar year 2017",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, Calendar Year 2017",
+          "url": "https://www.njcourts.gov/sites/default/files/2017cjrannual.pdf",
+          "page": "PDF p. 14",
+          "author": "New Jersey Judiciary",
+          "published": "2018-02"
+        },
+        "notes": "Share of initial release decisions for CJR-eligible complaint-warrant defendants (chart total 42,487)."
+      },
+      {
+        "key": "released_ror_pct",
+        "label": "Released on own recognizance (no monitoring), % of initial release decisions",
+        "unit": "percent",
+        "year": 2018,
+        "value": 9.1,
+        "asOf": "calendar year 2018",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2018",
+          "url": "https://www.njcourts.gov/sites/default/files/2018cjrannual.pdf",
+          "page": "PDF p. 33",
+          "author": "New Jersey Judiciary",
+          "published": "2019-04"
+        },
+        "notes": "Share of initial release decisions for CJR-eligible complaint-warrant defendants (chart total 42,410). All other release categories are non-monetary pretrial monitoring levels (PML1-PML3+)."
+      },
+      {
+        "key": "initial_decision_detention_pct",
+        "label": "Detention, % of initial release decisions",
+        "unit": "percent",
+        "year": 2018,
+        "value": 20.4,
+        "asOf": "calendar year 2018",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2018",
+          "url": "https://www.njcourts.gov/sites/default/files/2018cjrannual.pdf",
+          "page": "PDF p. 33",
+          "author": "New Jersey Judiciary",
+          "published": "2019-04"
+        },
+        "notes": "Share of initial release decisions for CJR-eligible complaint-warrant defendants (chart total 42,410)."
+      },
+      {
+        "key": "released_ror_pct",
+        "label": "Released on own recognizance (no monitoring), % of initial release decisions",
+        "unit": "percent",
+        "year": 2019,
+        "value": 9.1,
+        "asOf": "calendar year 2019",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2019",
+          "url": "https://www.njcourts.gov/sites/default/files/cjrannualreport2019.pdf",
+          "page": "PDF p. 27",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "Share of initial release decisions for CJR-eligible complaint-warrant defendants (chart total 42,343). All other release categories are non-monetary pretrial monitoring levels (PML1-PML3+)."
+      },
+      {
+        "key": "initial_decision_detention_pct",
+        "label": "Detention, % of initial release decisions",
+        "unit": "percent",
+        "year": 2019,
+        "value": 18.2,
+        "asOf": "calendar year 2019",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2019",
+          "url": "https://www.njcourts.gov/sites/default/files/cjrannualreport2019.pdf",
+          "page": "PDF p. 27",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "Share of initial release decisions for CJR-eligible complaint-warrant defendants (chart total 42,343)."
+      },
+      {
+        "key": "released_ror_pct",
+        "label": "Released on own recognizance (no monitoring), % of initial release decisions",
+        "unit": "percent",
+        "year": 2020,
+        "value": 6.8,
+        "asOf": "calendar year 2020",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2020",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/2020cjrannual.pdf",
+          "page": "PDF p. 30 (Fig. 19)",
+          "author": "New Jersey Judiciary",
+          "published": "2021-10"
+        },
+        "notes": "Share of initial release decisions for CJR-eligible complaint-warrant defendants (Fig. 19). All other release categories are non-monetary pretrial monitoring levels (PML1-PML3+)."
+      },
+      {
+        "key": "initial_decision_detention_pct",
+        "label": "Detention, % of initial release decisions",
+        "unit": "percent",
+        "year": 2020,
+        "value": 20.7,
+        "asOf": "calendar year 2020",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2020",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/2020cjrannual.pdf",
+          "page": "PDF p. 30 (Fig. 19)",
+          "author": "New Jersey Judiciary",
+          "published": "2021-10"
+        },
+        "notes": "Share of initial release decisions for CJR-eligible complaint-warrant defendants (Fig. 19)."
+      },
+      {
+        "key": "monetary_bail_cases",
+        "label": "Defendants ordered to post monetary bail",
+        "unit": "people",
+        "year": 2017,
+        "value": 44,
+        "asOf": "calendar year 2017",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, Calendar Year 2017",
+          "url": "https://www.njcourts.gov/sites/default/files/2017cjrannual.pdf",
+          "page": "PDF p. 5",
+          "author": "New Jersey Judiciary",
+          "published": "2018-02"
+        },
+        "notes": "CJR-eligible defendants ordered to post monetary bail as a condition of release."
+      },
+      {
+        "key": "monetary_bail_cases",
+        "label": "Defendants ordered to post monetary bail",
+        "unit": "people",
+        "year": 2018,
+        "value": 102,
+        "asOf": "calendar year 2018",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2018",
+          "url": "https://www.njcourts.gov/sites/default/files/2018cjrannual.pdf",
+          "page": "PDF p. 8, 33",
+          "author": "New Jersey Judiciary",
+          "published": "2019-04"
+        },
+        "notes": "Out of 44,383 CJR-eligible defendants. 90 of the bails were set for violations of pretrial monitoring."
+      },
+      {
+        "key": "monetary_bail_cases",
+        "label": "Defendants ordered to post monetary bail",
+        "unit": "people",
+        "year": 2019,
+        "value": 43,
+        "asOf": "calendar year 2019",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2019",
+          "url": "https://www.njcourts.gov/sites/default/files/cjrannualreport2019.pdf",
+          "page": "PDF p. 27",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "33 of the bails were set for violations of release conditions."
+      },
+      {
+        "key": "monetary_bail_cases",
+        "label": "Defendants ordered to post monetary bail",
+        "unit": "people",
+        "year": 2020,
+        "value": 19,
+        "asOf": "calendar year 2020",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2020",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/2020cjrannual.pdf",
+          "page": "PDF p. 30",
+          "author": "New Jersey Judiciary",
+          "published": "2021-10"
+        },
+        "notes": "14 of the bails were set for violations of release conditions."
+      },
+      {
+        "key": "monetary_bail_cases",
+        "label": "Defendants ordered to post monetary bail",
+        "unit": "people",
+        "year": 2021,
+        "value": 23,
+        "asOf": "calendar year 2021",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2021",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr2021.pdf",
+          "page": "PDF p. 4, 38",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "19 of the bails were set for violations of release conditions. 233 bails in total since Jan 1, 2017, out of 196,083 eligible defendants."
+      },
+      {
+        "key": "court_appearance_rate_pct",
+        "label": "Court appearance rate (defendants released pretrial, by arrest year)",
+        "unit": "percent",
+        "year": 2017,
+        "value": 89.4,
+        "asOf": "defendants arrested in 2017",
+        "source": {
+          "title": "Criminal Justice Reform Report to the Governor and the Legislature, 2022-2024",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr-report-2022-2024.pdf",
+          "page": "PDF p. 17 (Fig. 6)",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "Average share of scheduled pretrial court appearances attended, all defendants (summons and warrant). This is not a failure-to-appear rate. The report warns that 2020 is inflated by remote hearings, and that municipal courts relisted cases without bench warrants during the pandemic."
+      },
+      {
+        "key": "court_appearance_rate_pct",
+        "label": "Court appearance rate (defendants released pretrial, by arrest year)",
+        "unit": "percent",
+        "year": 2018,
+        "value": 89.9,
+        "asOf": "defendants arrested in 2018",
+        "source": {
+          "title": "Criminal Justice Reform Report to the Governor and the Legislature, 2022-2024",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr-report-2022-2024.pdf",
+          "page": "PDF p. 17 (Fig. 6)",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "Average share of scheduled pretrial court appearances attended, all defendants (summons and warrant). This is not a failure-to-appear rate. The report warns that 2020 is inflated by remote hearings, and that municipal courts relisted cases without bench warrants during the pandemic."
+      },
+      {
+        "key": "court_appearance_rate_pct",
+        "label": "Court appearance rate (defendants released pretrial, by arrest year)",
+        "unit": "percent",
+        "year": 2019,
+        "value": 90.9,
+        "asOf": "defendants arrested in 2019",
+        "source": {
+          "title": "Criminal Justice Reform Report to the Governor and the Legislature, 2022-2024",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr-report-2022-2024.pdf",
+          "page": "PDF p. 17 (Fig. 6)",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "Average share of scheduled pretrial court appearances attended, all defendants (summons and warrant). This is not a failure-to-appear rate. The report warns that 2020 is inflated by remote hearings, and that municipal courts relisted cases without bench warrants during the pandemic."
+      },
+      {
+        "key": "court_appearance_rate_pct",
+        "label": "Court appearance rate (defendants released pretrial, by arrest year)",
+        "unit": "percent",
+        "year": 2020,
+        "value": 97.1,
+        "asOf": "defendants arrested in 2020",
+        "source": {
+          "title": "Criminal Justice Reform Report to the Governor and the Legislature, 2022-2024",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr-report-2022-2024.pdf",
+          "page": "PDF p. 17 (Fig. 6)",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "Average share of scheduled pretrial court appearances attended, all defendants (summons and warrant). This is not a failure-to-appear rate. The report warns that 2020 is inflated by remote hearings, and that municipal courts relisted cases without bench warrants during the pandemic."
+      },
+      {
+        "key": "court_appearance_rate_pct",
+        "label": "Court appearance rate (defendants released pretrial, by arrest year)",
+        "unit": "percent",
+        "year": 2021,
+        "value": 93.9,
+        "asOf": "defendants arrested in 2021",
+        "source": {
+          "title": "Criminal Justice Reform Report to the Governor and the Legislature, 2022-2024",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr-report-2022-2024.pdf",
+          "page": "PDF p. 17 (Fig. 6)",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "Average share of scheduled pretrial court appearances attended, all defendants (summons and warrant). This is not a failure-to-appear rate. The report warns that 2020 is inflated by remote hearings, and that municipal courts relisted cases without bench warrants during the pandemic."
+      },
+      {
+        "key": "court_appearance_rate_pct",
+        "label": "Court appearance rate (defendants released pretrial, by arrest year)",
+        "unit": "percent",
+        "year": 2022,
+        "value": 91.7,
+        "asOf": "defendants arrested in 2022",
+        "source": {
+          "title": "Criminal Justice Reform Report to the Governor and the Legislature, 2022-2024",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr-report-2022-2024.pdf",
+          "page": "PDF p. 17 (Fig. 6)",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "Average share of scheduled pretrial court appearances attended, all defendants (summons and warrant). This is not a failure-to-appear rate. The report warns that 2020 is inflated by remote hearings, and that municipal courts relisted cases without bench warrants during the pandemic."
+      },
+      {
+        "key": "court_appearance_rate_pct",
+        "label": "Court appearance rate (defendants released pretrial, by arrest year)",
+        "unit": "percent",
+        "year": 2023,
+        "value": 90.3,
+        "asOf": "defendants arrested in 2023",
+        "source": {
+          "title": "Criminal Justice Reform Report to the Governor and the Legislature, 2022-2024",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr-report-2022-2024.pdf",
+          "page": "PDF p. 17 (Fig. 6)",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "Average share of scheduled pretrial court appearances attended, all defendants (summons and warrant). This is not a failure-to-appear rate. The report warns that 2020 is inflated by remote hearings, and that municipal courts relisted cases without bench warrants during the pandemic."
+      },
+      {
+        "key": "court_appearance_rate_pct",
+        "label": "Court appearance rate (defendants released pretrial, by arrest year)",
+        "unit": "percent",
+        "year": 2024,
+        "value": 89.9,
+        "asOf": "defendants arrested in 2024",
+        "source": {
+          "title": "Criminal Justice Reform 2024-2025 Annual Report to the Governor and the Legislature",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr-report-2025.pdf",
+          "page": "PDF p. 9 (Fig. 6)",
+          "author": "New Jersey Judiciary",
+          "published": "2026-11"
+        },
+        "notes": ""
+      },
+      {
+        "key": "court_appearance_rate_pct",
+        "label": "Court appearance rate (pre-CJR baseline)",
+        "unit": "percent",
+        "year": 2014,
+        "value": 92.7,
+        "asOf": "defendants in 2014 (monetary bail system)",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2018",
+          "url": "https://www.njcourts.gov/sites/default/files/2018cjrannual.pdf",
+          "page": "PDF p. 15",
+          "author": "New Jersey Judiciary",
+          "published": "2019-04"
+        },
+        "notes": "Pre-reform baseline cohort."
+      },
+      {
+        "key": "new_indictable_charge_pct",
+        "label": "Charged with new indictable offense while on pretrial release",
+        "unit": "percent",
+        "year": 2017,
+        "value": 13.7,
+        "asOf": "defendants arrested in 2017",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2020",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/2020cjrannual.pdf",
+          "page": "PDF p. 9 (Fig. 1)",
+          "author": "New Jersey Judiciary",
+          "published": "2021-10"
+        },
+        "notes": "Defendants released pretrial who were charged with a new offense while on release. Tracked until case disposition or Oct 31 of the following year. Rates from 2020 on are affected by expungements and longer pandemic-era pretrial periods."
+      },
+      {
+        "key": "new_dp_charge_pct",
+        "label": "Charged with new disorderly persons offense while on pretrial release",
+        "unit": "percent",
+        "year": 2017,
+        "value": 13.2,
+        "asOf": "defendants arrested in 2017",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2020",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/2020cjrannual.pdf",
+          "page": "PDF p. 9 (Fig. 1)",
+          "author": "New Jersey Judiciary",
+          "published": "2021-10"
+        },
+        "notes": "Defendants released pretrial who were charged with a new offense while on release. Tracked until case disposition or Oct 31 of the following year. Rates from 2020 on are affected by expungements and longer pandemic-era pretrial periods."
+      },
+      {
+        "key": "new_indictable_charge_pct",
+        "label": "Charged with new indictable offense while on pretrial release",
+        "unit": "percent",
+        "year": 2018,
+        "value": 13.8,
+        "asOf": "defendants arrested in 2018",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2020",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/2020cjrannual.pdf",
+          "page": "PDF p. 9 (Fig. 1)",
+          "author": "New Jersey Judiciary",
+          "published": "2021-10"
+        },
+        "notes": "Defendants released pretrial who were charged with a new offense while on release. Tracked until case disposition or Oct 31 of the following year. Rates from 2020 on are affected by expungements and longer pandemic-era pretrial periods."
+      },
+      {
+        "key": "new_dp_charge_pct",
+        "label": "Charged with new disorderly persons offense while on pretrial release",
+        "unit": "percent",
+        "year": 2018,
+        "value": 12.9,
+        "asOf": "defendants arrested in 2018",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2020",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/2020cjrannual.pdf",
+          "page": "PDF p. 9 (Fig. 1)",
+          "author": "New Jersey Judiciary",
+          "published": "2021-10"
+        },
+        "notes": "Defendants released pretrial who were charged with a new offense while on release. Tracked until case disposition or Oct 31 of the following year. Rates from 2020 on are affected by expungements and longer pandemic-era pretrial periods."
+      },
+      {
+        "key": "new_indictable_charge_pct",
+        "label": "Charged with new indictable offense while on pretrial release",
+        "unit": "percent",
+        "year": 2019,
+        "value": 13.7,
+        "asOf": "defendants arrested in 2019",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2020",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/2020cjrannual.pdf",
+          "page": "PDF p. 9 (Fig. 1)",
+          "author": "New Jersey Judiciary",
+          "published": "2021-10"
+        },
+        "notes": "Defendants released pretrial who were charged with a new offense while on release. Tracked until case disposition or Oct 31 of the following year. Rates from 2020 on are affected by expungements and longer pandemic-era pretrial periods."
+      },
+      {
+        "key": "new_dp_charge_pct",
+        "label": "Charged with new disorderly persons offense while on pretrial release",
+        "unit": "percent",
+        "year": 2019,
+        "value": 12.2,
+        "asOf": "defendants arrested in 2019",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2020",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/2020cjrannual.pdf",
+          "page": "PDF p. 9 (Fig. 1)",
+          "author": "New Jersey Judiciary",
+          "published": "2021-10"
+        },
+        "notes": "Defendants released pretrial who were charged with a new offense while on release. Tracked until case disposition or Oct 31 of the following year. Rates from 2020 on are affected by expungements and longer pandemic-era pretrial periods."
+      },
+      {
+        "key": "new_indictable_charge_pct",
+        "label": "Charged with new indictable offense while on pretrial release",
+        "unit": "percent",
+        "year": 2020,
+        "value": 20.3,
+        "asOf": "defendants arrested in 2020",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2021",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr2021.pdf",
+          "page": "PDF p. 17",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "Defendants released pretrial who were charged with a new offense while on release. Tracked until case disposition or Oct 31 of the following year. Rates from 2020 on are affected by expungements and longer pandemic-era pretrial periods."
+      },
+      {
+        "key": "new_dp_charge_pct",
+        "label": "Charged with new disorderly persons offense while on pretrial release",
+        "unit": "percent",
+        "year": 2020,
+        "value": 11.4,
+        "asOf": "defendants arrested in 2020",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2021",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr2021.pdf",
+          "page": "PDF p. 17",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "Defendants released pretrial who were charged with a new offense while on release. Tracked until case disposition or Oct 31 of the following year. Rates from 2020 on are affected by expungements and longer pandemic-era pretrial periods."
+      },
+      {
+        "key": "new_indictable_charge_pct",
+        "label": "Charged with new indictable offense while on pretrial release",
+        "unit": "percent",
+        "year": 2021,
+        "value": 20.7,
+        "asOf": "defendants arrested in 2021",
+        "source": {
+          "title": "Criminal Justice Reform Report to the Governor and the Legislature, 2022-2024",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr-report-2022-2024.pdf",
+          "page": "PDF p. 16",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "Defendants released pretrial who were charged with a new offense while on release. Tracked until case disposition or Oct 31 of the following year. Rates from 2020 on are affected by expungements and longer pandemic-era pretrial periods."
+      },
+      {
+        "key": "new_dp_charge_pct",
+        "label": "Charged with new disorderly persons offense while on pretrial release",
+        "unit": "percent",
+        "year": 2021,
+        "value": 11.7,
+        "asOf": "defendants arrested in 2021",
+        "source": {
+          "title": "Criminal Justice Reform Report to the Governor and the Legislature, 2022-2024",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr-report-2022-2024.pdf",
+          "page": "PDF p. 16",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "Defendants released pretrial who were charged with a new offense while on release. Tracked until case disposition or Oct 31 of the following year. Rates from 2020 on are affected by expungements and longer pandemic-era pretrial periods."
+      },
+      {
+        "key": "new_indictable_charge_pct",
+        "label": "Charged with new indictable offense while on pretrial release",
+        "unit": "percent",
+        "year": 2022,
+        "value": 20.5,
+        "asOf": "defendants arrested in 2022",
+        "source": {
+          "title": "Criminal Justice Reform Report to the Governor and the Legislature, 2022-2024",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr-report-2022-2024.pdf",
+          "page": "PDF p. 16",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "Defendants released pretrial who were charged with a new offense while on release. Tracked until case disposition or Oct 31 of the following year. Rates from 2020 on are affected by expungements and longer pandemic-era pretrial periods."
+      },
+      {
+        "key": "new_dp_charge_pct",
+        "label": "Charged with new disorderly persons offense while on pretrial release",
+        "unit": "percent",
+        "year": 2022,
+        "value": 13.1,
+        "asOf": "defendants arrested in 2022",
+        "source": {
+          "title": "Criminal Justice Reform Report to the Governor and the Legislature, 2022-2024",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr-report-2022-2024.pdf",
+          "page": "PDF p. 16",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "Defendants released pretrial who were charged with a new offense while on release. Tracked until case disposition or Oct 31 of the following year. Rates from 2020 on are affected by expungements and longer pandemic-era pretrial periods."
+      },
+      {
+        "key": "new_indictable_charge_pct",
+        "label": "Charged with new indictable offense while on pretrial release",
+        "unit": "percent",
+        "year": 2023,
+        "value": 17.6,
+        "asOf": "defendants arrested in 2023",
+        "source": {
+          "title": "Criminal Justice Reform Report to the Governor and the Legislature, 2022-2024",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr-report-2022-2024.pdf",
+          "page": "PDF p. 16",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "Defendants released pretrial who were charged with a new offense while on release. Tracked until case disposition or Oct 31 of the following year. Rates from 2020 on are affected by expungements and longer pandemic-era pretrial periods."
+      },
+      {
+        "key": "new_dp_charge_pct",
+        "label": "Charged with new disorderly persons offense while on pretrial release",
+        "unit": "percent",
+        "year": 2023,
+        "value": 13.6,
+        "asOf": "defendants arrested in 2023",
+        "source": {
+          "title": "Criminal Justice Reform Report to the Governor and the Legislature, 2022-2024",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr-report-2022-2024.pdf",
+          "page": "PDF p. 16",
+          "author": "New Jersey Judiciary",
+          "published": null
+        },
+        "notes": "Defendants released pretrial who were charged with a new offense while on release. Tracked until case disposition or Oct 31 of the following year. Rates from 2020 on are affected by expungements and longer pandemic-era pretrial periods."
+      },
+      {
+        "key": "new_indictable_charge_pct",
+        "label": "Charged with new indictable offense while on pretrial release",
+        "unit": "percent",
+        "year": 2024,
+        "value": 18.4,
+        "asOf": "defendants arrested in 2024",
+        "source": {
+          "title": "Criminal Justice Reform 2024-2025 Annual Report to the Governor and the Legislature",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr-report-2025.pdf",
+          "page": "PDF p. 8",
+          "author": "New Jersey Judiciary",
+          "published": "2026-11"
+        },
+        "notes": "Defendants released pretrial who were charged with a new offense while on release. Tracked until case disposition or Oct 31 of the following year. Rates from 2020 on are affected by expungements and longer pandemic-era pretrial periods."
+      },
+      {
+        "key": "new_dp_charge_pct",
+        "label": "Charged with new disorderly persons offense while on pretrial release",
+        "unit": "percent",
+        "year": 2024,
+        "value": 12.9,
+        "asOf": "defendants arrested in 2024",
+        "source": {
+          "title": "Criminal Justice Reform 2024-2025 Annual Report to the Governor and the Legislature",
+          "url": "https://www.njcourts.gov/sites/default/files/courts/criminal/criminal-justice-reform/cjr-report-2025.pdf",
+          "page": "PDF p. 8",
+          "author": "New Jersey Judiciary",
+          "published": "2026-11"
+        },
+        "notes": "Defendants released pretrial who were charged with a new offense while on release. Tracked until case disposition or Oct 31 of the following year. Rates from 2020 on are affected by expungements and longer pandemic-era pretrial periods."
+      },
+      {
+        "key": "new_criminal_activity_pct",
+        "label": "New criminal activity (indictable + disorderly persons) while on release",
+        "unit": "percent",
+        "year": 2014,
+        "value": 24.2,
+        "asOf": "defendants in 2014 (monetary bail system)",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2018",
+          "url": "https://www.njcourts.gov/sites/default/files/2018cjrannual.pdf",
+          "page": "PDF p. 14",
+          "author": "New Jersey Judiciary",
+          "published": "2019-04"
+        },
+        "notes": "Pre-reform baseline, stated in the report."
+      },
+      {
+        "key": "new_criminal_activity_pct",
+        "label": "New criminal activity (indictable + disorderly persons) while on release",
+        "unit": "percent",
+        "year": 2017,
+        "value": 26.9,
+        "asOf": "defendants in 2017",
+        "source": {
+          "title": "Criminal Justice Reform Annual Report to the Governor and the Legislature, 2018",
+          "url": "https://www.njcourts.gov/sites/default/files/2018cjrannual.pdf",
+          "page": "PDF p. 14",
+          "author": "New Jersey Judiciary",
+          "published": "2019-04"
+        },
+        "notes": "Stated in the report."
+      }
+    ],
+    "sourceIndexUrl": "https://www.njcourts.gov/public/concerns/criminal-justice-reform",
+    "notes": "All figures come from the NJ Judiciary's CJR reports to the Governor and Legislature. Comparability caveats: (1) Pretrial jail population is a Dec 31 count through 2018 (2018 report) but a one-day snapshot on the first Wednesday of October from 2018/2019 on, broken out by Superior vs. Municipal pending case. The two series should not be joined. (2) Later reports revise counts for earlier years (complaint-warrants, detention motions, detention rates) because of data refreshes and post-2020 expungements. Each value is taken from the report for its own year where possible, and the notes flag conflicts. (3) NJ does not publish an FTA rate. It publishes a court appearance rate (share of scheduled appearances attended), so fta_rate_pct is left out. (4) Outcome measures (appearance, new criminal activity) are by arrest-year cohort and are published one or two years after that year. (5) The 2022-2024 and 2025 reports contain no detention-motion counts. (6) The 2025 report PDF appears to be scanned/OCR'd; only figures in clean report text were used. The 2015 and 2016 reports (pre-implementation) were not used. The 2018 PDF at the official URL was read, and its text is identical to the prisonpolicy.org mirror."
+  },
+  "KY": {
+    "metrics": [
+      {
+        "key": "release_rate_pct",
+        "label": "Pretrial interviews resulting in pretrial release",
+        "unit": "percent",
+        "year": 2019,
+        "value": 71.0,
+        "asOf": "booking date CY 2019",
+        "source": {
+          "title": "Kentucky Court of Justice, Department of Pretrial Services presentation, as filed with the Hawaii House JHA Committee",
+          "url": "https://data.capitol.hawaii.gov/CommitteeFiles/House/JHA/JHAfiles/2026_Kentucky-Court-of-Justice.pdf",
+          "page": "slide 29",
+          "author": "Kentucky Administrative Office of the Courts, Department of Pretrial Services",
+          "published": null,
+          "publisher": "Hawaii State Legislature"
+        },
+        "notes": "Slide title: 'Release Rates for Pretrial Interviews - Booking Date CY 2019-2025'. Percent of total interviews in which the defendant received pretrial release. The rest remained in custody. Statewide, from AOC Pretrial Services data (PRIM). The slide also has an older, hidden chart (CY2018-2024) beneath the visible one, with slightly different values; the visible chart's values are used here."
+      },
+      {
+        "key": "release_rate_pct",
+        "label": "Pretrial interviews resulting in pretrial release",
+        "unit": "percent",
+        "year": 2020,
+        "value": 79.3,
+        "asOf": "booking date CY 2020",
+        "source": {
+          "title": "Kentucky Court of Justice, Department of Pretrial Services presentation, as filed with the Hawaii House JHA Committee",
+          "url": "https://data.capitol.hawaii.gov/CommitteeFiles/House/JHA/JHAfiles/2026_Kentucky-Court-of-Justice.pdf",
+          "page": "slide 29",
+          "author": "Kentucky Administrative Office of the Courts, Department of Pretrial Services",
+          "published": null,
+          "publisher": "Hawaii State Legislature"
+        },
+        "notes": "Slide title: 'Release Rates for Pretrial Interviews - Booking Date CY 2019-2025'. Percent of total interviews in which the defendant received pretrial release. The rest remained in custody. Statewide, from AOC Pretrial Services data (PRIM). The slide also has an older, hidden chart (CY2018-2024) beneath the visible one, with slightly different values; the visible chart's values are used here."
+      },
+      {
+        "key": "release_rate_pct",
+        "label": "Pretrial interviews resulting in pretrial release",
+        "unit": "percent",
+        "year": 2021,
+        "value": 76.5,
+        "asOf": "booking date CY 2021",
+        "source": {
+          "title": "Kentucky Court of Justice, Department of Pretrial Services presentation, as filed with the Hawaii House JHA Committee",
+          "url": "https://data.capitol.hawaii.gov/CommitteeFiles/House/JHA/JHAfiles/2026_Kentucky-Court-of-Justice.pdf",
+          "page": "slide 29",
+          "author": "Kentucky Administrative Office of the Courts, Department of Pretrial Services",
+          "published": null,
+          "publisher": "Hawaii State Legislature"
+        },
+        "notes": "Slide title: 'Release Rates for Pretrial Interviews - Booking Date CY 2019-2025'. Percent of total interviews in which the defendant received pretrial release. The rest remained in custody. Statewide, from AOC Pretrial Services data (PRIM). The slide also has an older, hidden chart (CY2018-2024) beneath the visible one, with slightly different values; the visible chart's values are used here."
+      },
+      {
+        "key": "release_rate_pct",
+        "label": "Pretrial interviews resulting in pretrial release",
+        "unit": "percent",
+        "year": 2022,
+        "value": 73.5,
+        "asOf": "booking date CY 2022",
+        "source": {
+          "title": "Kentucky Court of Justice, Department of Pretrial Services presentation, as filed with the Hawaii House JHA Committee",
+          "url": "https://data.capitol.hawaii.gov/CommitteeFiles/House/JHA/JHAfiles/2026_Kentucky-Court-of-Justice.pdf",
+          "page": "slide 29",
+          "author": "Kentucky Administrative Office of the Courts, Department of Pretrial Services",
+          "published": null,
+          "publisher": "Hawaii State Legislature"
+        },
+        "notes": "Slide title: 'Release Rates for Pretrial Interviews - Booking Date CY 2019-2025'. Percent of total interviews in which the defendant received pretrial release. The rest remained in custody. Statewide, from AOC Pretrial Services data (PRIM). The slide also has an older, hidden chart (CY2018-2024) beneath the visible one, with slightly different values; the visible chart's values are used here."
+      },
+      {
+        "key": "release_rate_pct",
+        "label": "Pretrial interviews resulting in pretrial release",
+        "unit": "percent",
+        "year": 2023,
+        "value": 73.8,
+        "asOf": "booking date CY 2023",
+        "source": {
+          "title": "Kentucky Court of Justice, Department of Pretrial Services presentation, as filed with the Hawaii House JHA Committee",
+          "url": "https://data.capitol.hawaii.gov/CommitteeFiles/House/JHA/JHAfiles/2026_Kentucky-Court-of-Justice.pdf",
+          "page": "slide 29",
+          "author": "Kentucky Administrative Office of the Courts, Department of Pretrial Services",
+          "published": null,
+          "publisher": "Hawaii State Legislature"
+        },
+        "notes": "Slide title: 'Release Rates for Pretrial Interviews - Booking Date CY 2019-2025'. Percent of total interviews in which the defendant received pretrial release. The rest remained in custody. Statewide, from AOC Pretrial Services data (PRIM). The slide also has an older, hidden chart (CY2018-2024) beneath the visible one, with slightly different values; the visible chart's values are used here."
+      },
+      {
+        "key": "release_rate_pct",
+        "label": "Pretrial interviews resulting in pretrial release",
+        "unit": "percent",
+        "year": 2024,
+        "value": 72.4,
+        "asOf": "booking date CY 2024",
+        "source": {
+          "title": "Kentucky Court of Justice, Department of Pretrial Services presentation, as filed with the Hawaii House JHA Committee",
+          "url": "https://data.capitol.hawaii.gov/CommitteeFiles/House/JHA/JHAfiles/2026_Kentucky-Court-of-Justice.pdf",
+          "page": "slide 29",
+          "author": "Kentucky Administrative Office of the Courts, Department of Pretrial Services",
+          "published": null,
+          "publisher": "Hawaii State Legislature"
+        },
+        "notes": "Slide title: 'Release Rates for Pretrial Interviews - Booking Date CY 2019-2025'. Percent of total interviews in which the defendant received pretrial release. The rest remained in custody. Statewide, from AOC Pretrial Services data (PRIM). The slide also has an older, hidden chart (CY2018-2024) beneath the visible one, with slightly different values; the visible chart's values are used here."
+      },
+      {
+        "key": "release_rate_pct",
+        "label": "Pretrial interviews resulting in pretrial release",
+        "unit": "percent",
+        "year": 2025,
+        "value": 69.9,
+        "asOf": "booking date CY 2025",
+        "source": {
+          "title": "Kentucky Court of Justice, Department of Pretrial Services presentation, as filed with the Hawaii House JHA Committee",
+          "url": "https://data.capitol.hawaii.gov/CommitteeFiles/House/JHA/JHAfiles/2026_Kentucky-Court-of-Justice.pdf",
+          "page": "slide 29",
+          "author": "Kentucky Administrative Office of the Courts, Department of Pretrial Services",
+          "published": null,
+          "publisher": "Hawaii State Legislature"
+        },
+        "notes": "Slide title: 'Release Rates for Pretrial Interviews - Booking Date CY 2019-2025'. Percent of total interviews in which the defendant received pretrial release. The rest remained in custody. Statewide, from AOC Pretrial Services data (PRIM). The slide also has an older, hidden chart (CY2018-2024) beneath the visible one, with slightly different values; the visible chart's values are used here."
+      },
+      {
+        "key": "pretrial_interviews",
+        "label": "Pretrial interviews (bookings)",
+        "unit": "interviews",
+        "year": 2019,
+        "value": 156473,
+        "asOf": "booking date CY 2019",
+        "source": {
+          "title": "Kentucky Court of Justice, Department of Pretrial Services presentation, as filed with the Hawaii House JHA Committee",
+          "url": "https://data.capitol.hawaii.gov/CommitteeFiles/House/JHA/JHAfiles/2026_Kentucky-Court-of-Justice.pdf",
+          "page": "slide 28",
+          "author": "Kentucky Administrative Office of the Courts, Department of Pretrial Services",
+          "published": null,
+          "publisher": "Hawaii State Legislature"
+        },
+        "notes": "Only endpoint labels are printed on the chart, so other years are not given."
+      },
+      {
+        "key": "pretrial_interviews",
+        "label": "Pretrial interviews (bookings)",
+        "unit": "interviews",
+        "year": 2020,
+        "value": 118946,
+        "asOf": "booking date CY 2020",
+        "source": {
+          "title": "Kentucky Court of Justice, Department of Pretrial Services presentation, as filed with the Hawaii House JHA Committee",
+          "url": "https://data.capitol.hawaii.gov/CommitteeFiles/House/JHA/JHAfiles/2026_Kentucky-Court-of-Justice.pdf",
+          "page": "slide 28",
+          "author": "Kentucky Administrative Office of the Courts, Department of Pretrial Services",
+          "published": null,
+          "publisher": "Hawaii State Legislature"
+        },
+        "notes": "Only endpoint labels are printed on the chart, so other years are not given."
+      },
+      {
+        "key": "pretrial_interviews",
+        "label": "Pretrial interviews (bookings)",
+        "unit": "interviews",
+        "year": 2025,
+        "value": 114263,
+        "asOf": "booking date CY 2025",
+        "source": {
+          "title": "Kentucky Court of Justice, Department of Pretrial Services presentation, as filed with the Hawaii House JHA Committee",
+          "url": "https://data.capitol.hawaii.gov/CommitteeFiles/House/JHA/JHAfiles/2026_Kentucky-Court-of-Justice.pdf",
+          "page": "slide 28",
+          "author": "Kentucky Administrative Office of the Courts, Department of Pretrial Services",
+          "published": null,
+          "publisher": "Hawaii State Legislature"
+        },
+        "notes": "Only endpoint labels are printed on the chart, so other years are not given."
+      },
+      {
+        "key": "people_booked",
+        "label": "Distinct people booked into custody",
+        "unit": "people",
+        "year": 2019,
+        "value": 112178,
+        "asOf": "booking date CY 2019",
+        "source": {
+          "title": "Kentucky Court of Justice, Department of Pretrial Services presentation, as filed with the Hawaii House JHA Committee",
+          "url": "https://data.capitol.hawaii.gov/CommitteeFiles/House/JHA/JHAfiles/2026_Kentucky-Court-of-Justice.pdf",
+          "page": "slide 28",
+          "author": "Kentucky Administrative Office of the Courts, Department of Pretrial Services",
+          "published": null,
+          "publisher": "Hawaii State Legislature"
+        },
+        "notes": "Only endpoint labels are printed on the chart."
+      },
+      {
+        "key": "people_booked",
+        "label": "Distinct people booked into custody",
+        "unit": "people",
+        "year": 2020,
+        "value": 87717,
+        "asOf": "booking date CY 2020",
+        "source": {
+          "title": "Kentucky Court of Justice, Department of Pretrial Services presentation, as filed with the Hawaii House JHA Committee",
+          "url": "https://data.capitol.hawaii.gov/CommitteeFiles/House/JHA/JHAfiles/2026_Kentucky-Court-of-Justice.pdf",
+          "page": "slide 28",
+          "author": "Kentucky Administrative Office of the Courts, Department of Pretrial Services",
+          "published": null,
+          "publisher": "Hawaii State Legislature"
+        },
+        "notes": "Only endpoint labels are printed on the chart."
+      },
+      {
+        "key": "people_booked",
+        "label": "Distinct people booked into custody",
+        "unit": "people",
+        "year": 2025,
+        "value": 89957,
+        "asOf": "booking date CY 2025",
+        "source": {
+          "title": "Kentucky Court of Justice, Department of Pretrial Services presentation, as filed with the Hawaii House JHA Committee",
+          "url": "https://data.capitol.hawaii.gov/CommitteeFiles/House/JHA/JHAfiles/2026_Kentucky-Court-of-Justice.pdf",
+          "page": "slide 28",
+          "author": "Kentucky Administrative Office of the Courts, Department of Pretrial Services",
+          "published": null,
+          "publisher": "Hawaii State Legislature"
+        },
+        "notes": "Only endpoint labels are printed on the chart."
+      },
+      {
+        "key": "released_nonmonetary_pct",
+        "label": "Non-financial release, % of interviews reaching final disposition",
+        "unit": "percent",
+        "year": 2019,
+        "value": 49,
+        "asOf": "booking date CY 2019",
+        "source": {
+          "title": "Kentucky Court of Justice, Department of Pretrial Services presentation, as filed with the Hawaii House JHA Committee",
+          "url": "https://data.capitol.hawaii.gov/CommitteeFiles/House/JHA/JHAfiles/2026_Kentucky-Court-of-Justice.pdf",
+          "page": "slide 30",
+          "author": "Kentucky Administrative Office of the Courts, Department of Pretrial Services",
+          "published": null,
+          "publisher": "Hawaii State Legislature"
+        },
+        "notes": "Interviews that have reached final disposition. Only some years are labeled on the chart."
+      },
+      {
+        "key": "released_nonmonetary_pct",
+        "label": "Non-financial release, % of interviews reaching final disposition",
+        "unit": "percent",
+        "year": 2020,
+        "value": 59,
+        "asOf": "booking date CY 2020",
+        "source": {
+          "title": "Kentucky Court of Justice, Department of Pretrial Services presentation, as filed with the Hawaii House JHA Committee",
+          "url": "https://data.capitol.hawaii.gov/CommitteeFiles/House/JHA/JHAfiles/2026_Kentucky-Court-of-Justice.pdf",
+          "page": "slide 30",
+          "author": "Kentucky Administrative Office of the Courts, Department of Pretrial Services",
+          "published": null,
+          "publisher": "Hawaii State Legislature"
+        },
+        "notes": "Interviews that have reached final disposition. Only some years are labeled on the chart."
+      },
+      {
+        "key": "released_nonmonetary_pct",
+        "label": "Non-financial release, % of interviews reaching final disposition",
+        "unit": "percent",
+        "year": 2025,
+        "value": 40,
+        "asOf": "booking date CY 2025",
+        "source": {
+          "title": "Kentucky Court of Justice, Department of Pretrial Services presentation, as filed with the Hawaii House JHA Committee",
+          "url": "https://data.capitol.hawaii.gov/CommitteeFiles/House/JHA/JHAfiles/2026_Kentucky-Court-of-Justice.pdf",
+          "page": "slide 30",
+          "author": "Kentucky Administrative Office of the Courts, Department of Pretrial Services",
+          "published": null,
+          "publisher": "Hawaii State Legislature"
+        },
+        "notes": "Interviews that have reached final disposition. Only some years are labeled on the chart."
+      },
+      {
+        "key": "financial_release_pct",
+        "label": "Financial (monetary) release, % of interviews reaching final disposition",
+        "unit": "percent",
+        "year": 2019,
+        "value": 22,
+        "asOf": "booking date CY 2019",
+        "source": {
+          "title": "Kentucky Court of Justice, Department of Pretrial Services presentation, as filed with the Hawaii House JHA Committee",
+          "url": "https://data.capitol.hawaii.gov/CommitteeFiles/House/JHA/JHAfiles/2026_Kentucky-Court-of-Justice.pdf",
+          "page": "slide 30",
+          "author": "Kentucky Administrative Office of the Courts, Department of Pretrial Services",
+          "published": null,
+          "publisher": "Hawaii State Legislature"
+        },
+        "notes": ""
+      },
+      {
+        "key": "financial_release_pct",
+        "label": "Financial (monetary) release, % of interviews reaching final disposition",
+        "unit": "percent",
+        "year": 2025,
+        "value": 25,
+        "asOf": "booking date CY 2025",
+        "source": {
+          "title": "Kentucky Court of Justice, Department of Pretrial Services presentation, as filed with the Hawaii House JHA Committee",
+          "url": "https://data.capitol.hawaii.gov/CommitteeFiles/House/JHA/JHAfiles/2026_Kentucky-Court-of-Justice.pdf",
+          "page": "slide 30",
+          "author": "Kentucky Administrative Office of the Courts, Department of Pretrial Services",
+          "published": null,
+          "publisher": "Hawaii State Legislature"
+        },
+        "notes": ""
+      },
+      {
+        "key": "detained_until_disposition_pct",
+        "label": "Detained until disposition, % of interviews reaching final disposition",
+        "unit": "percent",
+        "year": 2019,
+        "value": 29,
+        "asOf": "booking date CY 2019",
+        "source": {
+          "title": "Kentucky Court of Justice, Department of Pretrial Services presentation, as filed with the Hawaii House JHA Committee",
+          "url": "https://data.capitol.hawaii.gov/CommitteeFiles/House/JHA/JHAfiles/2026_Kentucky-Court-of-Justice.pdf",
+          "page": "slide 30",
+          "author": "Kentucky Administrative Office of the Courts, Department of Pretrial Services",
+          "published": null,
+          "publisher": "Hawaii State Legislature"
+        },
+        "notes": ""
+      },
+      {
+        "key": "detained_until_disposition_pct",
+        "label": "Detained until disposition, % of interviews reaching final disposition",
+        "unit": "percent",
+        "year": 2025,
+        "value": 35,
+        "asOf": "booking date CY 2025",
+        "source": {
+          "title": "Kentucky Court of Justice, Department of Pretrial Services presentation, as filed with the Hawaii House JHA Committee",
+          "url": "https://data.capitol.hawaii.gov/CommitteeFiles/House/JHA/JHAfiles/2026_Kentucky-Court-of-Justice.pdf",
+          "page": "slide 30",
+          "author": "Kentucky Administrative Office of the Courts, Department of Pretrial Services",
+          "published": null,
+          "publisher": "Hawaii State Legislature"
+        },
+        "notes": ""
+      }
+    ],
+    "sourceIndexUrl": "https://kycourts.gov/Court-Programs/Pretrial-Services/Pages/default.aspx",
+    "notes": "Kentucky AOC Pretrial Services publishes ad hoc 'custom reports' (Research and Statistics) instead of a single annual report. Those reports are mostly case-level, split by Circuit/District, and defined differently from one request to the next, so they were not used for headline figures. The figures here come from a 2026 Kentucky Court of Justice (Dept. of Pretrial Services) slide deck, hosted on the Hawaii Legislature site. It is a KY judiciary document, but it is not hosted on kycourts.gov. Units are pretrial interviews (one period of custody per defendant), not people or cases. The release-rate chart's counts do not add up to the interview counts on slide 28, so only percentages are used. Whether CY2025 covers the full year is not stated. Appearance and arrest-free rates are listed as measures on slide 26, but no statewide figures by year were readable."
+  },
+  "NM": {
+    "metrics": [
+      {
+        "key": "felony_cases_filed",
+        "label": "Felony cases filed in Magistrate and Metropolitan Courts",
+        "unit": "cases",
+        "year": 2023,
+        "value": 22996,
+        "asOf": "FY2023 (Jul 2022-Jun 2023)",
+        "source": {
+          "title": "NM Administrative Office of the Courts, 'Preventive Detention Motions and Outcomes' (Oct. 24, 2023), CCJ handout",
+          "url": "https://nmlegis.gov/handouts/CCJ%20102523%20Item%204%20Pretrial%20Preventive%20Detention%20FY%2023.pdf",
+          "page": "p. 1",
+          "author": "New Mexico Administrative Office of the Courts",
+          "published": "2023-10-24",
+          "publisher": "New Mexico Legislature"
+        },
+        "notes": "Statewide."
+      },
+      {
+        "key": "detention_motions_filed",
+        "label": "Preventive detention motions filed",
+        "unit": "motions",
+        "year": 2023,
+        "value": 1968,
+        "asOf": "FY2023",
+        "source": {
+          "title": "NM Administrative Office of the Courts, 'Preventive Detention Motions and Outcomes' (Oct. 24, 2023), CCJ handout",
+          "url": "https://nmlegis.gov/handouts/CCJ%20102523%20Item%204%20Pretrial%20Preventive%20Detention%20FY%2023.pdf",
+          "page": "p. 1",
+          "author": "New Mexico Administrative Office of the Courts",
+          "published": "2023-10-24",
+          "publisher": "New Mexico Legislature"
+        },
+        "notes": "Statewide. 8.6% of felony cases filed."
+      },
+      {
+        "key": "detention_motion_filing_rate_pct",
+        "label": "Preventive detention motions, % of felony cases",
+        "unit": "percent",
+        "year": 2023,
+        "value": 8.6,
+        "asOf": "FY2023",
+        "source": {
+          "title": "NM Administrative Office of the Courts, 'Preventive Detention Motions and Outcomes' (Oct. 24, 2023), CCJ handout",
+          "url": "https://nmlegis.gov/handouts/CCJ%20102523%20Item%204%20Pretrial%20Preventive%20Detention%20FY%2023.pdf",
+          "page": "p. 1",
+          "author": "New Mexico Administrative Office of the Courts",
+          "published": "2023-10-24",
+          "publisher": "New Mexico Legislature"
+        },
+        "notes": ""
+      },
+      {
+        "key": "detention_motions_decided",
+        "label": "Preventive detention motions decided (granted or denied)",
+        "unit": "motions",
+        "year": 2023,
+        "value": 1741,
+        "asOf": "FY2023",
+        "source": {
+          "title": "NM Administrative Office of the Courts, 'Preventive Detention Motions and Outcomes' (Oct. 24, 2023), CCJ handout",
+          "url": "https://nmlegis.gov/handouts/CCJ%20102523%20Item%204%20Pretrial%20Preventive%20Detention%20FY%2023.pdf",
+          "page": "p. 1",
+          "author": "New Mexico Administrative Office of the Courts",
+          "published": "2023-10-24",
+          "publisher": "New Mexico Legislature"
+        },
+        "notes": "88% of motions filed."
+      },
+      {
+        "key": "detention_motion_grant_rate_pct",
+        "label": "Preventive detention granted, % of decided motions",
+        "unit": "percent",
+        "year": 2023,
+        "value": 59,
+        "asOf": "FY2023",
+        "source": {
+          "title": "NM Administrative Office of the Courts, 'Preventive Detention Motions and Outcomes' (Oct. 24, 2023), CCJ handout",
+          "url": "https://nmlegis.gov/handouts/CCJ%20102523%20Item%204%20Pretrial%20Preventive%20Detention%20FY%2023.pdf",
+          "page": "p. 1",
+          "author": "New Mexico Administrative Office of the Courts",
+          "published": "2023-10-24",
+          "publisher": "New Mexico Legislature"
+        },
+        "notes": "Statewide."
+      },
+      {
+        "key": "court_appearance_rate_pct",
+        "label": "Appearance rate (appeared for all hearings), AOC pretrial sites",
+        "unit": "percent",
+        "year": 2023,
+        "value": 82,
+        "asOf": "FY2023; 9,079 closed cases with PSA and verified release",
+        "source": {
+          "title": "NM AOC Pretrial presentation to the Courts, Corrections & Justice Committee",
+          "url": "https://nmlegis.gov/handouts/CCJ%20102523%20Item%204%20Pretrial%20CCJ%20Presentation%20Final.pdf",
+          "page": "slide 34",
+          "author": "New Mexico Administrative Office of the Courts",
+          "published": null,
+          "publisher": "New Mexico Legislature"
+        },
+        "notes": "AOC-run pretrial sites only. Not statewide; Bernalillo County (2nd District) runs its own pretrial services. The 2023 Pretrial Justice Program Annual Report gives the same statewide-site figures: 82% appearance, 77% safety, 92% no new violent criminal activity."
+      },
+      {
+        "key": "new_criminal_activity_pct",
+        "label": "Charged with new crime while case pending, AOC pretrial sites",
+        "unit": "percent",
+        "year": 2023,
+        "value": 23,
+        "asOf": "FY2023",
+        "source": {
+          "title": "NM AOC Pretrial presentation to the Courts, Corrections & Justice Committee",
+          "url": "https://nmlegis.gov/handouts/CCJ%20102523%20Item%204%20Pretrial%20CCJ%20Presentation%20Final.pdf",
+          "page": "slide 35",
+          "author": "New Mexico Administrative Office of the Courts",
+          "published": null,
+          "publisher": "New Mexico Legislature"
+        },
+        "notes": "AOC sites only. The slide says 77% of defendants had no new criminal activity."
+      },
+      {
+        "key": "no_new_violent_activity_pct",
+        "label": "Not charged with new violent crime while case pending, AOC pretrial sites",
+        "unit": "percent",
+        "year": 2023,
+        "value": 92,
+        "asOf": "FY2023",
+        "source": {
+          "title": "NM AOC Pretrial presentation to the Courts, Corrections & Justice Committee",
+          "url": "https://nmlegis.gov/handouts/CCJ%20102523%20Item%204%20Pretrial%20CCJ%20Presentation%20Final.pdf",
+          "page": "slide 34",
+          "author": "New Mexico Administrative Office of the Courts",
+          "published": null,
+          "publisher": "New Mexico Legislature"
+        },
+        "notes": "AOC sites only."
+      },
+      {
+        "key": "court_appearance_rate_pct",
+        "label": "Appearance rate, supervised defendants at 4 AOC sites",
+        "unit": "percent",
+        "year": 2022,
+        "value": 77,
+        "asOf": "Oct 1, 2021-Sep 30, 2022; 5,031 closed supervised cases",
+        "source": {
+          "title": "NM AOC Pretrial Services Annual Report 2022",
+          "url": "https://nmlegis.gov/handouts/CCJ%20102523%20Item%204%20Pretrial-Services-Annual-Report-2022.pdf",
+          "page": "Supervised Population Outcomes page",
+          "author": "New Mexico Administrative Office of the Courts",
+          "published": null,
+          "publisher": "New Mexico Legislature"
+        },
+        "notes": "Only the 3rd and 6th Judicial Districts plus San Juan and Sandoval Counties, supervised population. Not comparable to FY2023 (different site mix and population)."
+      },
+      {
+        "key": "public_safety_rate_pct",
+        "label": "Not charged with new offense, supervised defendants at 4 AOC sites",
+        "unit": "percent",
+        "year": 2022,
+        "value": 85,
+        "asOf": "Oct 1, 2021-Sep 30, 2022",
+        "source": {
+          "title": "NM AOC Pretrial Services Annual Report 2022",
+          "url": "https://nmlegis.gov/handouts/CCJ%20102523%20Item%204%20Pretrial-Services-Annual-Report-2022.pdf",
+          "page": "Supervised Population Outcomes page",
+          "author": "New Mexico Administrative Office of the Courts",
+          "published": null,
+          "publisher": "New Mexico Legislature"
+        },
+        "notes": "Same scope caveat as above."
+      }
+    ],
+    "sourceIndexUrl": "https://pretrial.nmcourts.gov/",
+    "notes": "Only the FY2023 preventive-detention motion figures are statewide. The appearance and safety outcomes cover only AOC-operated pretrial sites, and the site mix changes from year to year, so they are not a statewide time series. Two of the documents are AOC products hosted on nmlegis.gov as committee handouts. NM has no statewide pretrial jail population series in these documents."
+  },
+  "IL": {
+    "metrics": [
+      {
+        "key": "pretrial_investigations",
+        "label": "Pretrial investigation reports prepared by OSPS",
+        "unit": "reports",
+        "year": 2024,
+        "value": 20786,
+        "asOf": "calendar year 2024",
+        "source": {
+          "title": "Illinois Office of Statewide Pretrial Services, 2025 Annual Report",
+          "url": "https://www.ilosps.gov/Resources/a56cd1fa-8db8-438e-a0bd-73aca1b0d982/2025%20OSPS%20Annual%20Report.pdf",
+          "page": "PDF p. 11",
+          "author": "Office of Statewide Pretrial Services",
+          "published": null
+        },
+        "notes": "OSPS-served counties only."
+      },
+      {
+        "key": "pretrial_investigations",
+        "label": "Pretrial investigation reports prepared by OSPS",
+        "unit": "reports",
+        "year": 2025,
+        "value": 25597,
+        "asOf": "calendar year 2025",
+        "source": {
+          "title": "Illinois Office of Statewide Pretrial Services, 2025 Annual Report",
+          "url": "https://www.ilosps.gov/Resources/a56cd1fa-8db8-438e-a0bd-73aca1b0d982/2025%20OSPS%20Annual%20Report.pdf",
+          "page": "PDF p. 11",
+          "author": "Office of Statewide Pretrial Services",
+          "published": null
+        },
+        "notes": "OSPS-served counties only (83 of 102 counties in 2025)."
+      },
+      {
+        "key": "supervision_caseload",
+        "label": "Active OSPS pretrial supervision cases",
+        "unit": "cases",
+        "year": 2024,
+        "value": 7896,
+        "asOf": "2024-12-31",
+        "source": {
+          "title": "Illinois Office of Statewide Pretrial Services, 2025 Annual Report",
+          "url": "https://www.ilosps.gov/Resources/a56cd1fa-8db8-438e-a0bd-73aca1b0d982/2025%20OSPS%20Annual%20Report.pdf",
+          "page": "PDF p. 12",
+          "author": "Office of Statewide Pretrial Services",
+          "published": null
+        },
+        "notes": "OSPS-served counties only."
+      },
+      {
+        "key": "supervision_caseload",
+        "label": "Active OSPS pretrial supervision cases",
+        "unit": "cases",
+        "year": 2025,
+        "value": 10039,
+        "asOf": "2025-12-31",
+        "source": {
+          "title": "Illinois Office of Statewide Pretrial Services, 2025 Annual Report",
+          "url": "https://www.ilosps.gov/Resources/a56cd1fa-8db8-438e-a0bd-73aca1b0d982/2025%20OSPS%20Annual%20Report.pdf",
+          "page": "PDF p. 12",
+          "author": "Office of Statewide Pretrial Services",
+          "published": null
+        },
+        "notes": "OSPS-served counties only."
+      },
+      {
+        "key": "court_dates_without_fta_warrant_pct",
+        "label": "Court dates that did not result in a failure-to-appear warrant",
+        "unit": "percent",
+        "year": 2025,
+        "value": 93,
+        "asOf": "cumulative since 2023",
+        "source": {
+          "title": "Illinois Office of Statewide Pretrial Services, 2025 Annual Report",
+          "url": "https://www.ilosps.gov/Resources/a56cd1fa-8db8-438e-a0bd-73aca1b0d982/2025%20OSPS%20Annual%20Report.pdf",
+          "page": "PDF p. 9",
+          "author": "Office of Statewide Pretrial Services",
+          "published": null
+        },
+        "notes": "Cumulative since 2023 for OSPS-supervised cases. Not an annual figure, and not statewide."
+      }
+    ],
+    "sourceIndexUrl": "https://www.ilosps.gov/",
+    "notes": "This is OSPS's first public annual report (2025). It covers only the counties OSPS serves (83 counties in 2025; not Cook County), so it is not statewide. It has no counts of detention petitions filed or granted under the Pretrial Fairness Act (P.A. 101-652). Those are on an OSPS interactive dashboard, which was not machine-readable here. Two copies of the report exist on ilosps.gov (different resource IDs) and their extracted text is identical."
+  }
+}

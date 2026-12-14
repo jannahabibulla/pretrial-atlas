@@ -1,0 +1,939 @@
+[
+  {
+    "code": "KY",
+    "name": "Kentucky",
+    "framework": "presumptive-release-risk-based",
+    "frameworkSummary": "Kentucky runs a statewide, court-operated Pretrial Services agency in all 120 counties that interviews and risk-assesses arrestees and reports to judges. By statute, low- and moderate-risk 'verified and eligible' defendants must be released on recognizance or unsecured bond (with conditions as needed). Commercial bail bonding for profit is prohibited.",
+    "constitution": {
+      "citation": "Ky. Const. §§ 16, 17",
+      "summary": "§16: all prisoners are bailable by sufficient securities, except for capital offenses when the proof is evident or the presumption great. §17: excessive bail shall not be required. No general preventive-detention clause.",
+      "url": "https://apps.legislature.ky.gov/law/constitution/Constitution/ViewConstitution?rsn=18"
+    },
+    "statutes": [
+      {
+        "citation": "KRS 431.066",
+        "title": "Pretrial release and bail options of verified and eligible defendant",
+        "summary": "Court must consider the pretrial risk assessment with KRS 431.525 factors; low-risk defendants must be released on unsecured bond or recognizance, moderate-risk likewise but with conditions such as GPS or drug testing considered. Provides $100/day jail credit toward bail (with exclusions).",
+        "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=40904"
+      },
+      {
+        "citation": "KRS 431.520",
+        "title": "Release on personal recognizance or unsecured bail bond -- Conditions of release",
+        "summary": "Default release on recognizance or unsecured bond unless the court finds it will not assure appearance or the person is a flight risk or danger; lists alternative conditions including 10% deposit, cash bond, supervision and testing.",
+        "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=43540"
+      },
+      {
+        "citation": "KRS 431.510",
+        "title": "Bail bondsman and charitable bail organization -- Prohibitions",
+        "summary": "Makes it unlawful to engage in the for-profit bail bond business; also bars charitable bail organizations from posting bail of $5,000 or more.",
+        "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=55456"
+      }
+    ],
+    "courtRules": [
+      {
+        "citation": "Ky. Sup. Ct. Order 2025-22 (amending Order 2024-42, Non-Financial Uniform Schedule of Bail / Pre-Arraignment Release Protocol)",
+        "summary": "Supreme Court protocol allowing pretrial-services-recommended non-financial release before arraignment for eligible defendants; conflicting local rules yield to it. Bail procedure is otherwise governed by RCr Chapter 4 (e.g., RCr 4.04, 4.10).",
+        "url": "https://www.kycourts.gov/Courts/Supreme-Court/Supreme%20Court%20Orders/202522.pdf"
+      }
+    ],
+    "preventiveDetention": "No general dangerousness-based detention. The constitution permits denial of bail only for capital offenses when proof is evident or presumption great; otherwise courts set conditions/bail, and may consider flight risk and danger under KRS 431.066/431.520.",
+    "timelines": "Pretrial Services must interview and assess bailable arrestees within 24 hours of arrest under Supreme Court rule (per Kentucky Court of Justice Pretrial Services page).",
+    "riskAssessment": "Public Safety Assessment (PSA), administered statewide by AOC Pretrial Services.",
+    "recentReforms": [
+      {
+        "year": 2011,
+        "description": "HB 463 enacted KRS 431.066, requiring courts to consider a pretrial risk assessment and to release low/moderate-risk eligible defendants non-financially."
+      },
+      {
+        "year": 2024,
+        "description": "On Jan. 1, 2024 a Supreme Court Pre-Arraignment Release Protocol replaced the previously authorized administrative release protocols (later amended by Orders 2024-42 and 2025-22)."
+      },
+      {
+        "year": 2024,
+        "description": "KRS 431.510 amended to restrict charitable bail organizations (no bail of $5,000 or more)."
+      }
+    ],
+    "statsSources": [
+      {
+        "name": "AOC Research & Statistics - Analytics (incl. pretrial custom reports)",
+        "publisher": "Kentucky Administrative Office of the Courts",
+        "url": "https://www.kycourts.gov/AOC/Information-and-Technology/Analytics",
+        "cadence": "dashboard",
+        "format": "dashboard",
+        "coversPretrial": true,
+        "notes": "Interactive historical caseload reports (since FY1995) plus a library of custom PDF reports, many on pretrial: release decisions and outcomes by county (CY2014-2021), pretrial release outcomes (FY23-24; 1/2024-1/2025; CY2025 Jan-July), financial vs non-financial release success rates (CY21-22), first bond amounts, race/ethnicity proportionality (CY2019-23). Reports are ad hoc rather than a fixed series."
+      },
+      {
+        "name": "Pretrial Services",
+        "publisher": "Kentucky Court of Justice",
+        "url": "https://kycourts.gov/Court-Programs/Pretrial-Services/Pages/default.aspx",
+        "cadence": "unknown",
+        "format": "html",
+        "coversPretrial": true,
+        "notes": "Program description; links to pretrial publications. Data primarily in the Analytics custom reports above."
+      }
+    ],
+    "verified": true,
+    "notes": "Constitution, KRS 431.066/.510/.520 text, Pretrial Services and Analytics pages were loaded and read. The year (2024) and enacting bill for the charitable-bail-organization limit in KRS 431.510 were not independently confirmed (believed to be 2024 HB 5). RCr Chapter 4 text not loaded; cited only by reference."
+  },
+  {
+    "code": "LA",
+    "name": "Louisiana",
+    "framework": "traditional-money-bail",
+    "frameworkSummary": "Louisiana relies primarily on secured money bail with commercial sureties, set by judges or under schedules. Defendants are generally entitled to bail before conviction, but the constitution permits denial of bail for crimes of violence and certain drug-distribution offenses after a contradictory hearing. The legislature continues to add offense-based restrictions (e.g., revocation on new felony arrest).",
+    "constitution": {
+      "citation": "La. Const. art. I, § 18",
+      "summary": "(A) Excessive bail prohibited; before and during trial a person is bailable by sufficient surety except when charged with a capital offense and proof is evident and presumption of guilt great. (B) A person charged with a crime of violence or specified controlled-substance production/distribution offenses, where proof is evident and presumption great, shall not be bailable if after a contradictory hearing the judge finds by clear and convincing evidence a substantial risk of flight or imminent danger. A new Paragraph (C) (no post-conviction bail for aggravated offenses against minors) was proposed by Acts 2026, No. 271 and takes effect only upon ratification.",
+      "url": "https://legis.la.gov/Legis/Law.aspx?d=206283"
+    },
+    "statutes": [
+      {
+        "citation": "La. C.Cr.P. art. 312",
+        "title": "Right to bail before and after conviction",
+        "summary": "Entitles persons in custody to bail before conviction subject to exceptions in arts. 312.1, 313 and 313.1; bars re-admission to bail for certain offenses after failure to appear; post-conviction presumptions and bars. Most recently amended by Acts 2026, Nos. 285 and 354.",
+        "url": "https://www.legis.la.gov/Legis/Law.aspx?d=112430"
+      },
+      {
+        "citation": "La. C.Cr.P. art. 312.1",
+        "title": "Revocation of bail upon subsequent felony arrest",
+        "summary": "Bail for a crime of violence, sex offense, or firearm offense shall be revoked upon a subsequent unrelated felony arrest; arresting agency must check bail status before booking.",
+        "url": "https://legis.la.gov/legis/Law.aspx?d=1484207"
+      },
+      {
+        "citation": "La. C.Cr.P. art. 230.1",
+        "title": "Appointment of counsel; 72-hour appearance",
+        "summary": "Arrested person must be brought before a judge within 72 hours of arrest for appointment of counsel; failure results in release on own recognizance (as amended 2018).",
+        "url": "https://legis.la.gov/legis/Law.aspx?d=112388"
+      }
+    ],
+    "courtRules": [],
+    "preventiveDetention": "Yes, constitutionally authorized: for capital offenses (proof evident/presumption great) and, under art. I §18(B), for crimes of violence and specified drug-distribution offenses where proof is evident and presumption great and the court finds by clear and convincing evidence, after a contradictory hearing, a substantial risk of flight or imminent danger.",
+    "timelines": "Appearance before a judge for appointment of counsel within 72 hours of arrest (C.Cr.P. art. 230.1).",
+    "riskAssessment": null,
+    "recentReforms": [
+      {
+        "year": 2018,
+        "description": "Act 129 amended C.Cr.P. art. 230.1 so a person not brought before a judge within 72 hours is released on own recognizance."
+      },
+      {
+        "year": 2026,
+        "description": "Acts 2026, Nos. 285 and 354 amended C.Cr.P. art. 312; Acts 2026, No. 271 proposed a constitutional amendment adding art. I §18(C) (no post-conviction bail for aggravated offenses against minors), pending voter ratification."
+      }
+    ],
+    "statsSources": [
+      {
+        "name": "Louisiana Supreme Court Annual Reports",
+        "publisher": "Supreme Court of Louisiana",
+        "url": "https://www.lasc.org/Annual_Reports",
+        "cadence": "annual",
+        "format": "pdf",
+        "coversPretrial": false,
+        "notes": "Annual reports 2001-2025 with trial-court caseload statistics (criminal filings/dispositions). No statewide pretrial release, bail, or detention metrics found."
+      }
+    ],
+    "verified": true,
+    "notes": "Constitution and C.Cr.P. arts. 312, 312.1, 230.1 read on legis.la.gov. No statewide pretrial-release data source or risk tool identified; the 2017 Justice Reinvestment package's bail-related provisions were not verified and are omitted. Content of the 2026 Acts amending art. 312 not summarized beyond their existence."
+  },
+  {
+    "code": "ME",
+    "name": "Maine",
+    "framework": "money-bail-with-reforms",
+    "frameworkSummary": "Maine's Bail Code (15 M.R.S. ch. 105-A) gives a right to bail for most offenses and directs release on personal recognizance or unsecured bond unless conditions are needed; financial conditions may not exceed what is reasonably necessary to ensure appearance. Bail commissioners set initial bail outside court hours. Since 2021, money bail is generally barred when the most serious charge is a Class E crime, with exceptions.",
+    "constitution": {
+      "citation": "Me. Const. art. I, § 10",
+      "summary": "No person before conviction shall be bailable for formerly capital offenses when the proof is evident or the presumption great; otherwise bail is a right preconviction. Implemented through the Harnish bail proceeding in 15 M.R.S. § 1027.",
+      "url": "https://legislature.maine.gov/ros/LawsOfMaine/App/views/constitution.html"
+    },
+    "statutes": [
+      {
+        "citation": "15 M.R.S. § 1026",
+        "title": "Standards for release for crime bailable as of right preconviction",
+        "summary": "At initial appearance the judicial officer may release on personal recognizance/unsecured bond, on conditions, or both; financial conditions may not exceed what is reasonably necessary to ensure appearance. Amended by PL 2023, c. 299.",
+        "url": "https://legislature.maine.gov/statutes/15/title15sec1026.html"
+      },
+      {
+        "citation": "15 M.R.S. § 1027",
+        "title": "Standards for release for formerly capital offenses",
+        "summary": "For formerly capital offenses (e.g., murder), the State may move for a Harnish bail proceeding; the defendant may be held pending that hearing and bail may be denied if the constitutional standard is met.",
+        "url": "https://legislature.maine.gov/statutes/15/title15sec1027.html"
+      }
+    ],
+    "courtRules": [
+      {
+        "citation": "M.R.U. Crim. P. 5",
+        "summary": "Initial appearance for arrested defendants without unnecessary delay and no later than 48 hours after arrest, excluding weekends and holidays; custodian must release or produce the defendant if the deadline passes.",
+        "url": "https://courts.maine.gov/rules/text/mru_crim_p_only_2025-05-01.pdf"
+      }
+    ],
+    "preventiveDetention": "Only for formerly capital offenses (e.g., murder) through a Harnish bail proceeding under 15 M.R.S. § 1027 when proof is evident or presumption great. No general dangerousness-based detention for other offenses; courts instead impose conditions and/or financial bail.",
+    "timelines": "Initial appearance no later than 48 hours after arrest, excluding Saturdays, Sundays and holidays (M.R.U. Crim. P. 5).",
+    "riskAssessment": null,
+    "recentReforms": [
+      {
+        "year": 2021,
+        "description": "PL 2021, c. 397 (LD 1703) prohibits financial conditions of release where the most serious charge is a Class E crime, with exceptions (e.g., sexual assault offenses, failure to appear, certain bail violations, domestic-violence-related cases)."
+      },
+      {
+        "year": 2023,
+        "description": "PL 2023, c. 299 (LD 1311) amended 15 M.R.S. §§ 1023 (bail commissioners) and 1026."
+      }
+    ],
+    "statsSources": [
+      {
+        "name": "Reports & Data",
+        "publisher": "Maine Judicial Branch",
+        "url": "https://courts.maine.gov/about/reports-data.html",
+        "cadence": "annual",
+        "format": "pdf",
+        "coversPretrial": false,
+        "notes": "Statewide and regional caseload statistics (FY2020-FY2025: new criminal filings, probation violations, protection orders) and annual reports. No pretrial release/detention metrics identified."
+      }
+    ],
+    "verified": true,
+    "notes": "Bail Code sections and rule PDF loaded. Rule 5 48-hour detail taken from a summary of the rule as amended through Nov. 2024 and the official rules PDF URL loads; exact wording not quoted. Specific changes made by PL 2023, c. 299 not verified. PL 2021 c. 397 exceptions taken from the enacted-law summary as reported in search results. Statewide pretrial services exist via contract (Maine Pretrial Services) but were not verified and are omitted. No statewide risk tool confirmed."
+  },
+  {
+    "code": "MD",
+    "name": "Maryland",
+    "framework": "money-bail-with-reforms",
+    "frameworkSummary": "Defendants are first seen by a District Court commissioner and then, if held, by a judge at a bail review. Court of Appeals Rule 4-216.1 (2017) requires the least onerous conditions, a preference for non-financial release, and bars financial conditions set solely to detain. Statute restricts commissioners from releasing certain defendants and creates rebuttable presumptions for some offenses.",
+    "constitution": {
+      "citation": "Md. Declaration of Rights art. 25",
+      "summary": "Excessive bail ought not to be required. No express right-to-bail clause; denial and conditions are governed by statute and rule.",
+      "url": "https://msa.maryland.gov/msa/mdmanual/43const/html/00dec.html"
+    },
+    "statutes": [
+      {
+        "citation": "Md. Code, Crim. Proc. § 5-101",
+        "title": "Release on personal recognizance",
+        "summary": "Liberal construction in favor of relying on criminal sanctions rather than financial loss to secure appearance; personal recognizance allowed unless defendant charged with specified repeat violent crimes or a crime punishable by life without parole.",
+        "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcp&section=5-101&enactments=false"
+      },
+      {
+        "citation": "Md. Code, Crim. Proc. § 5-202",
+        "title": "Restrictions on pretrial release",
+        "summary": "Bars District Court commissioners from releasing defendants charged with specified offenses (e.g., escape, drug kingpin, certain repeat crimes of violence) and creates rebuttable presumptions of flight/danger for some categories, leaving release to a judge.",
+        "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcp&section=5-202&enactments=false"
+      }
+    ],
+    "courtRules": [
+      {
+        "citation": "Md. Rules 4-216, 4-216.1, 4-216.2",
+        "summary": "Rule 4-216.1 (eff. July 1, 2017) sets standards for pretrial release: presumption of release on least onerous conditions, consideration of ability to pay, no financial condition imposed solely to prevent release. Rules 4-216 and 4-216.2 govern initial appearance before a commissioner and review by a judge. Link is the Rules Committee's 192nd Report proposing Rule 4-216.1.",
+        "url": "https://www.mdcourts.gov/sites/default/files/rules/reports/192nd.pdf"
+      }
+    ],
+    "preventiveDetention": "Yes in practice: a judicial officer may order a defendant held without bail where no condition will reasonably ensure appearance and safety (Rule 4-216.1); statute (§ 5-202) creates rebuttable presumptions against release for specified offenses. No standard of proof specified in the materials verified.",
+    "timelines": "Initial appearance before a judicial officer (commissioner) generally within 24 hours of arrest (Rule 4-212, per Rules Committee materials); detained defendants receive bail review by a judge at the next session of court (Rule 4-216.2). Not verified against current rule text.",
+    "riskAssessment": null,
+    "recentReforms": [
+      {
+        "year": 2017,
+        "description": "Court of Appeals adopted Rule 4-216.1 (effective July 1, 2017) favoring non-financial release and prohibiting financial conditions set solely to detain."
+      }
+    ],
+    "statsSources": [
+      {
+        "name": "Maryland Judiciary Data Dashboard",
+        "publisher": "Maryland Judiciary",
+        "url": "https://www.mdcourts.gov/dashboard",
+        "cadence": "annual",
+        "format": "dashboard",
+        "coversPretrial": false,
+        "notes": "Trial and appellate caseload/performance data refreshed annually; earlier FY statistical abstracts (FY2014-FY2020) also on mdcourts.gov. No dedicated pretrial dashboard identified. mdcourts.gov returned HTTP 403 to automated checks; URL taken from search index."
+      }
+    ],
+    "verified": false,
+    "notes": "Statutes and constitution verified on official sites. mdcourts.gov blocked all automated access (403), so the court-rule text, timelines, and stats URL could not be loaded; treat rule summary and timelines as unverified. Maryland Rules official text is hosted on Westlaw (not checked). Maryland has county-level pretrial services and a state pretrial services grant program, not verified and omitted."
+  },
+  {
+    "code": "MA",
+    "name": "Massachusetts",
+    "framework": "money-bail-with-reforms",
+    "frameworkSummary": "Massachusetts uses money bail under G.L. c. 276 § 58 solely to secure appearance, with judges required to consider ability to pay (per Brangan v. Commonwealth and 2018 legislation). Dangerousness is addressed separately through § 58A detention hearings for enumerated offenses, with detention limited to 120 days (District Court) or 180 days (Superior Court).",
+    "constitution": {
+      "citation": "Mass. Const. Declaration of Rights art. 26",
+      "summary": "No magistrate or court of law shall demand excessive bail or sureties. No express right-to-bail clause; the statutory framework governs.",
+      "url": "https://malegislature.gov/Laws/Constitution"
+    },
+    "statutes": [
+      {
+        "citation": "G.L. c. 276, § 58",
+        "title": "Bail; release on personal recognizance",
+        "summary": "Defendants are to be released on personal recognizance unless that will not reasonably assure appearance; bail set to secure appearance must consider financial resources.",
+        "url": "https://malegislature.gov/Laws/GeneralLaws/PartIV/TitleII/Chapter276/Section58"
+      },
+      {
+        "citation": "G.L. c. 276, § 58A",
+        "title": "Dangerousness hearing; pretrial detention",
+        "summary": "Commonwealth may move for detention or conditions based on dangerousness for enumerated violent felonies and abuse-related offenses; detention requires clear and convincing evidence that no conditions will reasonably assure safety; financial conditions may not be used to detain.",
+        "url": "https://malegislature.gov/Laws/GeneralLaws/PartIV/TitleII/Chapter276/Section58A"
+      }
+    ],
+    "courtRules": [],
+    "preventiveDetention": "Yes, under G.L. c. 276 § 58A for enumerated offenses: on Commonwealth motion, after a hearing, the judge must find by clear and convincing evidence that no conditions will reasonably assure the safety of others or the community. Detention limited to 120 days (District Court) / 180 days (Superior Court) absent good cause, excluding Rule 36(b)(2) delay. A judge may not impose a financial condition under § 58A that results in detention.",
+    "timelines": "§ 58A hearing held immediately upon first appearance unless continued; continuance on defendant's motion may not exceed 7 days and on Commonwealth's motion 3 business days, except for good cause.",
+    "riskAssessment": null,
+    "recentReforms": [
+      {
+        "year": 2017,
+        "description": "Brangan v. Commonwealth (SJC) held that judges must consider a defendant's ability to pay when setting bail and explain any bail that will result in detention."
+      },
+      {
+        "year": 2018,
+        "description": "Criminal justice reform act (St. 2018, c. 69) amended §§ 58 and 58A, including codifying consideration of financial resources and expanding § 58A."
+      }
+    ],
+    "statsSources": [
+      {
+        "name": "Criminal Court Reports and Dashboards",
+        "publisher": "Massachusetts Trial Court, Department of Research and Planning",
+        "url": "https://www.mass.gov/info-details/criminal-court-reports-and-dashboards",
+        "cadence": "dashboard",
+        "format": "dashboard",
+        "coversPretrial": true,
+        "notes": "Includes 'Initial Release Decisions in Criminal Cases' dashboard (District and BMC, updated annually) and 'Dangerousness Hearings' dashboard (c. 276 § 58A, updated quarterly), plus annual filing statistics FY2002-FY2025 and downloadable criminal case datasets. Earlier: Survey of Pretrial Statistics in Criminal Cases FY2019."
+      }
+    ],
+    "verified": true,
+    "notes": "§§ 58/58A text and the Trial Court dashboards page were loaded (mass.gov loaded in a browser; it blocks simple HTTP clients). Brangan (2017) and St. 2018 c. 69 descriptions are from general knowledge and were not re-read in this pass. No core court rule identified for pretrial release; courtRules left empty."
+  },
+  {
+    "code": "MI",
+    "name": "Michigan",
+    "framework": "traditional-money-bail",
+    "frameworkSummary": "Michigan's constitution guarantees bail except in listed categories. MCR 6.106 directs release on personal recognizance or unsecured bond unless the court finds that will not assure appearance or protect the public, but money bail (including 10% deposit bonds) remains common and there is no statewide pretrial risk tool or pretrial services agency.",
+    "constitution": {
+      "citation": "Mich. Const. 1963, art. 1, § 15",
+      "summary": "All persons are bailable before conviction except bail may be denied, when proof is evident or presumption great, for: persons with 2+ violent felony convictions in 15 years charged with a violent felony; murder or treason; CSC-I, armed robbery or kidnapping to extort (unless court finds by clear and convincing evidence no flight/danger risk); violent felonies committed while on bail, probation, or parole for a violent felony. If bail is denied, trial must begin within 90 days or a bail hearing is required.",
+      "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-Article-I-15"
+    },
+    "statutes": [
+      {
+        "citation": "MCL 765.6",
+        "title": "Bail; amount; factors",
+        "summary": "A person accused of a criminal offense is entitled to bail, not excessive; court must make findings on seriousness of offense, protection of the public, criminal record/dangerousness, and likelihood of appearance; addresses 10% deposit and surety alternatives.",
+        "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-765-6"
+      }
+    ],
+    "courtRules": [
+      {
+        "citation": "MCR 6.106",
+        "summary": "Pretrial release rule: defendants are entitled to release except as constitutionally permitted; default release on personal recognizance or unsecured appearance bond with conditions; money bail only if necessary; release may not be based on race, economic status, etc. A defendant denied release must be tried within 90 days (MCR 6.106(B)(3)). Subrule (I) amended effective May 1, 2026 regarding return of deposited bonds.",
+        "url": "https://www.courts.michigan.gov/siteassets/rules-instructions-administrative-orders/michigan-court-rules/court-rules-book-ch-6-responsive-html5.zip/index.html"
+      }
+    ],
+    "preventiveDetention": "Only within the constitutional categories of art. 1 § 15 (when proof evident or presumption great); for CSC-I, armed robbery and extortion-kidnapping the defendant can avoid denial only if the court finds by clear and convincing evidence no likelihood of flight or danger. Trial must begin within 90 days of denial.",
+    "timelines": "If bail is denied, trial must commence within 90 days (Const. art. 1 § 15; MCR 6.106(B)(3)). No fixed statewide detention-hearing deadline identified.",
+    "riskAssessment": null,
+    "recentReforms": [
+      {
+        "year": 2021,
+        "description": "Jail reform package based on the Joint Task Force on Jail and Pretrial Incarceration signed Jan. 4, 2021 (expanded citations in lieu of arrest, alternatives to jail)."
+      },
+      {
+        "year": 2026,
+        "description": "MCR 6.106(I) amended effective May 1, 2026 to align bond-return rules with MCL 780.66(6)."
+      }
+    ],
+    "statsSources": [
+      {
+        "name": "Caseload Reports",
+        "publisher": "Michigan State Court Administrative Office",
+        "url": "https://www.courts.michigan.gov/publications/statistics-and-reports/caseload-reports/",
+        "cadence": "annual",
+        "format": "pdf",
+        "coversPretrial": false,
+        "notes": "Statewide and court-level caseload PDFs 2019-2023; data from 2022 on primarily in the Interactive Court Data Dashboard. No pretrial release/detention metrics."
+      }
+    ],
+    "verified": true,
+    "notes": "Constitution and MCL 765.6 read on legislature.mi.gov; caseload page loaded. MCR 6.106 details are from Michigan Judicial Institute benchbook excerpts and SCAO memo found via search; the rule text itself was not re-read. 2025 House pretrial reform bills exist but status not confirmed; omitted."
+  },
+  {
+    "code": "MN",
+    "name": "Minnesota",
+    "framework": "money-bail-with-reforms",
+    "frameworkSummary": "Minnesota requires release on recognizance or unsecured bond unless release would endanger public safety or not assure appearance, then the least restrictive conditions. Under Rule 6.02 a court that imposes conditions must also set a money-bail amount for release without other conditions, so outright detention without bail is not generally available. A statewide pretrial assessment tool (MNPAT-R) is used under Judicial Council policy.",
+    "constitution": {
+      "citation": "Minn. Const. art. I, § 7",
+      "summary": "All persons before conviction shall be bailable by sufficient sureties, except for capital offenses when the proof is evident or the presumption great (Minnesota has no capital offenses).",
+      "url": "https://www.revisor.mn.gov/constitution/#article_1"
+    },
+    "statutes": [
+      {
+        "citation": "Minn. Stat. § 629.715",
+        "title": "Judicial review; release (crimes against the person)",
+        "summary": "Arrested person must be released on recognizance, order to appear, or unsecured bond unless release would be inimical to public safety, create a threat of bodily harm, or not assure appearance; then conditions may be imposed.",
+        "url": "https://www.revisor.mn.gov/statutes/cite/629.715"
+      },
+      {
+        "citation": "Minn. Stat. § 629.74",
+        "title": "Pretrial bail evaluation",
+        "summary": "Requires pretrial bail evaluations using forms approved by the Judicial Council (in consultation with the Department of Corrections).",
+        "url": "https://www.revisor.mn.gov/statutes/cite/629.74"
+      }
+    ],
+    "courtRules": [
+      {
+        "citation": "Minn. R. Crim. P. 6.02",
+        "summary": "Release on personal recognizance or unsecured bond unless danger/nonappearance; then the first or combination of listed conditions; court imposing conditions must also fix money bail without other conditions; subd. 2 lists factors.",
+        "url": "https://www.revisor.mn.gov/court_rules/rule/cr-6/"
+      },
+      {
+        "citation": "Minn. R. Crim. P. 4.01",
+        "summary": "Arrested defendant must be brought before a judge within 36 hours after arrest, exclusive of day of arrest, Sundays and legal holidays.",
+        "url": "https://www.revisor.mn.gov/court_rules/rule/cr-4/"
+      }
+    ],
+    "preventiveDetention": "No general preventive detention without bail: Rule 6.02 requires that money bail without other conditions be set, and the constitutional exception applies only to capital offenses, which Minnesota does not have. High bail may nonetheless result in detention.",
+    "timelines": "First appearance within 36 hours of arrest, excluding day of arrest, Sundays and holidays (Rule 4.01); misdemeanor defendants not brought before a judge within 36 hours must be released on citation.",
+    "riskAssessment": "Minnesota Pretrial Assessment Tool - Revised (MNPAT-R), adopted statewide by Judicial Council Policy 524 (original tool implemented statewide 2018; revised tool implemented 2023-2024).",
+    "recentReforms": [
+      {
+        "year": 2018,
+        "description": "Statewide pretrial evaluation form and assessment tool implementation completed (Judicial Council Pretrial Release Initiative)."
+      },
+      {
+        "year": 2024,
+        "description": "MNPAT-R, approved by the Judicial Council in January 2023 after a validation study, took effect January 1, 2024."
+      }
+    ],
+    "statsSources": [
+      {
+        "name": "Pretrial Release Initiative",
+        "publisher": "Minnesota Judicial Branch",
+        "url": "https://mncourts.gov/governmentpartners/pretrial-release-initiative",
+        "cadence": "unknown",
+        "format": "html",
+        "coversPretrial": true,
+        "notes": "MNPAT-R materials and validation study pages (2023 post-implementation validation; 2025 validation report filed with Legislature). Not an ongoing statistical series of release/detention outcomes."
+      }
+    ],
+    "verified": true,
+    "notes": "Constitution, statutes, Rules 4 and 6 read on revisor.mn.gov; MN courts page loaded in browser. Minnesota also has a constitutional/rule tradition (e.g., State v. Brooks) on the right to bail; case law not cited here."
+  },
+  {
+    "code": "MS",
+    "name": "Mississippi",
+    "framework": "traditional-money-bail",
+    "frameworkSummary": "Bail is set at the initial appearance under the Mississippi Rules of Criminal Procedure (effective 2017), which call for release on recognizance or the least onerous conditions, but secured money bail with commercial sureties is the dominant practice. The constitution allows denial of bail for capital offenses and, after findings, for offenses punishable by 20+ years or life.",
+    "constitution": {
+      "citation": "Miss. Const. art. 3, § 29",
+      "summary": "Excessive bail prohibited; all persons bailable before conviction except capital offenses when proof evident/presumption great or where previously convicted of a capital or 20+ year offense. Bail must be revoked on a new felony while on bail. For offenses punishable by 20+ years or life, a county or circuit judge may deny bail when proof is evident or presumption great upon finding special danger or that no conditions will assure appearance; reasons must be placed on the record and the defendant gets an emergency hearing before a Supreme Court justice (1995 amendment).",
+      "url": "https://www.sos.ms.gov/sites/default/files/publications/Mississippi_Constitution.pdf"
+    },
+    "statutes": [],
+    "courtRules": [
+      {
+        "citation": "Miss. R. Crim. P. 5.1, 8.1-8.6",
+        "summary": "Rule 5.1 requires initial appearance within 48 hours of a warrantless arrest; Rule 8 defines bail, the right to pretrial release on recognizance or bond, conditions (drawn partly from 18 U.S.C. § 3142(c)), procedure at initial appearance, and review/revocation.",
+        "url": "https://courts.ms.gov/research/rules/msrulesofcourt/Rules%20of%20Criminal%20Procedure%20Post-070117.pdf"
+      }
+    ],
+    "preventiveDetention": "Yes, constitutionally limited: capital offenses (proof evident/presumption great); offenses punishable by 20+ years or life upon findings of special danger or no conditions assuring appearance; mandatory revocation and detention for a felony committed while on bail. No statewide standard of proof stated in § 29 itself.",
+    "timelines": "Initial appearance within 48 hours after a warrantless arrest (Miss. R. Crim. P. 5.1, per published rule text).",
+    "riskAssessment": null,
+    "recentReforms": [
+      {
+        "year": 2017,
+        "description": "Mississippi Rules of Criminal Procedure took effect July 1, 2017, including Rule 8 on pretrial release."
+      }
+    ],
+    "statsSources": [
+      {
+        "name": "Supreme Court Annual Reports",
+        "publisher": "Supreme Court of Mississippi / Administrative Office of Courts",
+        "url": "https://courts.ms.gov/research/reports/reports.php",
+        "cadence": "annual",
+        "format": "pdf",
+        "coversPretrial": false,
+        "notes": "Annual reports (current 2025 plus archive back to ~2008) with trial-court statistics. No pretrial release/detention metrics identified."
+      }
+    ],
+    "verified": false,
+    "notes": "Constitution § 29 text read from the Secretary of State PDF. courts.ms.gov blocks automated clients (403), so the Rule 5.1/Rule 8 text could not be read directly; descriptions come from secondary reproductions and search summaries (rule current through at least Oct. 2024). Key bail statutes (Miss. Code § 99-5-1 et seq.) are not on a free official site and are omitted. Reports page confirmed in a browser."
+  },
+  {
+    "code": "MO",
+    "name": "Missouri",
+    "framework": "money-bail-with-reforms",
+    "frameworkSummary": "Since Supreme Court Rule 33 was overhauled in 2019, Missouri courts must release on recognizance unless needed for appearance or safety, consider non-monetary conditions first, and consider ability to pay before setting any money condition. Courts may detain on clear and convincing evidence that no conditions will protect public safety, and detained defendants get a review hearing within 7 days.",
+    "constitution": {
+      "citation": "Mo. Const. art. I, § 20",
+      "summary": "All persons shall be bailable by sufficient sureties, except for capital offenses when the proof is evident or the presumption great. (Art. I § 32 gives crime victims a right to be heard at bail hearings.)",
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=I%20%20%20%20%20%2020&constit=y"
+    },
+    "statutes": [
+      {
+        "citation": "RSMo § 544.455",
+        "title": "Release of person charged; conditions",
+        "summary": "Person charged with a bailable offense may be released on personal recognizance unless that will not reasonably assure appearance; then listed conditions may be imposed.",
+        "url": "https://revisor.mo.gov/main/OneSection.aspx?section=544.455"
+      },
+      {
+        "citation": "RSMo § 544.457",
+        "title": "Bail; denial of bail; special conditions",
+        "summary": "Notwithstanding Const. art. I § 20, upon a showing the defendant poses a danger to a victim, the community or any person, the court may increase bail, deny bail entirely, or impose special conditions (1993).",
+        "url": "https://revisor.mo.gov/main/OneSection.aspx?section=544.457"
+      }
+    ],
+    "courtRules": [
+      {
+        "citation": "Mo. Sup. Ct. R. 33.01",
+        "summary": "Release on own recognizance unless court determines otherwise; least restrictive conditions; non-monetary conditions considered first; ability to pay considered; (d) detention on clear and convincing evidence that no combination of conditions will secure safety; detained defendant may demand trial within 120 days.",
+        "url": "https://www.courts.mo.gov/page.jsp?id=199417"
+      },
+      {
+        "citation": "Mo. Sup. Ct. R. 33.05",
+        "summary": "Detained defendant's detention or conditions must be reviewed at a hearing as soon as practicable but no later than 7 days (excluding weekends/holidays) after initial appearance.",
+        "url": "https://www.courts.mo.gov/page.jsp?id=199421"
+      }
+    ],
+    "preventiveDetention": "Yes. Rule 33.01(d) allows detention when the court determines upon clear and convincing evidence that no combination of non-monetary and monetary conditions will secure the safety of the community or any person; § 544.457 also authorizes denial of bail on a showing of danger.",
+    "timelines": "Release hearing for detained defendants within 7 days of initial appearance, excluding weekends and holidays (Rule 33.05); detained defendants may request trial within 120 days (Rule 33.01).",
+    "riskAssessment": null,
+    "recentReforms": [
+      {
+        "year": 2019,
+        "description": "Supreme Court repealed and readopted Rule 33.01(c) and related rules effective July 1, 2019 (further amendments effective Jan. 1, 2020), adding least-restrictive, non-monetary-first, and ability-to-pay requirements and the 7-day review hearing."
+      }
+    ],
+    "statsSources": [
+      {
+        "name": "Annual Judicial and Statistical Reports",
+        "publisher": "Supreme Court of Missouri / Office of State Courts Administrator",
+        "url": "https://www.courts.mo.gov/page.jsp?id=1785",
+        "cadence": "annual",
+        "format": "pdf",
+        "coversPretrial": false,
+        "notes": "Missouri Judicial Report and Supplement (since 1997), Circuit Court Profiles; filings, dispositions and pending cases by county. No pretrial release metrics."
+      }
+    ],
+    "verified": true,
+    "notes": "All cited constitution, statutes and rule texts were loaded from revisor.mo.gov and courts.mo.gov. No statewide risk assessment tool identified."
+  },
+  {
+    "code": "MT",
+    "name": "Montana",
+    "framework": "money-bail-with-reforms",
+    "frameworkSummary": "Montana courts determine release or detention immediately at the initial appearance, authorizing release on reasonable conditions that ensure appearance and protect community safety. The Office of Court Administrator runs a statutory pretrial program using a validated risk assessment tool (the PSA) in participating counties; money bail remains available.",
+    "constitution": {
+      "citation": "Mont. Const. art. II, § 21",
+      "summary": "All persons shall be bailable by sufficient sureties, except for capital offenses when the proof is evident or the presumption great.",
+      "url": "https://archive.legmt.gov/bills/mca/title_0000/article_0020/part_0010/section_0210/0000-0020-0010-0210.html"
+    },
+    "statutes": [
+      {
+        "citation": "MCA 46-9-106",
+        "title": "Release or detention of defendant pending trial",
+        "summary": "Before verdict the court shall authorize release on reasonable conditions ensuring appearance and community safety, or detain only where there is probable cause of an offense for which death is a possible punishment and adequate safeguards are unavailable.",
+        "url": "https://archive.legmt.gov/bills/MCA/title_0460/chapter_0090/part_0010/section_0060/0460-0090-0010-0060.html"
+      },
+      {
+        "citation": "MCA 46-9-109",
+        "title": "Release or detention hearing",
+        "summary": "Release/detention determined immediately at initial appearance; court may use a validated pretrial risk assessment tool and must consider offense, history and characteristics of the defendant.",
+        "url": "https://archive.legmt.gov/bills/MCA/title_0460/chapter_0090/part_0010/section_0090/0460-0090-0010-0090.html"
+      },
+      {
+        "citation": "MCA 3-1-708",
+        "title": "Pretrial program -- rulemaking",
+        "summary": "Office of Court Administrator, within available funds, develops and administers a pretrial program using a validated pretrial risk assessment tool.",
+        "url": "https://archive.legmt.gov/bills/MCA/title_0030/chapter_0010/part_0070/section_0080/0030-0010-0070-0080.html"
+      }
+    ],
+    "courtRules": [],
+    "preventiveDetention": "Only for offenses for which death is a possible punishment, with probable cause and no adequate safeguards (MCA 46-9-106; Const. art. II § 21). No general dangerousness detention; safety is addressed through conditions.",
+    "timelines": "Release or detention must be determined immediately upon the defendant's initial appearance (MCA 46-9-109(1)).",
+    "riskAssessment": "Public Safety Assessment (PSA), used by the OCA Pretrial Program in participating counties (not all counties).",
+    "recentReforms": [
+      {
+        "year": 2017,
+        "description": "Legislature mandated an OCA pretrial program using a validated risk assessment tool (now MCA 3-1-708); pilot in five jurisdictions (Butte-Silver Bow, Lake, Lewis & Clark, Missoula, Yellowstone), later expanded."
+      }
+    ],
+    "statsSources": [
+      {
+        "name": "Pretrial Program",
+        "publisher": "Montana Office of Court Administrator",
+        "url": "https://courts.mt.gov/cao/pretrial/",
+        "cadence": "quarterly",
+        "format": "pdf",
+        "coversPretrial": true,
+        "notes": "Quarterly and fiscal-year performance-measure PDFs by judicial district (FY2024-FY2025), annual all-county comparisons (e.g., CY2024), and a Dec. 2022 analysis of pilot sites (appearance rate, law-abiding rate). OCA does not collect jail population data."
+      }
+    ],
+    "verified": true,
+    "notes": "Constitution and MCA sections read on archive.legmt.gov (2025 MCA); pretrial page and a 2024 comparison PDF loaded. Exact 2017 enacting bill number not verified. Number of participating counties not verified."
+  },
+  {
+    "code": "NE",
+    "name": "Nebraska",
+    "framework": "money-bail-with-reforms",
+    "frameworkSummary": "Nebraska presumes release on personal recognizance and requires judges to consider ability to pay and impose the least onerous conditions. Low-level misdemeanor defendants must generally be released without a money bond. Money bail typically uses a 10% cash deposit with the court clerk rather than commercial sureties.",
+    "constitution": {
+      "citation": "Neb. Const. art. I, § 9",
+      "summary": "All persons bailable by sufficient sureties except for treason, sexual offenses involving penetration by force or against the will of the victim, and murder, where the proof is evident or the presumption great. Hunt v. Roth (8th Cir. 1981) held the sexual-offense exclusion unconstitutional, but that judgment was vacated on mootness grounds (Murphy v. Hunt).",
+      "url": "https://nebraskalegislature.gov/laws/articles.php?article=I-9"
+    },
+    "statutes": [
+      {
+        "citation": "Neb. Rev. Stat. § 29-901",
+        "title": "Bail; personal recognizance; appointment of counsel; conditions; pretrial release program",
+        "summary": "Bailable defendants released on recognizance unless judge finds it won't assure appearance or endangers evidence, victims, witnesses or others; Class IIIA/IV/V misdemeanor and ordinance defendants must be released without a bond absent listed exceptions; judge must consider financial ability to pay and impose the least onerous condition; 10% cash deposit option.",
+        "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=29-901"
+      }
+    ],
+    "courtRules": [],
+    "preventiveDetention": "Only for the constitutional categories (treason, specified forcible sexual offenses, murder) when the proof is evident or presumption great. No general statutory preventive-detention procedure identified.",
+    "timelines": null,
+    "riskAssessment": null,
+    "recentReforms": [
+      {
+        "year": 2017,
+        "description": "LB 259 amended § 29-901 (later also amended by LB 881 (2020) and LB 271 (2021)); current text requires consideration of ability to pay and non-bond release for low-level misdemeanors."
+      }
+    ],
+    "statsSources": [
+      {
+        "name": "Annual Caseload Reports Available For Trial Courts",
+        "publisher": "Nebraska Judicial Branch (Supreme Court)",
+        "url": "https://nebraskajudicial.gov/administration/news/annual-caseload-reports-available-trial-courts",
+        "cadence": "annual",
+        "format": "pdf",
+        "coversPretrial": false,
+        "notes": "Annual trial court and appellate caseload reports (FY basis). No pretrial release metrics identified."
+      }
+    ],
+    "verified": true,
+    "notes": "Constitution and § 29-901 read on nebraskalegislature.gov. Attribution of the misdemeanor non-bond provision specifically to LB 259 (2017) is not confirmed; only that LB 259 amended the section. The stats URL redirects from supremecourt.nebraska.gov to nebraskajudicial.gov. No statewide risk tool identified."
+  },
+  {
+    "code": "NV",
+    "name": "Nevada",
+    "framework": "money-bail-with-reforms",
+    "frameworkSummary": "Since Valdez-Jimenez (2020) and 2021 legislation, Nevada courts may impose bail or conditions only as the least restrictive means to ensure appearance and community safety, must make findings on the record, and the State must prove by clear and convincing evidence that bail is necessary. A statewide Nevada Pretrial Risk Assessment informs initial decisions.",
+    "constitution": {
+      "citation": "Nev. Const. art. 1, § 7",
+      "summary": "All persons shall be bailable by sufficient sureties, unless for capital offenses or murders punishable by life imprisonment without possibility of parole when the proof is evident or the presumption great (as amended 1980).",
+      "url": "https://www.leg.state.nv.us/Const/NvConst.html"
+    },
+    "statutes": [
+      {
+        "citation": "NRS 178.484",
+        "title": "Right to bail before conviction; exceptions",
+        "summary": "Persons arrested for offenses other than first-degree murder must be admitted to bail; limits for persons on probation/parole and certain DUI arrests; first-degree murder bail only if proof not evident or presumption not great.",
+        "url": "https://www.leg.state.nv.us/Division/Legal/Lawlibrary/NRS/NRS-178.html"
+      },
+      {
+        "citation": "NRS 178.4851",
+        "title": "Imposition of bail or conditions of release",
+        "summary": "Court shall impose bail or conditions only as the least restrictive means necessary for safety or appearance; prosecutor must prove by clear and convincing evidence that bail is necessary; findings of fact required on the record for any bail or condition beyond OR.",
+        "url": "https://www.leg.state.nv.us/Division/Legal/Lawlibrary/NRS/NRS-178.html"
+      }
+    ],
+    "courtRules": [],
+    "preventiveDetention": "Constitutionally, only for capital offenses or murders punishable by life without parole when proof is evident or presumption great (NRS 178.484(4), 178.4851(4)). For other offenses the State must prove by clear and convincing evidence that bail is necessary; Valdez-Jimenez treats unaffordable bail as a de facto detention order requiring individualized findings.",
+    "timelines": "Valdez-Jimenez requires a prompt individualized custody hearing; no specific statutory hour deadline verified.",
+    "riskAssessment": "Nevada Pretrial Risk Assessment (NPRA), adopted for statewide use by Nevada Supreme Court order in ADKT 0539.",
+    "recentReforms": [
+      {
+        "year": 2020,
+        "description": "Valdez-Jimenez v. Eighth Judicial District Court, 136 Nev. 155, 460 P.3d 976: Nevada Supreme Court held arrestees are entitled to a prompt, individualized hearing and that bail requires clear and convincing evidence and findings, invalidating a good-cause requirement for release without bail."
+      },
+      {
+        "year": 2021,
+        "description": "AB 424 amended NRS 178.484/178.4851 et seq., codifying the least-restrictive standard, clear-and-convincing burden for bail, and on-record findings."
+      }
+    ],
+    "statsSources": [
+      {
+        "name": "Court Statistics and Analysis (Uniform System for Judicial Records)",
+        "publisher": "Nevada Supreme Court, Administrative Office of the Courts",
+        "url": "https://nvcourts.gov/aoc/programs_and_services/court_statistics_and_analysis",
+        "cadence": "annual",
+        "format": "html",
+        "coversPretrial": false,
+        "notes": "Monthly-collected trial court filings, charges and dispositions reported by fiscal year in the Annual Report of the Nevada Judiciary and its appendix; interactive district map. No pretrial release/NPRA outcome metrics identified."
+      }
+    ],
+    "verified": true,
+    "notes": "Constitution and NRS 178.484/178.4851 read from official leg.state.nv.us (2025 NRS). AB 424 (2021) attribution based on 2021 amendment history and bill text found in search; final enrolled text not read. ADKT 0539 year not verified. Valdez-Jimenez citation 136 Nev. 155 from general knowledge; 460 P.3d 976 confirmed via search."
+  },
+  {
+    "code": "NH",
+    "name": "New Hampshire",
+    "framework": "money-bail-with-reforms",
+    "frameworkSummary": "Under RSA 597:2, courts release on recognizance or conditions unless probable cause shows release will not assure appearance or will endanger safety, and may not impose financial conditions that detain a person solely through inability to pay absent a finding. 2024-2026 amendments replaced bail commissioners with magistrates and added mandatory pre-arraignment detention and probable-cause-based detention for listed violent 'qualifying offenses.'",
+    "constitution": {
+      "citation": "N.H. Const. pt. 1, art. 33",
+      "summary": "No magistrate or court of law shall demand excessive bail or sureties. No express right-to-bail clause.",
+      "url": ""
+    },
+    "statutes": [
+      {
+        "citation": "RSA 597:2",
+        "title": "Release of a Defendant Pending Trial",
+        "summary": "Release on recognizance/unsecured bond or conditions unless probable-cause finding of non-appearance or danger; rebuttable presumption of detention for those who failed to appear or committed felonies/class A misdemeanors while on release; persons charged with listed qualifying offenses held up to 36 hours for arraignment and detained on probable cause of danger; financial conditions cannot detain absent findings.",
+        "url": "https://gc.nh.gov/rsa/html/LIX/597/597-2.htm"
+      }
+    ],
+    "courtRules": [],
+    "preventiveDetention": "Yes. Court may order detention on a finding of probable cause that release will not reasonably assure appearance or will endanger safety; for listed qualifying offenses (homicide, first/second-degree assault, felony DV, aggravated/felonious sexual assault, kidnapping, etc.) the court shall detain if it finds probable cause release is a danger. Standard is probable cause, per current RSA 597:2.",
+    "timelines": "Detention before arraignment limited to 36 hours from arrest, excluding weekends and holidays; qualifying-offense arraignment no later than 36 hours after arrest (RSA 597:2, III).",
+    "riskAssessment": null,
+    "recentReforms": [
+      {
+        "year": 2018,
+        "description": "SB 556 (2018 N.H. Laws ch. 366) repealed and reenacted RSA 597:2, limiting financial conditions that cause detention solely due to inability to pay."
+      },
+      {
+        "year": 2025,
+        "description": "2024 N.H. Laws ch. 317 (eff. Jan. 1, 2025) amended RSA 597:2, including transition from bail commissioners to a magistrate system."
+      },
+      {
+        "year": 2026,
+        "description": "HB 57 (2025 N.H. Laws ch. 160, eff. Jan. 11, 2026) amended the qualifying-offense provisions of RSA 597:2, III(c); further amendment by 2025 ch. 3 (eff. Sept. 21, 2025) and 2026 ch. 237 (eff. Jan. 1, 2027)."
+      }
+    ],
+    "statsSources": [
+      {
+        "name": "Data & Reports",
+        "publisher": "New Hampshire Judicial Branch, Administrative Office of the Courts",
+        "url": "https://www.courts.nh.gov/media/data-reports",
+        "cadence": "annual",
+        "format": "pdf",
+        "coversPretrial": false,
+        "notes": "Annual filings for Circuit Court (2011-2025), Superior Court (2016-2025) and Supreme Court (2019-2025). No pretrial release/detention metrics identified."
+      }
+    ],
+    "verified": false,
+    "notes": "RSA 597:2 current text (with session-law history through 2026) read on gc.nh.gov; Data & Reports page loaded in a browser. The description of 2024 ch. 317 as the bail-commissioner-to-magistrate change, and the specific content of 2025 ch. 3 and 2026 ch. 237, were not verified. Constitution URL left blank: official nh.gov constitution pages return 404, Justia is behind a bot challenge, and the 50constitutions.org page returned 404; Art. 33 wording confirmed only via search snippets."
+  },
+  {
+    "code": "NJ",
+    "name": "New Jersey",
+    "framework": "presumptive-release-risk-based",
+    "frameworkSummary": "Since January 1, 2017, New Jersey's Criminal Justice Reform Act has replaced reliance on money bail with risk-based release: every eligible defendant receives a Pretrial Services risk assessment and a release decision within 48 hours, with non-monetary conditions and monitoring. Prosecutors may move for preventive detention, which requires clear and convincing evidence, and detained defendants have statutory speedy-trial limits. Monetary bail is permitted only as a last resort.",
+    "constitution": {
+      "citation": "N.J. Const. art. I, ¶ 11 (as amended 2014)",
+      "summary": "All persons are eligible for pretrial release before conviction, but release may be denied if the court finds that no amount of monetary bail, non-monetary conditions, or combination would reasonably assure appearance, protect the safety of any person or the community, or prevent obstruction of justice.",
+      "url": "https://www.njleg.gov/constitution"
+    },
+    "statutes": [
+      {
+        "citation": "N.J.S.A. 2A:162-15 to -26 (P.L.2014, c.31, Criminal Justice Reform Act)",
+        "title": "Pretrial release and detention",
+        "summary": "Requires a release decision within 48 hours of commitment informed by the Pretrial Services risk assessment; monetary bail only when no other conditions suffice; detention on prosecutor motion upon clear and convincing evidence; speedy-trial limits for detained defendants (90 days to indictment, 180 days indictment to trial, excluding excludable time).",
+        "url": "https://pub.njleg.gov/bills/2014/PL14/31_.PDF"
+      }
+    ],
+    "courtRules": [
+      {
+        "citation": "N.J. Ct. R. 3:4A (Pretrial Detention) and R. 3:26 (Pretrial Release)",
+        "summary": "Court rules implementing the Act's procedures for detention hearings and release conditions.",
+        "url": "https://www.njcourts.gov/attorneys/rules-of-court"
+      }
+    ],
+    "preventiveDetention": "Yes. On prosecutor's motion, the court may order detention if it finds by clear and convincing evidence that no condition or combination of conditions can reasonably assure appearance, safety, and non-obstruction (N.J.S.A. 2A:162-18, -19; N.J. Const. art. I ¶ 11).",
+    "timelines": "Release decision no later than 48 hours after commitment to jail (2A:162-16(b)(1)); detention hearing at first appearance, or within 3 working days of a later-filed motion; continuances up to 5 days (defense, excluding weekends/holidays) or 3 days (prosecution) absent good cause; detained defendants: 90 days to indictment and 180 days from indictment to trial, excluding excludable delay (2A:162-22).",
+    "riskAssessment": "Public Safety Assessment (PSA), administered by the Judiciary's Pretrial Services Program.",
+    "recentReforms": [
+      {
+        "year": 2014,
+        "description": "P.L.2014, c.31 enacted and voters approved amendment to N.J. Const. art. I ¶ 11 authorizing preventive detention."
+      },
+      {
+        "year": 2017,
+        "description": "Criminal Justice Reform took effect January 1, 2017 statewide."
+      }
+    ],
+    "statsSources": [
+      {
+        "name": "Criminal Justice Reform (reports to the Governor and Legislature; CJR statistics)",
+        "publisher": "New Jersey Judiciary",
+        "url": "https://www.njcourts.gov/public/concerns/criminal-justice-reform",
+        "cadence": "annual",
+        "format": "pdf",
+        "coversPretrial": true,
+        "notes": "Annual Reports to the Governor and Legislature (2015-2021, combined 2022-2024, 2025) and annual CJR Statistics (Jan-Dec 2017 through 2025, plus Jan-June 2026): pretrial jail population, release conditions, detention motions/rates, court appearance and new-criminal-activity rates. Statistics are labeled preliminary/provisional. Site blocks simple HTTP clients (403) but loads in a browser."
+      }
+    ],
+    "verified": true,
+    "notes": "P.L.2014 c.31 text read (48-hour, clear-and-convincing, 3-working-day, 90/180-day provisions confirmed). CJR listing page confirmed via its node URL (the page's path is /public/concerns/criminal-justice-reform). Constitution page loads but ¶11 text not extracted (JS-rendered); summary from the amendment's well-known language. R. 3:4A/3:26 titles not opened individually; rules index page loaded."
+  },
+  {
+    "code": "NM",
+    "name": "New Mexico",
+    "framework": "presumptive-release-risk-based",
+    "frameworkSummary": "After a 2016 constitutional amendment, New Mexico courts must release eligible defendants on recognizance or unsecured bond with the least restrictive conditions, and may not detain someone solely for inability to post bond. Prosecutors can seek preventive detention for felony defendants, which requires clear and convincing evidence of dangerousness. Supreme Court rules govern timing and procedure.",
+    "constitution": {
+      "citation": "N.M. Const. art. II, § 13 (as amended 2016)",
+      "summary": "All persons bailable before conviction except capital offenses (proof evident/presumption great) and as specifically provided; a court of record may deny bail to a felony defendant if the prosecution requests a hearing and proves by clear and convincing evidence that no release conditions will reasonably protect others or the community; a person who is neither dangerous nor a flight risk may not be detained solely for financial inability to post bond. Link is the 2016 SJR 1 text as proposed.",
+      "url": "https://nmlegis.gov/Sessions/16%20Regular/final/SJR01.PDF"
+    },
+    "statutes": [],
+    "courtRules": [
+      {
+        "citation": "Rule 5-401 NMRA (Pretrial release)",
+        "summary": "Eligible defendants released on recognizance or unsecured bond subject to least-restrictive conditions; court considers any Supreme Court-approved risk assessment and financial resources; hearing timing requirements. Latest version approved Oct. 31, 2025.",
+        "url": "https://supremecourt.nmcourts.gov/wp-content/uploads/sites/2/2025/10/Rule-5-401-NMRA.pdf"
+      },
+      {
+        "citation": "Rule 5-409 NMRA (Pretrial detention)",
+        "summary": "District court may detain a felony defendant on prosecutor's motion for an expedited detention hearing if the prosecutor proves by clear and convincing evidence that no release conditions will reasonably protect others or the community. Version approved May 8, 2024.",
+        "url": "https://supremecourt.nmcourts.gov/wp-content/uploads/sites/2/2024/05/Rule-5-409-NMRA.pdf"
+      }
+    ],
+    "preventiveDetention": "Yes, for felony defendants on prosecutor's motion: clear and convincing evidence that the defendant poses a danger and no release conditions will reasonably protect others or the community (Const. art. II § 13; Rule 5-409). Capital-offense exception largely inapplicable after repeal of the death penalty for offenses after July 1, 2009.",
+    "timelines": "Rule 5-401: if the district court must set conditions, hearing no later than 3 days after arrest if held in local detention center (5 days if held elsewhere). Rule 5-409: detention hearing generally no later than 5 days after the triggering event (consolidated with preliminary examination: 8-10 days).",
+    "riskAssessment": "Supreme Court-approved pretrial risk assessment instrument used where AOC Pretrial Services operates (Rule 5-401); 2024 amendment removed it as a listed factor in Rule 5-409. Tool identity not separately verified here (commonly reported as the PSA).",
+    "recentReforms": [
+      {
+        "year": 2016,
+        "description": "Voters approved amendment to N.M. Const. art. II § 13 authorizing felony preventive detention and barring detention solely for inability to pay."
+      },
+      {
+        "year": 2024,
+        "description": "Supreme Court revised pretrial release and detention rules (Rule 5-409 approved May 8, 2024)."
+      },
+      {
+        "year": 2025,
+        "description": "Further amendments to Rules 5-401/5-403 and parallel lower-court rules (provisional order Aug. 2025; Rule 5-401 approved Oct. 31, 2025)."
+      }
+    ],
+    "statsSources": [
+      {
+        "name": "Pretrial Justice Program annual reports",
+        "publisher": "New Mexico Administrative Office of the Courts",
+        "url": "https://pretrial.nmcourts.gov/",
+        "cadence": "annual",
+        "format": "pdf",
+        "coversPretrial": true,
+        "notes": "Annual Pretrial Services/Pretrial Justice Program reports (2021, 2022, 2023, 2024 listed) with release outcomes, appearance and re-arrest data for jurisdictions with AOC pretrial services."
+      },
+      {
+        "name": "New Mexico Judiciary Annual Report and Statistical Addendum",
+        "publisher": "New Mexico Judiciary / AOC",
+        "url": "https://nmcourts.gov/wp-content/uploads/2026/01/FY25-Judicial-Statistical-Addendum-FINAL.pdf",
+        "cadence": "annual",
+        "format": "pdf",
+        "coversPretrial": false,
+        "notes": "FY2025 caseload statistical addendum (direct PDF; no stable listing page found). Pretrial detention motion figures appear in separate AOC legislative handouts (e.g., FY23)."
+      }
+    ],
+    "verified": true,
+    "notes": "Rules 5-401 and 5-409 PDFs and the 2016 SJR 1 text were read. The current consolidated constitution text was not loaded from NMOneSource; 2025 joint resolutions to amend § 13 were proposed but adoption not confirmed. Statutory bail provisions (NMSA 31-3-1 et seq.) omitted as not verified on an official free site."
+  },
+  {
+    "code": "NY",
+    "name": "New York",
+    "framework": "money-bail-with-reforms",
+    "frameworkSummary": "Under New York's 2019 bail law (effective 2020, amended 2020, 2022, 2023), courts must release on recognizance or non-monetary conditions for most misdemeanors and non-violent felonies; bail or remand is available only for 'qualifying offenses' listed in CPL 510.10(4). The sole statutory purpose of a securing order is to ensure return to court; there is no general dangerousness-based detention.",
+    "constitution": {
+      "citation": "N.Y. Const. art. I, § 5",
+      "summary": "Excessive bail shall not be required nor excessive fines imposed, nor cruel and unusual punishments inflicted, nor witnesses unreasonably detained. No express right-to-bail clause.",
+      "url": "https://www.nysenate.gov/legislation/laws/CNS/A1S5"
+    },
+    "statutes": [
+      {
+        "citation": "N.Y. CPL § 510.10",
+        "title": "Securing order; when required; alternatives available; standard to be applied",
+        "summary": "Requires release on recognizance unless risk of flight, then non-monetary conditions; bail or remand only for qualifying offenses in subd. 4 (remand only for qualifying felonies).",
+        "url": "https://www.nysenate.gov/legislation/laws/CPL/510.10"
+      },
+      {
+        "citation": "N.Y. CPL § 510.30",
+        "title": "Application for securing order; rules of law and criteria controlling determination",
+        "summary": "Factors the court must consider and requirement to explain the choice of securing order on the record or in writing.",
+        "url": "https://www.nysenate.gov/legislation/laws/CPL/510.30"
+      }
+    ],
+    "courtRules": [],
+    "preventiveDetention": "No general preventive detention for dangerousness. Remand (detention without bail) is available only for qualifying felonies to secure return to court; CPL 530.60 permits revocation for certain new felonies while on release.",
+    "timelines": null,
+    "riskAssessment": null,
+    "recentReforms": [
+      {
+        "year": 2020,
+        "description": "2019 bail reform (L.2019, ch. 59) took effect Jan. 1, 2020; amended effective July 2, 2020 to add qualifying offenses."
+      },
+      {
+        "year": 2022,
+        "description": "Amendments added qualifying offenses (e.g., harm-to-person/property repeat provision, CPL 510.10(4)(t))."
+      },
+      {
+        "year": 2023,
+        "description": "Budget legislation amended CPL 510.10 for qualifying offenses (removing the 'least restrictive' standard)."
+      }
+    ],
+    "statsSources": [
+      {
+        "name": "Pretrial Release Data",
+        "publisher": "NYS Division of Criminal Justice Services (with Office of Court Administration)",
+        "url": "https://criminaljustice.ny.gov/pretrial-release",
+        "cadence": "quarterly",
+        "format": "xlsx",
+        "coversPretrial": true,
+        "notes": "Statutorily required case-level file of arraignment release decisions (ROR, bail, non-monetary, remand), demographics, FTA and re-arrest; current file covers Jan. 1, 2020 through June 30, 2026; plus Supplemental Pretrial Release Data File (2019 and 2020-2024) with summary tables. State law requires semiannual (January/July) updates. Data format may be CSV/Excel; cadence reflects twice-yearly updates."
+      }
+    ],
+    "verified": true,
+    "notes": "CPL 510.10/510.30 and Const. art. I § 5 confirmed on nysenate.gov; DCJS pretrial page loaded in browser. The legacy OCA page (nycourts.gov/pretrial-release-data-33136) now returns 404 and was excluded. Year-by-year amendment details (2020/2022/2023) are from general knowledge and secondary case-law snippets, not re-read from session laws. NYC uses a CJA release assessment, but no statewide tool. Cadence set to 'quarterly' is approximate—statute requires updates twice per year."
+  },
+  {
+    "code": "NC",
+    "name": "North Carolina",
+    "framework": "traditional-money-bail",
+    "frameworkSummary": "Magistrates and judges set conditions under G.S. 15A-534, choosing among unsecured bonds, custody release, secured bonds and electronic house arrest; secured money bonds are the most common outcome. Iryna's Law (S.L. 2025-93, eff. Dec. 1, 2025) eliminated written promises to appear, created a rebuttable presumption against release for 'violent offenses,' and requires written findings.",
+    "constitution": {
+      "citation": "N.C. Const. art. I, § 27",
+      "summary": "Excessive bail shall not be required, nor excessive fines imposed, nor cruel or unusual punishments inflicted. No express right-to-bail clause; capital defendants may be held under statute.",
+      "url": "https://www.ncleg.gov/Laws/Constitution/Article1"
+    },
+    "statutes": [
+      {
+        "citation": "N.C. Gen. Stat. § 15A-533",
+        "title": "Right to pretrial release in capital and noncapital cases",
+        "summary": "Noncapital defendants entitled to have conditions set; for listed serious offenses (murder, forcible rape, armed robbery, kidnapping, etc.) only a judge may decide release and there is a rebuttable presumption that no condition will reasonably assure appearance and safety.",
+        "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_15A/GS_15A-533.html"
+      },
+      {
+        "citation": "N.C. Gen. Stat. § 15A-534",
+        "title": "Procedure for determining conditions of pretrial release",
+        "summary": "Lists permissible conditions (written promise repealed eff. Dec. 1, 2025); rebuttable presumption against release for violent offenses with mandatory secured bond/EHA if released; danger findings for felony defendants on probation.",
+        "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_15A/GS_15A-534.html"
+      },
+      {
+        "citation": "N.C. Gen. Stat. § 15A-601",
+        "title": "First appearance before district court judge",
+        "summary": "First appearance within 72 hours after custody or at the first regular session of district court, whichever first (96 hours if courthouse closed over 72 hours).",
+        "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_15A/GS_15A-601.html"
+      }
+    ],
+    "courtRules": [],
+    "preventiveDetention": "Effectively yes through rebuttable presumptions: for offenses listed in § 15A-533(b) and 'violent offenses' under § 15A-534(b1), there is a rebuttable presumption that no condition will reasonably assure appearance and community safety; capital defendants may be denied release. No standard of proof specified.",
+    "timelines": "First appearance before a district court judge within 72 hours of custody or at the first regular session of district court, whichever occurs first (G.S. 15A-601(c)).",
+    "riskAssessment": null,
+    "recentReforms": [
+      {
+        "year": 2025,
+        "description": "Iryna's Law (S.L. 2025-93, H.B. 307; amended by S.L. 2025-97), pretrial provisions effective Dec. 1, 2025: repealed written promise to appear, created violent-offense presumption and written-findings requirement, changed factors; new G.S. 15A-533(b1) involuntary-commitment provision effective Dec. 1, 2026."
+      }
+    ],
+    "statsSources": [
+      {
+        "name": "Data and Statistics (Case Statistics Dashboard)",
+        "publisher": "North Carolina Judicial Branch, Administrative Office of the Courts",
+        "url": "https://www.nccourts.gov/about/data-and-statistics",
+        "cadence": "annual",
+        "format": "dashboard",
+        "coversPretrial": false,
+        "notes": "Statewide and county-level caseload dashboard and reports (criminal/infraction case activity) on a July-June fiscal year. No routine pretrial release metrics; detailed conditions-of-release data analyses are published by the UNC School of Government (e.g., 2019 Conditions of Release Report) rather than NCAOC."
+      }
+    ],
+    "verified": true,
+    "notes": "G.S. 15A-533, -534, -601 and Const. art. I § 27 read on ncleg.gov (current text reflects S.L. 2025-93). nccourts.gov loaded in a browser (blocks simple HTTP clients). No statewide risk tool; some districts piloted tools via UNC CJIL (not included)."
+  }
+]

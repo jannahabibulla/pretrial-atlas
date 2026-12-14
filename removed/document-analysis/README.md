@@ -1,0 +1,1 @@
+Document analysis (removed from the app). To restore: move `documents-page` back to `src/app/documents`, `api-analyze` to `src/app/api/analyze`, `DocumentAnalyzer.tsx` to `src/components/`, and re-add the nav link in `src/components/SiteHeader.tsx`.
