@@ -1,3 +1,4 @@
+import { demoBlock } from "@/lib/demo";
 import { parseTable, MAX_UPLOAD_BYTES } from "@/lib/datasets/parse";
 import { createDataset, listDatasets } from "@/lib/datasets/store";
 import { ALL_STATES } from "@/lib/state-meta";
@@ -8,6 +9,8 @@ export async function GET() {
 
 // Upload a new dataset (multipart: file, name, description?, organization?, state?)
 export async function POST(req: Request) {
+  const blocked = demoBlock();
+  if (blocked) return blocked;
   const form = await req.formData();
   const file = form.get("file");
   const name = String(form.get("name") ?? "").trim();

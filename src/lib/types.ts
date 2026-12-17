@@ -76,6 +76,18 @@ export interface SourceCheck {
   contentHash?: string;
   documentLinks: string[];
   newDocuments: string[];
+  /** Link text for each document link, where the page gave one. */
+  documentTitles?: Record<string, string>;
+  /** What changed on the most recent meaningful change, compared with the saved page text. */
+  lastChange?: SourceChange;
+}
+
+export interface SourceChange {
+  at: string;
+  newDocuments: { url: string; title: string }[];
+  /** New or edited lines of page text (copied from the page). */
+  added: string[];
+  summary: string;
 }
 
 /** Figures Claude pulled out of a newly published report. Unreviewed until approved. */

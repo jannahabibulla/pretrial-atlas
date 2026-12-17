@@ -1,3 +1,4 @@
+import { demoBlock } from "@/lib/demo";
 import { deleteDataset, getMeta, loadWorkspace, saveMeta } from "@/lib/datasets/store";
 import type { DatasetMeta, Roles } from "@/lib/datasets/types";
 
@@ -10,6 +11,8 @@ export async function GET(_: Request, { params }: Ctx) {
 
 // Update roles or descriptive fields.
 export async function PATCH(req: Request, { params }: Ctx) {
+  const blocked = demoBlock();
+  if (blocked) return blocked;
   const meta = await getMeta((await params).id);
   if (!meta) return Response.json({ error: "not found" }, { status: 404 });
   const body = (await req.json()) as Partial<Pick<DatasetMeta, "name" | "description" | "organization" | "stateCode">> & {
@@ -27,6 +30,8 @@ export async function PATCH(req: Request, { params }: Ctx) {
 }
 
 export async function DELETE(_: Request, { params }: Ctx) {
+  const blocked = demoBlock();
+  if (blocked) return blocked;
   await deleteDataset((await params).id);
   return Response.json({ ok: true });
 }

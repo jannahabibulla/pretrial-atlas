@@ -1,3 +1,4 @@
+import { demoBlock } from "@/lib/demo";
 import { aiOffResponse, aiAvailable, describeError, streamToResponse } from "@/lib/claude";
 import { datasetContext, streamAnalyst } from "@/lib/datasets/ai";
 import { loadWorkspace } from "@/lib/datasets/store";
@@ -6,6 +7,8 @@ export const maxDuration = 300;
 
 // Q&A about one dataset, answered from its aggregate results.
 export async function POST(req: Request, { params }: { params: Promise<{ id: string }> }) {
+  const blocked = demoBlock();
+  if (blocked) return blocked;
   if (!aiAvailable()) return aiOffResponse();
   const ws = await loadWorkspace((await params).id);
   if (!ws) return Response.json({ error: "not found" }, { status: 404 });

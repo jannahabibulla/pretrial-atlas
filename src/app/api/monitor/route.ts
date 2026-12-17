@@ -1,3 +1,4 @@
+import { demoBlock } from "@/lib/demo";
 import { runMonitor } from "@/lib/monitor";
 
 export const maxDuration = 300;
@@ -5,6 +6,8 @@ export const maxDuration = 300;
 // POST /api/monitor  { states?: ["NJ"], extract?: boolean }
 // Set MONITOR_TOKEN in production and send it as `Authorization: Bearer <token>`.
 export async function POST(req: Request) {
+  const blocked = demoBlock();
+  if (blocked) return blocked;
   const token = process.env.MONITOR_TOKEN;
   if (token && req.headers.get("authorization") !== `Bearer ${token}`) {
     return Response.json({ error: "unauthorized" }, { status: 401 });

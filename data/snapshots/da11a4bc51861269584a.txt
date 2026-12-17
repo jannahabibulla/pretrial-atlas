@@ -1,0 +1,155 @@
+Information concerning Arkansas Bar Examination result changes.
+Administrative Office of the Courts
+Attorney & Court Reporter Rosters
+Attorney Search
+Certified Mediators
+Circuit Clerks
+Circuit Court Judges
+County Judge & County Clerk
+Court of Appeals
+Court Interpreters Registry
+Court Reporters
+District Courts
+Qualified DR/PR AAL’s
+Supreme Court
+Trial Court Administrators
+Resources for the Public
+Self−Help Resources
+Unauthorized Practice of Law
+Courts Courts Supreme Court Court of Appeals Circuit Courts District Courts Specialty Courts Other: Court Structure Justice Building Virtual Tour
+Courts
+Circuit Courts
+Specialty Courts
+Other:
+Court Structure
+Justice Building Virtual Tour
+Services Services Alternative Dispute Resolution Court Automation Programs Court Interpreters Dependency-Neglect Attorney Ad Litem Program Domestic Relations/Probate Attorney Ad Litem Program Domestic Violence Program Judicial Branch Education Security & Emergency Preparedness Supreme Court Library e-Services Online Services Attorney Payments Search ARCourts eFiling Pay Traffic Tickets
+Services
+Alternative Dispute Resolution
+Court Automation Programs
+Court Interpreters
+Dependency-Neglect Attorney Ad Litem Program
+Domestic Relations/Probate Attorney Ad Litem Program
+Domestic Violence Program
+Judicial Branch Education
+Security & Emergency Preparedness
+Supreme Court Library
+e-Services
+Online Services
+Attorney Payments
+Search ARCourts
+eFiling
+Pay Traffic Tickets
+Administration Court Administration Administrative Office of the Courts Security & Emergency Preparedness Human Resources Alternative Dispute Resolution Domestic Relations & Probate AAL Program Court Interpreter Services Domestic Violence Program Judicial Branch Education Research & Justice Statistics Juvenile Division Court Automation Programs Court Information Systems Office of Professional Programs Attorney Discipline Clerk of the Court
+Court Administration
+Human Resources
+Domestic Relations & Probate AAL Program
+Court Interpreter Services
+Research & Justice Statistics
+Juvenile Division
+Court Information Systems
+Office of Professional Programs
+Attorney Discipline
+Clerk of the Court
+Info & Resources Info & Resources Opinions Court Rules Administrative Orders Proposed Rule Changes Information for Attorneys Information for Courts Information for Public
+Info & Resources
+Opinions
+Court Rules
+Administrative Orders
+Proposed Rule Changes
+Information for Attorneys
+Information for Courts
+Information for Public
+Education & Training Education & Training Court Interpreters Judicial Branch Education Alternative Dispute Resolution Public Education
+Education & Training
+Public Education
+News News Meetings & Events Press Releases Proposed Rule Changes State of the Judiciary
+News
+Meetings & Events
+Press Releases
+State of the Judiciary
+Publications Publications Annual Reports Appellate Updates Benchbooks Court Forms & Judiciary Publications Court Forms Juror Wellness Resource Pamphlet
+Publications
+Annual Reports
+Appellate Updates
+Benchbooks
+Court Forms & Judiciary Publications
+Court Forms
+Juror Wellness Resource Pamphlet
+Office of Research & Justice Statistics
+Office of Research and Justice Statistics
+Statistical Supplement to Annual Reports
+Contact Us
+Data Requests
+National Statistics
+Statistical Supplement
+In an effort to provide better Statistical information to the public, the Arkansas Judiciary’s Statistical Summary to the Annual Report is now available in a more interactive format. Utilizing the data visualization software Tableau, the Administrative Office of the Courts Office of Research and Justice Statistics has created a summary dashboard that provides greater flexibility in viewing court data.
+Users can select the issue area (civil, criminal, domestic, juvenile, or probate), the judicial circuit and/or county, and the start date and end date for the summary to display. If the user is looking for information on a particular criminal charge, there is an option for entering a charge code. There are also options to download the summarized data into a PDF or Image, email, and even share on social media outlets like Twitter and Facebook.
+For inquiries contact the Research Analyst, Joe Beard at Joe.Beard@arcourts.gov or call (501) 410-1933.
+View the Arkansas Judiciary’s Statistical Summary to the Annual Report
+Instructions
+Report Type
+Use this drop-down menu to choose how the data in the dashboard is measured.
+By Case: All of Civil, Domestic and Probate are measured By Case.
+By Charge: Only used in Criminal and Juvenile Delinquency, this option changes the unit of measure to the number of individual charges on a case.
+NOTE: Criminal and Juvenile Delinquency can also be measured By Case if the user would like to omit to have the charges be measured individually.
+Issue Area
+Use this drop-down menu to choose the area of interest, Civil, Criminal, Domestic Relations, Juvenile or Probate. To include all of these, choose All.
+Start Date & End Date
+This allows the user to enter the date range they would like the data measured by.
+NOTE: The end date cannot be set beyond the end of the previous year.
+Circuit
+Use this drop-down menu to choose the Judicial Circuit. For reference, a map of the Judicial Circuits can be seen here: https://arcourts.gov/courts/circuit-courts/arkansas-judicial-circuits
+County
+If the user needs a more specific level of measure and is only interested in one counties statistics, use this menu to filter the data to include just the county.
+Charge Code
+If the user needs a more specific level of measure and is only interested in one or a series of statutes in the Arkansas Criminal Code, use this menu to filter the data to include just those codes.
+NOTE: In order to use this option Report Type must be set to By Charge.
+1. Type in the code and press enter.
+2. A listing of that code and its subsections will appear.
+3. Check the box to include the codes.
+Download, Share & Print
+If the user would like to download the workbook:
+1. Click on the Download Workbook link in the top right corner of the dashboard.
+2. A dialog box will open to confirm the download of a Tableau .twbx file.
+NOTE: the user must have a license or trial version of Tableau Desktop to access the file.
+If the user would like to download a PDF of the summarized data:
+1. Click the Download link in the bottom right corner of the dashboard and choose PDF.
+2. Download PDF dialog box will open and choose the following options.
+a. Layout = Portrait
+b. Content = Sheets in Dashboard
+c. Sheets to Download = Summary Report & State Map
+If the user would like to Share the dashboard for others to view:
+1. Click the Share link in the bottom right corner of the dashboard.
+2. The options include:
+a. Embed Code
+b. Link
+c. Email
+d. Twitter
+e. Facebook
+folder_copy Court Records
+account_balance For Courts
+balance For Attorneys
+groups For Public
+Footer menu
+Careers
+Contact
+Directions
+Policies
+Login
+Who We Are Courts Supreme Court Boards & Committees Court of Appeals Clerk of the Courts Circuit Courts District Courts Specialty Courts Court Structure Court Administration Division of Finance Research & Justice Statistics Administrative Orders Legal Division Juvenile Division ACAP History Office of Professional Programs Office of Professional Conduct News Meetings & Events Publications Court Rules
+Courts Supreme Court Boards & Committees Court of Appeals Clerk of the Courts Circuit Courts District Courts Specialty Courts Court Structure
+Supreme Court Boards & Committees
+Boards & Committees
+Clerk of the Courts
+Court Administration Division of Finance Research & Justice Statistics Administrative Orders Legal Division Juvenile Division ACAP History Office of Professional Programs Office of Professional Conduct
+Division of Finance Research & Justice Statistics
+Legal Division
+ACAP History
+Office of Professional Conduct
+News Meetings & Events
+Publications Court Rules
+What We Do Jury Service
+Jury Service
+Complaints Against Mediators
+Multiagency Charge Code List

@@ -1,0 +1,50 @@
+This page, Criminal Court Reports and Dashboards, is offered by
+Trial Court Department of Research and Planning
+Executive Office of the Trial Court
+Massachusetts Court System
+Show more
+Criminal Court Reports and Dashboards
+Below is a list of available Massachusetts Trial Court statistical reports and interactive dashboards on criminal matters. Summary statistics reflect the type and volume of cases handled across the state over recent years.
+Table of Contents
+Interactive Dashboards
+Massachusetts Trial Court Annual Case Filing Statistics Case filing statistics for each Trial Court department from FY 2002 through FY 2025.
+Case filing statistics for each Trial Court department from FY 2002 through FY 2025.
+Massachusetts Criminal Cases Filed, Charge and Defendant Detail Criminal cases filed in Massachusetts Trial Court with lead charge and defendant demographics. This data is updated annually. Data sets for each year in this dashboard are available here: Charges Datasets by Year. To download data from this dashboard, select the download icon at the top-right or bottom-right corner of the screen and select “crosstab.” Under Select Format, select Excel (.xlsx) or comma-separated value (.csv). Any filters or selections currently applied to the dashboard will be reflected in the downloaded file
+Criminal cases filed in Massachusetts Trial Court with lead charge and defendant demographics. This data is updated annually. Data sets for each year in this dashboard are available here: Charges Datasets by Year. To download data from this dashboard, select the download icon at the top-right or bottom-right corner of the screen and select “crosstab.” Under Select Format, select Excel (.xlsx) or comma-separated value (.csv). Any filters or selections currently applied to the dashboard will be reflected in the downloaded file
+Massachusetts Trial Court, Charges DashboardCharges filed in Massachusetts Trial Courts. Data is organized by year, jurisdiction, and charge detail. This data is updated annually. To download data from this dashboard, select the download icon at the top-right or bottom-right corner of the screen and select “crosstab.” Under Select Format, select Excel (.xlsx) or comma-separated value (.csv). Any filters or selections currently applied to the dashboard will be reflected in the downloaded file.
+Charges filed in Massachusetts Trial Courts. Data is organized by year, jurisdiction, and charge detail. This data is updated annually. To download data from this dashboard, select the download icon at the top-right or bottom-right corner of the screen and select “crosstab.” Under Select Format, select Excel (.xlsx) or comma-separated value (.csv). Any filters or selections currently applied to the dashboard will be reflected in the downloaded file.
+Massachusetts Trial Court, Dangerousness HearingsDashboard of cases with one or more dangerousness hearings under M.G.L. Chapter 276, Section 58A. In a dangerousness hearing, the prosecution asks that the defendant be held without bail for up to 120 days. This data is updated quarterly.
+Dashboard of cases with one or more dangerousness hearings under M.G.L. Chapter 276, Section 58A. In a dangerousness hearing, the prosecution asks that the defendant be held without bail for up to 120 days. This data is updated quarterly.
+Massachusetts Trial Court, Initial Release Decisions in Criminal CasesInitial release decisions in criminal cases in the District and Boston Municipal Courts. Data is updated annually.
+Initial release decisions in criminal cases in the District and Boston Municipal Courts. Data is updated annually.
+Massachusetts Trial Court, Show Cause Hearing DecisionsDashboard of "show cause" applications for criminal complaints in the Boston Municipal and District Courts. A show cause hearing is a hearing that a magistrate may schedule after someone files a criminal complaint. This hearing gives the accused an opportunity to respond to the complaint against them.
+Dashboard of "show cause" applications for criminal complaints in the Boston Municipal and District Courts. A show cause hearing is a hearing that a magistrate may schedule after someone files a criminal complaint. This hearing gives the accused an opportunity to respond to the complaint against them.
+Download Criminal Data Sets
+2025 Criminal Case DatasetThe dataset contains 142,346 records. Each record represents a single criminal case that was filed in FY2025 in the Boston Municipal or District Court department. The offense data reflects the lead charge (first criminal charge listed), though the total number of charges by type is also provided. Only criminal charges are included. Demographic data is reported for the defendant associated with the case. Each defendant has a unique identifier and may appear multiple times in the dataset.
+The dataset contains 142,346 records. Each record represents a single criminal case that was filed in FY2025 in the Boston Municipal or District Court department. The offense data reflects the lead charge (first criminal charge listed), though the total number of charges by type is also provided. Only criminal charges are included. Demographic data is reported for the defendant associated with the case. Each defendant has a unique identifier and may appear multiple times in the dataset.
+2024 Criminal Case DatasetThe dataset contains 143,417 records. Each record represents a single criminal case that was filed in FY2024 in the Boston Municipal or District Court department. The offense data reflects the lead charge (first criminal charge listed), though the total number of charges by type is also provided. Only criminal charges are included. Demographic data is reported for the defendant associated with the case. Each defendant has a unique identifier and may appear multiple times in the dataset.
+The dataset contains 143,417 records. Each record represents a single criminal case that was filed in FY2024 in the Boston Municipal or District Court department. The offense data reflects the lead charge (first criminal charge listed), though the total number of charges by type is also provided. Only criminal charges are included. Demographic data is reported for the defendant associated with the case. Each defendant has a unique identifier and may appear multiple times in the dataset.
+Criminal Charges Aggregate DataThis data contains aggregate records of criminal charges filed in the Massachusetts Trial Court.
+This data contains aggregate records of criminal charges filed in the Massachusetts Trial Court.
+Criminal Court Reports
+Survey of Pretrial Statistics in Criminal Cases FY2019This report provides a statistical overview of the pretrial process for adult criminal cases initiated in the Boston Municipal and District Court. The report analyzes several stages of the criminal case process, including case initiation, arraignment, bail, and initial release decisions. Findings are presented by general case and defendant demographic characteristics.
+This report provides a statistical overview of the pretrial process for adult criminal cases initiated in the Boston Municipal and District Court. The report analyzes several stages of the criminal case process, including case initiation, arraignment, bail, and initial release decisions. Findings are presented by general case and defendant demographic characteristics.
+Initial Release Outcome and Bail Amount
+Post-Arraignment Defaults - "Failure to Appear"
+Pretrial Release Decisions
+Annual Reports: Chapter 205 of the Acts of 2008 - An Act Further Protecting Children
+Contact
+Massachusetts Trial Court, Department of Research and Planning
+Phone
+Address
+Last updated:
+September 29, 2026
+Related
+Court Data, Metrics & Reports
+Civil Court Reports and Dashboards
+Child Welfare and Juvenile Justice Reports and Dashboards
+Annual Trial Court Statistics
+Help Us Improve Mass.gov with your feedback
+The feedback will only be used for improving the website. If you need assistance, please contact the Trial Court Department of Research and Planning. Please limit your input to 500 characters.
+Thank you for your website feedback! We will use this information to improve this page.
+If you would like to continue helping us improve Mass.gov, join our user panel to test new features for the site.

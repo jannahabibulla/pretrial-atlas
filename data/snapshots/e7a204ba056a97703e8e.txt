@@ -1,0 +1,19 @@
+Court Management & Statistics
+Courts
+Office of Court Services
+Statistics
+The collection of statistical information about the operation of Indiana's courts and their offices is a central responsibility of the Indiana Office of Court Services. The Office collects and publishes information on the caseload and fiscal activities of all courts and probation offices throughout the state. This data provides the empirical basis for policy decisions by both the Indiana Supreme Court and the Indiana General Assembly and provides important management information for individual courts.
+As the name suggests, the Weighted Caseload Measures System is based upon assigning time values to specific case types. Quantification of these values presents a projection of the average judicial time available in any given Indiana district, county, or court for a specified time period. These statistics provide the Indiana Supreme Court and the Indiana General Assembly with the information necessary for appropriate allocation of judicial resources.
+Trial courts also use these statistical measures to develop district and county plans to reduce disparity in caseloads and judicial resources so that all the courts in a county fall within a set variance range of the average county caseload.
+Trial Court Statistics
+Access summary and detailed trial court case statistics and financial data dating back to 1998.
+Report Statistics Online
+The Quarterly Case Status Report (QCSR) can be completed and submitted electronically through INcite.
+Forms & Instructions
+Access forms and instructions for completing statistical reports and probation reports.
+Weighted Caseload
+Access information about the history and application of weighted caseload measures in Indiana, and access the data related to these measures.
+Bulk Data Applications
+Pursuant to Administrative Rule 9(F).
+Racial and Ethnic Disparities
+Juvenile court statistics tracking in delinquency cases.

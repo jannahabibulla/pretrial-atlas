@@ -1,0 +1,231 @@
+Analytics
+Home
+AOC
+Information & Technology
+Interactive Reports
+Interactive reports of historical caseload are available via the links below. These reports are derived from the KCOJ case management database (KYCourts/CourtNet). Information for the trial courts – Circuit Court, Family Court and District Court – is entered and maintained statewide by the Offices of Circuit Court Clerk. Historical caseload statistics reported by case category are available for all complete calendar, Kentucky Fiscal, or Federal Fiscal Years since July 1, 1995.
+Historical Caseload by case category
+Use these reports to answer questions such as “How many Adoption cases were filed?” independently of whether the case was filed in General Circuit or Family Circuit Court.
+Yearly
+Monthly
+Historical Caseload by jurisdiction
+Use these reports to answer questions about the caseload of a specific jurisdiction – General Circuit, Family Circuit, or District Court.
+Yearly​
+Archived Static Historical Reports
+​​​Circuit Co​urt Data
+Caseload Ranking by County
+Ranking by Circuit
+Closing Caseload - average time (filing to closing)
+Circuit Family Court Data
+Ranking by Family Court​​
+Closing Caseload - Adoption/Termination - average time (filing to closing)
+District Court Data
+Ranking by County
+Ranking by District
+​Supplemental Information
+​​​Statistical Analysis Considerations
+Glossary of Terms
+Statistical Codes & Definitions​​​
+Domestic Violence
+Domestic Violence Civil Cases Filed
+Specified Offenses within Cases Filed
+Protective Orders within Domestic Violence Cases
+DUI Historical Reports
+DUI Report by District and Offense
+Juvenile - DUI Report by Offense and Age
+Circuit Court - DUI Report by Circuit and Offense
+District Court - Count of Charges by Offense and Disposition Type
+Circuit Court - Count of Charges by Offense and Disposition Type
+Circuit Court - DUI Report by Offense
+District Court - DUI Report by Offense
+Juvenile - DUI Report by Offense
+Juvenile - DUI Report Count of Charges by Disposition Type
+DUI Offense: UOR Codes & Descriptions
+Drug Historical Reports
+District Court - Drug Report
+Juvenile - Drug Report by Age
+District Court - Drug Report by Disposition Type
+Circuit Court - Drug Report by Circuit
+Circuit Court - Drug Report Count of Charges by Disposition Type
+Juvenile - Drug Report
+Juvenile - Drug Report by Disposition Type
+Drug Offense: UOR Codes & Descriptions
+​Customized Reports
+Research & Statistics also provides customized statistical reports as requested by state government agencies, law enforcement entities, the media, and the public.​
+October 30, 2026Specified Charges Within Cases Filed and Specified Charges Disposed in Fayette County District Court FFY 26​
+October 9, 2026District 18 Pretrial Success Rate Oct 24-Sep 26
+September 18, 2026Sexual Extortion Charges within Criminal Cases Filed 6/27/2025-9/15/2026 Statewide
+September 11, 2026Specified Criminal Trespassing Charges Within Cases Filed 7/15/2023-9/8/2026 in Jefferson County​
+August 14, 2026Unlawful Camping Charges Within Cases Filed 7/15/2024-7/14/2026 Statewide​Expungement of Criminal Cases by Process Type FY 17-26 in Fayette and Jefferson CountiesExpungement of Criminal Cases by Process Type FY 17-26 StatewideTheft/ Shoplifting Charges Diposed CY 23-26 YTD in Henderson County District Court
+July 31, 2026Appearance Rate of Cases with Final or FTA Disposition during CY 25 in Jefferson County
+July 24, 2026DUI Charges Within Cases Filed CY 21-25 Statewide​Reckless/Careless Driving Charges Within Cases Filed CY 21-25 StatewideSpeeding Charges Within Filed CY 21-25
+June 26, 2026Release Outcomes for Pretrial Interviews Conducted Since 1/1/2025 Including at Least One Jefferson County Case​​
+June 12, 2026Traffic Cases Filed by Race and Gender Jan 2025-May 2026 in Jefferson CountyOutcomes of Expungement Applications and Petitions Entered CY 23-25 in Specified Counties​
+June 5, 2026Unlawful Camping Charges Within Cases Filed 7/1/2025-6/1/2026 Statewide​​
+Specified Substance Use Related Charges Disposed CY 16-25 in Purchase Region Counties ​
+May 1, 2026Misdeameanor B Shoplifiting Charges Disposed CY 25 in Madison County ​
+April 24, 2026Civil Domestic Violence and Interpersonal Protection Cases Filed and Disposed CY 2025 Statewide and in Jefferson County ​
+April 10, 2026Unlawful Use of a Tracking Device Charges Within Cases Filed Since 6-29-2023 Statewide
+March 27, 2026Expungement Documents Entered CY 21-25 Statewide
+March 20, 2026District Criminal Cases Having Charges Disposed by Grand Jury CY 22-25 in Pulaski County Dispositions and Sentences of Specified Child Pornography-Related Charges Disposed CY 15-25 in Jefferson County Circuit Criminal Cases​
+March 13, 2026Criminal Cases Filed CY 23-25 Including Felony Charges Statewide​
+February 20, 2026Abuse of Corpse Charges Within Cases Filed Since 7/1/2002 Statewide Concealing Birth of an Infant Charges Within Cases filed since 7/1/2002 Statewide Fetal Homicide Charges Within Cases Filed CY 19-26 YTD Statewide Specified Charges Within Cases Filed CY 24-25 in the 11th Circuit ​
+February 13, 2026Tort Cases Filed CY 03-25 Statewide
+February 6, 2026Civil Domestic Violence and Interpersonal Protection Cases Filed CY 17-24 in Fayette County by Respondent Race & GenderDUI Charges Within Cases Filed CY 25 Statewide​
+January 30, 2026Involuntary Hospitalization/Treatment Cases Filed in District Court CY-24-25 Statewide​BHCDP Eligibility - DUI and IPV Offense Details CY 23-25
+January 16, 2026​Drug-Related and DUI-Related Charges Within Cases Filed and Charges Disposed CY 25 in Jackson County​
+December 26, 2025Adoption/Termination Cases Filed CY 21-24 Statewide​
+December 19, 2025Time to Disposition of Termination of Parental Rights Cases Disposed CY 21-25 YTD Statewide
+December 12, 2025Specified Theft, DUI and Assault Charges Disposed CY 25 YTD in Boone County
+December 5, 2025Dispositions and Sentences of Capital Charges Disposed in Circuit Court CY 25 YTD Statewide. ​
+November 21, 2025Domestic Violence Related Charges Disposed Since 1-1-2020 in Boyle County​2nd Degree Indecent Exposure Charges Disposed CY 22-24 Statewide
+November 14, 2025CDW Complaints with a Completed Preliminary Inquiry Since 1-1-2020 by LGBTQ Status ​
+October 31, 2025DUI Charges Within Cases Filed CY 24 in Bourbon CountySpecified Misdemeanor Cases Within Cases Filed and Specified Misdemeanor Charges Disposed FFY 25 in Fayette County​Recidivism Statistics for Jefferson County CDW Complaints Closed Jan 2014 – Sep 2024
+October 24, 2025Presistent Felony Offender Charges Disposed CY 19 - 25 Q3 in Boone, Campbell and Kenton Counties​
+October 17, 202510-Year Trends - Circuit Criminal, Youthful Offender and Delinquency Statewide
+October, 4, 2025Pretrial Release Decisions and Outcomes CY 25 Jan - July Statewide and in Fayette County
+September 26, 2025Specified Weapon Offenses FY 14-16 & FY 23-25​
+September 12, 2025KRS 620.030 Charges Disposed FY 21-25Pretrial Release Outcomes CY 2025 Jan – July Fayette & Statewide​​
+August 29, 2025Diversion Eligibility Youth Complaint Recidivisim FY 22-24 StatewideStatus Cases Disposed FY 22- 25 StatewideVehicular Manslaughter While Under the Influence Charges Disposed 3/1/2023 - 5/31/2025 Statewide
+August 22, 2025Forcible Detainer Cases Disposed Jan - Jun CY 2025 Fayette County & Statewide​
+August 1, 2025ONGPS Documents Within Cases Disposed CY 10-25 YTD Statewide ​
+July 25, 2025 Expungement Documents Entered CY 22-24 Statewide
+July 18, 2025CDW Status Offense Complaints Filed or Closed FY 23-25 Statewide
+July 3, 2025Unlawful Camping Charges Within Cases Filed 7/15/2024-7/2/2025
+June 27, 2025CDW Complaints Closed and Detained by Race CY 22-24 StatewideDomestic violence, DUI, and Drug-Related Charges Disposed CY 22-25 YTD in Marshall CountyForcible Detainer Cases Disposed CY 22-24 Statewide Theft by Unlawful Taking Charges within Cases Filed and/or Interviews Created 1/1/2022-6/11/2025 in Hardin County
+June 13, 2025Forcible Detainer Cases Disposed CY 23-24 Statewide Recidivism Statistics for Complaints Filed CY 18-23 Statewide
+June 6, 2025 Sentences & Dispositions of Domestic Violence and Sexual Assault Related Charges Disposed CY 20-24 Human Trafficking Charges Disposed CY 07-25 YTD Statewide
+May 30, 2025 DUI Charges Within Cases Filed CY 2020-2024 Statewide Reckless/Careless Driving Charges Within Cases Filed CY 2020-2024 Statewide Speeding Charges Within Cases Filed CY 2020-2024 Statewide
+May 16, 2025 Abuse of a Corpse Charges Within Cases Filed 7/1/2022 through 4/30/2025 Statewide Concealing Birth of an Infant Charges Within Cases Filed 7/1/2022 through 4/30/2025 Statewide
+May 9, 2025 CDW Status Offense Complaints Closed with a Formal Court Referral since 7-1-2023 Statewide
+May 2, 2025 Forcible Detainer Cases Disposed CY 20-25 Q1 in Fayette County
+April 25, 2025 District Criminal Cases with Grand Jury Disposition(s) CY 22-24 Statewide Specified Vehicle Charges Within Cases Filed and Specified Vehicle Charges Disposed CY 14-24 in Jefferson County
+April 18, 2025 CDW Status Offense Complaints Filed and Closed since 7-1-2023 Statewide Unlawful Camping Charges Within Cases Filed 7-15-2024 through 4-13-2025 Statewide
+Feburary 28, 2025 Forcible Detainer Cases Disposed CY 22-24 in Specified Counties Pretrial Release Outcomes 1-1-24 through 1-31-25 Statewide
+Feburary 21, 2025 Forcible Detainer Cases Disposed CY 15-24 in Specified Counties Substance Use Charges Disposed CY 16-24
+Feburary 14, 2025 Attempted Murder Charges Disposed CY-14 in Franklin County Forcible Detainer Cases Disposed CY 24-YTD in Jefferson County
+Feburary 7, 2025 DUI Charges Within Cases Filed CY 19-24 Statewide Sexual Assault Charges Disposed 7-1-2002 through 12-31-2024 Statewide
+January 31, 2025 Outcomes of Civil DV and IPV Petition and Cases Fil-Disp CY 23-24 in Boone County Specified Unqualified Voter Charges CY 20-24 Statewide
+January 24, 2025 Casey's Law Documents Entered CY 04-24 Statewide Unlawful Camping Charges Within Cases Filed 7-15 2024- 12-31-2024 Statewide BHCDP Eligibility - DUI and IPV Offense Details CY 23-24
+January 17, 2025 Forcible Detainer Cases Disposed CY 15-24 in Fayette County
+December 20, 2024 Complaints Filed with Violent Offenses FY 23-24 Statewide Criminal & Delinquency Charges CY 2024 YTD in Bullitt County
+December 13, 2024 Convictions and Sentences of Specified Charges FY 21-24 Statewide Specified Charges Within Cases Filed and Specified Charges Disposed CY 24 YTD in Boone County
+December 6, 2024 Granted and Denied Felony Expungements Entered Jan 2023- June 2024 Statewide
+November 27, 2024 DUI Charges Convicted CY 12-22 Statewide
+November 22, 2024 AICO-AI Documents Filed in Fayette DNA Cases Since 1-1-2020
+November 8, 2024 Sentencing for KRS 531.310 - 531.360 Charges Convicted CY 19-23 Statewide
+October 11, 2024 Specified Pending Charges in Bourbon, Scott and Woodford Counties Conspiracy Charges Convicted CY 21-24 Q2 Statewide
+October 4, 2024 Unlawful Camping Charges Within Cases Filed Since 7-15-2024 YTD Statewide
+September 27, 2024 Specified Charges Within Cases Filed and Specified Charges Disposed CY 21-24 Q2 Statewide Status Offense Complaints by Status Offense Group Jan 23- Aug 24
+September 20, 2024 Criminal Mischief Charges CY 22-24 Q2 Statewide Status Offense Complaints Filed/Closed Jan-Aug CY 24 Statewide
+September 6, 2024 Civil IPV Protection Cases Filed/Disposed CY 18-23 in the Lincoln Trail Area Development District Complaints Filed and Closed CY 14-23 Impacted by 14RS Senate Bill 200
+August 30, 2024 Animal Abuse Charges CY 03-23 Statewide Seatbelt Related Charges Within Cases Filed CY 23 Statewide Adult Guardian/Conservator Cases Filed FY 22-24 Statewide
+August 23, 2024 CDW Complaints Filed SY 22-23 and 23-24 Specified Counties Civil Domestic Violence and Interpersonal Protection Cases Filed SY 22-23 and 23-24 in Specified Counties Presence of Counsel for Parents in Dependency, Neglect and Abuse Cases Filed CY 19-23 in Fayette County KRS 511.100 Charges Disposed CY 19- YTD Statewide Minor Parties in Intimate Partner Violence Cases Filed or Disposed CY 22- YTD Statewide Pretrial Release Outcomes FY 23-24 Statewide
+August 16, 2024 Specified Charges Disposed CY 22-24 YTD in Specified Eastern Counties
+August 9, 2024 Time from Distirct Criminal Case Filing to Felony Indictment or Misdemeanor Sentencing FY 23-24 Statewide Cases Filed with a Business Court Filing Type or Business Case Type CY 20- YTD Jefferson County 4th Degree Assault Charges Disposed CY 23 Statewide
+August 2, 2024 KRS 525.080 Charges Disposed and Charges within Cases Filed CY 14-23
+July 5, 2024 KRS 17.545 Charges Disposed CY 19-23 Statewide Specified Charges in Juvenile Cases Filed CY 13-23 Jefferson County
+June 21, 2024 Pending CR, F, and M Cases in Jefferson County Sexual Assault Charges Disposed CY 23 Statewide Specialty Court Statistics CY 14-23 Jefferson County
+June 14, 2024 Charges Disposed in Specified Cases CY 14-23 Jefferson County Forcible Detainer Cases Disposed CY 2019-2024 YTD Fayette County
+June 7, 2024 DUI Charges Within Cases Filed CY 2019-2023 Reckless/Careless Driving Charges Within Cases Filed CY 2019-2023 Speeding Charges Within Cases Filed CY 2019-2023 Specified Charges Disposed CY 17, 18, 19, 22, 23 Jefferson County Circuit Court
+May 24, 2024 Kentucky Judicial Officer Gender Percentage
+May 20, 2024 Specified Charges Within Circuit Cases Filed CY 17-23 Statewide DUI Charges Within Cases Filed and DUI Charges Disposed CY 22-23 Statewide
+May 13, 2024 Specified Charges Within Cases Filed CY23 11th Circuit Substance Use Charges Disposed CY 16-23 Specified Western Counties
+May 3, 2024 Criminal Charges Disposed in Circuit Court CY 14-23 Statewide Recidivism - CDW Complaints Filed by Youth Living Arrangement CY 14-22
+April 29, 2024
+Specified Charges Filed and Disposed CY 17, 18, 19, 22, and 23 Jefferson County
+April 19, 2024 Convicted Charges Associated with KRS 510.155 Statewide Recidivism of Specialty Courts Participants Bullitt County
+April 12, 2024 Race/Ethnicity Outcome Proportionality Statewide CY 19-23
+April 5, 2024 CDW Complaints Filed FY 19-23 Specified Counties Civil Cases Disposed CY 14-23 Mountain Region Recidivism - CDW Complaints with Specified Offenses Filed CY 14-22 Time to Disposition - DV Charges Disposed CY 2023 Jefferson District Court
+March 29, 2024 Counts of Adult Drug Court Participants CY 23 - YTD Northern KY Expungement Applications and Petitions CY17 - CY23 Statewide
+March 22, 2024 Pretrial Success Rates CY 19-23 Jefferson County Sentence Information for Homicide Charges CY 10-23 Statewide
+March 14, 2024
+10-Year Trends - Criminal, Youthful Offender, Delinquency Statewide Age of Defendants with DUI Charges Disposed CY 2023 Statewide
+March 8, 2024 Estimated D Felony Convictions Eligible for Expungement Felony Charges Disposed CY 14-23 with Demographics Forcible Detainer Cases Disposed CY 14-23 Jefferson County Sentencing for Charges Convicted CY 20-23 Statewide Specified DV and IP Charges CY 20-23 Boone County
+March 1, 2024 Human Trafficking Charges Disposed FY 21 - YTD Statewide
+February 23, 2024 DUI Charges Disposed CY 23 Hardin County Sentence information for specified drug charges CY 22-23 statewide
+February 16, 2024
+Forcible Detainer Cases disposed 1-1-2019 through 1-31-24 Fayette KRS 527.040 Charges Disposed CY 2023 Laurel Recividism of Youth with Violent Charges FY12-22 Substance Related Charges Disposed CY 2023 Pulaski
+February 2, 2024
+Casey's Law CY 04-23 Statewide FTA in Custody CY 22-23 Statewide Violent Crime – Twenty-Year Filing Tre nds
+January 12, 2024 Forcible Detainer Cases Disposed CY 19-23 Jefferson
+January 5, 2024 Pretrial Interviews CY 23 by Most Serious Charge Recidivism of Youth with Truancy Complaints FY 12-22 Jefferson
+December 29, 2023 Estimated Class D Felony Expungement Eligability
+December 15, 2023 Pretrial Interviews since 1-2023 with BHCDP Assessment
+December 8, 2023 Disposition of Charges Filed FFY 23 Fayette District Seatbelt and Child Restraint Charges Filed CY 19-22
+December 1, 2023 Truancy Charges within Complaints Filed Jefferson County
+November 3, 2023 Felony Sexual Assault Charges Amended CY 18-22
+October 27, 2023 Recidivism of Youth with Violent Charges FY 13-22
+October 20, 2023 Cases Filed with Truancy Charges Statewide
+October 13, 2023 Casey's Law CY 04-22 Statewide
+October 6, 2023 Commutation Release and Subsequent Criminal Charges
+September 15, 2023 Capital Charges with Conviction Outcomes Since 7-1-2002
+September 8, 2023 Circuit Criminal Charges Convicted Statewide CY 22
+August 25, 2023 Criminal Cases Filed FY 19-23 with Public Advocate
+August 11, 2023 Elder Abuse Charges FY 23 Statewide
+July 28, 2023 Charges in Criminal Cases Filed CY 22 15th Circuit Forcible Detainer Cases Disposed Since 1-1-2019 Fayette County
+June 16, 2023 Forcible Detainer Cases Disposed CY 21 & 22
+June 9, 2023 Juvenile Delinquency cases Disposed CY 13-22
+June 2, 2023 Dispositions of Gun-Related Charges Jefferson
+May 26, 2023 Circuit Criminal Cases Disposed Fayette County Pretrial Success CY 21-22
+May 5, 2023 Circuit Criminal Cases Filed Bullitt County DV Related Charges Fayette County
+April 28, 2023 Domestic Violence Cases Human Trafficking Charges Disposed
+April 21, 2023
+Circuit Criminal Cases Filed Jefferson County District Criminal Cases Filed Jefferson County
+April 14, 2023 Guardianship and Commitment Cases Filed FY22 Boone County Tims Law cases since 1-1-2019 Jefferson County
+April 7, 2023 Cases Filed CY22 with DV related Charges Daviess County
+March 31, 2023 KRS 189A.DUI Charges Disposed in Hardin County
+March 24, 2023 Sexual Charges Disposed CY22 Statewide
+March 10, 2023 Misdemeanor and Felony Charges Against Juveniles
+March 3, 2023 Sentence of Home Incarceration
+February 24, 2023 Forcible Detained Jefferson CY 21&22 Weapon on School Property
+February 17, 2023 Forcible Detainer Cases CY22 Jefferson
+February 10, 2023 Sentence Information on Specified Controlled Substance
+J anuary 27, 2023 Expungement Documents Entered Since 7-1-2016
+January 20, 2023 DV Related Charges Filed Jefferson District CY19-22
+December 16, 2022 Sex Offender Violation Charges filed CY 17-22 Specified charges Jefferson District since 1-1-2020
+December 9, 2022 Default Judgments in Fayette Civil Cases CY 17-21 Non Support Charges CY 21-22 Jefferson
+December 2, 2022 CDW Complaints filed 1-1-15 through 11-16-22
+November 18, 2022 KRS 432.280 Contempt of Court Charges CY 17-21 Jefferson County
+November 4, 2022 FAIR Referrals Indicating 504 Plan or IEP CY15-21 Follow-Up Youth Recidivism Report - New Complaints Filed before Close of Initial Complaint
+October 28, 2022 Possession of Marijuana Charges Convicted CY 22 YTD Jefferson
+October 21, 2022 Impact of Jefferson County DV Charges on Pretrial Custody FY22 Youth Recidivism in CDW Complaints Closed CY18
+October 14, 2022 Elder Abuse Charges Fiscal Year 2022 Non-Felony DUI Charges Filed in Warren District Court Q3 CY 2022 Possession of Marijuana Charges Convicted 1-1-2017 through 10-11-2022
+September 30, 2022 Cases Filed with Careless Diving Charges CY21 Statewide Cases Filed with Speeding Charges CY21 Statewide Cases Files with DUI Charges CY21 Statewide Drug Charges Disposed Since 2015 in Logan County Pretrial Interviews CY 19-21 Including Cases Filed in Specified Counties per Specified Criteria Strangulation Charges Disposed Since 6-27-2019 Statewide Truancy Complaints in Henderson County
+September 23, 2022 Youthful Offender Cases Filed 1-1-2016 through 9-16-2022
+September 9, 2022 Detention Screening Instrument Overrides Since 1-1-2021 Henderson County Amended CDW Charges and Youthful Offender Cases Filed CY16-21 Pretrial Release Outcomes by Race-Ethnicity FY21-22 Statewide & Jefferson County Warren County CDW Complaints CY16-21 by Youth Language
+September 2, 2022 2 Year Pretrial Appearance Rate Spec Counties Releases CY17-19 Casey's Law Petitions & Orders Jan04 - Jul22 Daviess County Cases Filed Jan21 - Jun22 with Specified DV-Related Charges Pretrial Interviews CY19-21 Specified Counties and Eligibility Criteria
+August 26, 2022 CY 21 CDW Charges of Domestic Violence-Related Offenses CY 21 Court Charges of Domestic Violence-Related Offenses Personal Injury Cases Filed 1-1-03 - 7-31-22 Statewide
+August 19, 2022 Jefferson County Diversion Terms CY16-21 for CDW Complaints including Alcohol or Drug Offenses Participants Entering or Exiting Specialty Courts CY17-21 or Active on 8-16-22
+August 12, 2022 Faytte County Emergency Protection Orders CY16-21 Orders to Surrender Firearms
+August 5, 2022 DUI Convictions Jan 2021 - July 2022 Statewide by County First Bond Amount Criminal Cases CY17-21 Statewide
+July 29, 2022 Fayette County Forcible Detainer Filed CY19-21 First Bond Amount Set by County CY17-21
+July 15, 2022 Expungement Documents Entered CY 09-21 Statewide Sexual Assault Charges Disposed CY21 Statewide Truancy Complaints Filed FY 17-22 Statewide
+July 1, 2022 KRS 218A Charges Convicted CY 17-21 Statewide KRS Chapter 202A Involuntary Hospitalization Cases Filed CY21 Statewide
+June 24, 2022 Domestic Violence and Interpersonal Protection Cases Disposed CY 16-21 in Fayette County Jefferson County Criminal Cases Pending 1-1-2019 to 5-31-2022
+June 17, 2022 Fayette County Firearm-Related Youth Charges Referred to Court since 2019 Fayette County Forcible Detainer Cases Disposed CY15-21 Outcomes & Documents Jefferson County Delinquency Cases Filed 2007-2021 with Sex or DV Charges Jefferson County Inchoate Menacing Charges Disposed Since 2004 Statewide Cases Disposed Since 2004 Including Marijuana Charges Statewide Forcible Detainer Cases Disposed & Outcome Documents CY2020-2021
+June 3, 2022 CDW Complaints with Most Recent Preliminary Inquiry by Reported Disability Type Circuit Criminal Cases with Highest Offense Possession Controlled Substance 11th Circuit DUI Charges Disposed CY 17-20 Statewide Pretrial Release Decisions and Outcomes Cases Booked CY 17-21 by County Pretrial Release Outcomes Defendant Race Custody Ending CY 17-21 by County
+May 27, 2022 CDW Preliminary Inquiry & Interview Responses related to Behavioral Health or Substance Use
+May 20, 2022 Comparison of Administrative Release and Failure to Appear Warrants 1-1-14 through 3-31-2022 Pretrial Interviews with Defendant in Custody on 5-11-2022 Pretrial Release Decision and Outcomes Cases Booked CY14-21 Statewide Pretrial Release Outcomes with Defendant Race CY17-21 Statewide
+May 6, 2022 Non-Violent Felony Charges Disposed CY17-21 Jefferson County Specified Domestic Violence Related Charges within Cases Filed CY 20-21 Statewide
+April 29, 2022 Cases with DUI Charges Filed CY21 Statewide Charges Convicted in Circuit Criminal Cases CY 02-21 in Christian County Circuit Criminal Cases with Felony Convictions since 7-1-2002 Statewide DUI Charges Disposed CY21 Statewide Felony Possession of Controlled Substance CY17-21 Statewide Specified Charges within Cases Filed CY 21 11th Judicial Circuit Speeding Charges Convicted CY21 Statewide
+April 25, 2022 DUI Charges Disposed CY19 Oldham County Forcible Detainer Cases Filed 1-1-2019 YTD Statewide Non-Felony DUI Charges Filed Q1 CY22 Warren County
+April 15, 2022 Specified Sex Offense Offense Charges Disposed in Specified Counties FY16-21 Truancy Filed - Diverted Jefferson County School Years 2011-2022 Use of Pretrial Risk Assessment 7-1-09 to 3-31-22
+April 8, 2022 Persistent Felony Offender Charges Disposed CY 19-21 Statewide and Scott County
+April 1, 2022 218A.992 Charges Convicted CY17-21 CDW Complaints Closed with FAIR Team Referral CY16-21 Pretrial Interviews Booked FY21 & Chrgaes Disposed FY21 Truancy Complaints Closed CY07-21 with FTA for Preliminary Inquiry Interview Truancy Diversion Success Rate CY07-21 Youth Recidivism Data for Habitual Truancy Complaints Closed CY07-20
+March 25, 2022
+Pretrial Text Notifications Inserted 4-16-18 through 12-31-21
+March 18, 2022 Circuit Civil Cases (Non-Domestic) Filed 1-1-2019 through 2-28-2022 Circuit Criminal Cases Filed CY20-21 Including Specified Felony D Charges
+March 11, 2022 Felony Charges in Circuit Criminal Cases Filed CY 17-19 with at least one PFO Charge PFO Charges in Circuit Criminal Cases Filed since 1-1-2017 with Race and Ethnicity
+March 4, 2022 DUI Charges Disposed CY 11-21 in Pulaski County Jefferson County Youth Recidivism Data for Complaints Closed CY 17-20 Pretrial Interviews CY19 for Specified Counties and Eligibility Criteria Pretrial Time in Custody FY19 with Felony as Highest Penalty Charge Indicted - Convicted
+February 25, 2022 DUI Charges within Cases Filed CY 17-21 in Jefferson County Fentanyl Charges within Cases Filed and Charges Disposed CY 18-21 Petition for Abortion Documents in Cases Filed Since 2010
+February 18, 2022 Drug Charges Disposed CY 17-21 in Franklin County Franklin County PRIM Drug Tests CY17-21 Granted-Denied Expungement Applications-Petitions CY 12-21 Calloway & Marshall
+February 11, 2022 Pretrial Interviews Felony 180+ Days Misdemeanor 90+ Days CY17-21
+February 4, 2022 Jefferson County Criminal Cases filed Since 1-1-2012 with PFO charges
+January 28, 2022 Marijuana Charges Disposed CY21 Pretrial Interviews with Defendants in Custody 1-25-2022 Pretrial Interviews with Pretrial Custody Ending CY16-21
+January 21, 2022 Charges in Circuit Criminal Cases Disposed by Jury Trial CY11-21 in 53rd Circuit Expungement Documents Entered Since 7-15-2016 Statewide Pretrial Time In Custody FY15-21 with Indictment & Conviction Pretrial Time in Custody on 1-17-2022
+January 14, 2022 Casey's Law Documents Entered CY 04-21 Statewide Pretrial Interviews with Pretrial Custody Ending CY21 ​
+Reports Provided in PDF Form​at
+Research & Statistics provides aggregate data delivered in portable document format (PDF).​​
+Request Custom Report​​​
+Historical Reports

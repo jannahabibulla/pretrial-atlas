@@ -1,8 +1,11 @@
+import { demoBlock } from "@/lib/demo";
 import { getExtracted, writeJson } from "@/lib/data";
 
 // POST /api/extracted  { id, status: "approved" | "rejected" }
 // Approved figures join the verified charts and the assistant's data.
 export async function POST(req: Request) {
+  const blocked = demoBlock();
+  if (blocked) return blocked;
   const token = process.env.MONITOR_TOKEN;
   if (token && req.headers.get("authorization") !== `Bearer ${token}`) {
     return Response.json({ error: "unauthorized" }, { status: 401 });

@@ -1,0 +1,18 @@
+Data & Statistics
+The dashboards below allow users to view and interact with Georgia caseload data. The caseload data reported to the AOC is self-reported data by Georgia Courts and only consists of counts of cases. The Research Office does not collect data on individual cases. For more information on the reporting framework in Georgia Courts, visit our Resources page. To receive exported data from any dashboard, please submit a request. Our team will review and prepare the requested file(s). If the dashboards appear jumbled or fail to load correctly, please refresh the page to resolve the issue.
+Superior Court Dashboard
+State Court Dashboard
+Magistrate Court Dashboard
+Probate Court Dashboard
+Juvenile Court Dashboard
+Municipal Court Dashboard
+Caseload Dashboard User Guide
+Superior Court Workload Assessments
+2025 Superior Court Workload Assessment
+2024 Superior Court Workload Assessment
+2023 Superior Court Workload Assessment
+2022 Superior Court Workload Assessment
+2021 Superior Court Workload Assessment
+2020 Superior Court Workload Assessment
+2019 Superior Court Workload Assessment (last updated October 1, 2020)
+2018 Superior Court Workload Assessment

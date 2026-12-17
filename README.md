@@ -1,6 +1,6 @@
-# Pretrial Atlas: Pretrial Oversight Platform
+# Pretrial Atlas: a legal research tool for pretrial justice
 
-An AI-powered oversight platform for the **pretrial phase**. It has:
+A legal research tool for the **pretrial phase**. It has:
 - a clickable map of all 50 states, with a page per state on its pretrial release law and charts of official court statistics;
 - a monitor that re-checks each state's court statistics pages for new reports;
 - **investigations**, where you upload institutional records to find implementation patterns, track changes between extracts and test for disparities;
@@ -16,6 +16,8 @@ An AI-powered oversight platform for the **pretrial phase**. It has:
 | `/psa` | PSA simulator: enter a made-up person's age, charge and record and see the Public Safety Assessment's failure-to-appear score, new-criminal-arrest score and violence flag, with a points breakdown, "what would change the score" list, a two-profile comparison, and a PDF with APA references. Lists the states whose law pages mention the PSA. |
 | `/compare` | Case comparison: enter one case (or add its documents) and see where Kentucky, New Jersey, New York, Illinois, Texas and California's release rules point: must release, money bail possible, detention possible or presumed, with each step cited and a PSA estimate where relevant. Downloadable as an APA PDF. |
 | `/monitor` | Status of every monitored court source, a "check now" button, and the review queue for extracted figures. |
+| `/updates` | Updates feed (new laws and court orders, newly published official data, changes found on monitored court sites, new reports) and the source summarizer. The 3 newest items also show in the "Most recent updates" box on the home page. |
+| `/case-study` | Product case study: the problem, users, key product decisions and tradeoffs, success metrics, limits and roadmap. |
 | `/investigations` | Upload CSV/Excel institutional records (bookings, release decisions, hearing logs); each dataset gets a workspace. |
 | `/investigations/[id]` | Disparities by group (rates, Wilson 95% CIs, rate ratios, Mantel-Haenszel ratios adjusted for e.g. charge level, chi-square tests), statutory-deadline compliance, trends, changes since the previous upload, AI-drafted findings, and Q&A. |
 
@@ -41,6 +43,13 @@ Every chart, chat answer, PSA simulation and investigation has a **Download PDF*
 - **Documents stay on the device.** Files are read in the browser (pdfjs-dist for PDFs, mammoth for Word). Nothing is uploaded or saved. `detect.ts` suggests facts with the sentence each was found in; the user confirms each one.
 - **What it is and isn't.** It shows where each state's rules point for a case like this. It does not predict a judge's decision and isn't a release recommendation. Charges are matched to rules by type, but many rules depend on the exact statute, so results say "possibly" where that matters. Each state lists what the research couldn't confirm.
 - **Adding a state:** research it with `research/rules/BRIEF.md`, write `rules/<code>.ts`, and add it to `rules/index.ts`.
+
+## Updates and the source summarizer
+
+- **Updates feed** (`src/lib/updates.ts`): built from data already in the app, nothing invented. Dated reforms, each official report source (dated by its publication date), monitor changes and new reports the monitor found. Future dates (laws not yet in effect) go under "Coming up". Only pretrial items are shown: new reports and page changes from court sites must mention pretrial topics such as bail, release, detention, jail, risk assessment or court appearance (`src/lib/relevance.ts`). The monitor uses the same check, so off-topic reports (sentencing, juvenile, sex offenses) are not flagged as new.
+- **Change summaries:** the monitor now saves the text of each source page (`data/snapshots/`) and, on the next check, compares it. A source only counts as "changed" when new reports are linked or new lines of text appear. The first run after this update creates the saved copies, so change summaries start from the second "Check all sources now".
+- **Source summarizer** (`src/lib/summarize.ts`): paste text, upload a PDF/Word/text file, or give a link. It picks key sentences, figures, topics and states straight from the source text (no AI, no API key). Files are read in your browser. Links are fetched once by `/api/fetch-source`, which blocks private and local addresses, and nothing is stored. Some sites block automatic downloads; in that case, download the file and upload it.
+- The summary can be downloaded as an APA-style PDF.
 
 ## PSA simulator
 

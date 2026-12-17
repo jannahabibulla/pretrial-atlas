@@ -2,25 +2,16 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Suspense } from "react";
-
-const NAV = [
-  { href: "/", label: "State map" },
-  { href: "/investigations", label: "Investigations" },
-  { href: "/assistant", label: "Data assistant" },
-  { href: "/psa", label: "PSA simulator" },
-  { href: "/compare", label: "Case comparison" },
-  { href: "/monitor", label: "Source monitor" },
-];
+import { Logo, NAV } from "./Brand";
 
 export function SiteHeader() {
   return (
-    <header className="border-b border-rule bg-surface">
-      <div className="mx-auto max-w-7xl px-6 h-14 flex items-center gap-8">
-        <Link href="/" className="font-serif text-lg font-semibold tracking-tight text-ink">
-          Pretrial Atlas
-          <span className="hidden md:inline font-sans text-xs font-normal text-ink-3 ml-2">Pretrial oversight</span>
+    <header className="sticky top-0 z-40 border-b border-rule bg-surface/85 backdrop-blur supports-[backdrop-filter]:bg-surface/75">
+      <div className="mx-auto max-w-7xl px-6 h-16 flex items-center gap-4 xl:gap-8">
+        <Link href="/" aria-label="Pretrial Atlas home" className="shrink-0">
+          <Logo />
         </Link>
-        <nav className="flex gap-1 text-sm overflow-x-auto">
+        <nav className="flex gap-0.5 xl:gap-1 text-[13px] xl:text-sm overflow-x-auto -mb-px h-full items-stretch">
           <Suspense fallback={<NavLinks path="" />}>
             <ActiveNavLinks />
           </Suspense>
@@ -37,20 +28,21 @@ function ActiveNavLinks() {
 function NavLinks({ path }: { path: string }) {
   return (
     <>
-          {NAV.map((n) => {
-            const active = n.href === "/" ? path === "/" || path.startsWith("/states") : path.startsWith(n.href);
-            return (
-              <Link
-                key={n.href}
-                href={n.href}
-                className={`px-3 py-1.5 rounded-md whitespace-nowrap ${
-                  active ? "bg-paper text-ink font-medium" : "text-ink-2 hover:text-ink"
-                }`}
-              >
-                {n.label}
-              </Link>
-            );
-          })}
+      {NAV.map((n) => {
+        const active = n.href === "/" ? path === "/" || path.startsWith("/states") : path.startsWith(n.href);
+        return (
+          <Link
+            key={n.href}
+            href={n.href}
+            aria-current={active ? "page" : undefined}
+            className={`px-2 xl:px-3 flex items-center whitespace-nowrap border-b-2 transition-colors ${
+              active ? "border-accent text-ink font-medium" : "border-transparent text-ink-2 hover:text-ink hover:border-rule"
+            }`}
+          >
+            {n.label}
+          </Link>
+        );
+      })}
     </>
   );
 }

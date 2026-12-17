@@ -1,3 +1,4 @@
+import { demoBlock } from "@/lib/demo";
 import { aiOffResponse, aiAvailable, describeError, streamToResponse } from "@/lib/claude";
 import { FINDINGS_PROMPT, datasetContext, streamAnalyst } from "@/lib/datasets/ai";
 import { getMeta, loadWorkspace, saveMeta } from "@/lib/datasets/store";
@@ -6,6 +7,8 @@ export const maxDuration = 300;
 
 // Streams AI findings for the latest version and saves them to the dataset.
 export async function POST(_: Request, { params }: { params: Promise<{ id: string }> }) {
+  const blocked = demoBlock();
+  if (blocked) return blocked;
   if (!aiAvailable()) return aiOffResponse();
   const id = (await params).id;
   const ws = await loadWorkspace(id);

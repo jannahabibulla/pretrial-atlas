@@ -1,19 +1,27 @@
 import { Suspense } from "react";
+import { PageHeader } from "@/components/PageHeader";
 import Link from "next/link";
 import { listDatasets } from "@/lib/datasets/store";
 import { UploadDataset } from "@/components/investigations/UploadDataset";
+import { DemoNotice } from "@/components/DemoNotice";
+import { DEMO_MODE } from "@/lib/demo";
 
 export default function InvestigationsPage() {
   return (
     <div className="mx-auto max-w-6xl px-6 py-8">
-      <h1 className="text-3xl font-semibold">Investigations</h1>
-      <p className="text-ink-2 mt-2 max-w-3xl leading-relaxed">
+      <PageHeader icon="search" eyebrow="Oversight" title="Investigations">
         Upload institutional records such as jail bookings, release decisions or court hearing logs. The platform tests for
         disparities across groups, checks statutory deadlines, tracks how results change from one upload to the next,
         and drafts findings for you to review.
-      </p>
+      </PageHeader>
+      {DEMO_MODE && (
+        <DemoNotice>
+          Uploading records is turned off in the online demo, because the site has no logins and anything uploaded would be
+          visible to everyone. Run Pretrial Atlas on your own computer to try Investigations with the synthetic sample files.
+        </DemoNotice>
+      )}
 
-      <div className="grid lg:grid-cols-[1fr_400px] gap-6 mt-8 items-start">
+      <div className="grid lg:grid-cols-[1fr_400px] gap-6 items-start">
         <section>
           <h2 className="text-xl font-semibold mb-3">Your datasets</h2>
           <Suspense fallback={<div className="h-40 rounded-xl border border-rule bg-surface animate-pulse" />}>
@@ -22,7 +30,7 @@ export default function InvestigationsPage() {
         </section>
         <aside className="bg-surface border border-rule rounded-xl p-5">
           <h2 className="text-lg font-semibold mb-3">New investigation</h2>
-          <UploadDataset />
+          {DEMO_MODE ? <p className="text-sm text-ink-3">Turned off in the online demo.</p> : <UploadDataset />}
           <div className="mt-5 pt-4 border-t border-rule text-xs text-ink-3 leading-relaxed space-y-2">
             <p>
               <strong className="text-ink-2">Privacy:</strong> records are stored only on this server. The AI analyst

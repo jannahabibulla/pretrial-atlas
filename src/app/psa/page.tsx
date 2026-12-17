@@ -1,4 +1,5 @@
 import { Suspense } from "react";
+import { PageHeader } from "@/components/PageHeader";
 import Link from "next/link";
 import { PsaSimulator } from "@/components/psa/PsaSimulator";
 import { getStates } from "@/lib/data";
@@ -7,22 +8,23 @@ import { PSA_SOURCE, SCALES } from "@/lib/psa";
 export default function PsaPage() {
   return (
     <div className="mx-auto max-w-6xl px-6 py-8">
-      <h1 className="text-3xl font-semibold">PSA simulator</h1>
-      <p className="text-ink-2 mt-2 max-w-3xl leading-relaxed">
+      <PageHeader icon="gauge" eyebrow="Risk assessment" title="PSA simulator">
+        <p>
         The Public Safety Assessment (PSA) is an actuarial pretrial risk assessment. It uses nine factors about a person&apos;s
         age, current charge and record to produce three results: a failure-to-appear score, a new-criminal-arrest score, and
         a yes/no flag for new violent criminal activity. Change the answers to see how each factor moves the scores.
-      </p>
-      <p className="text-xs text-ink-3 mt-2 max-w-3xl">
+        </p>
+        <p className="text-xs text-ink-3 mt-2">
         Built from the factor weights and scaled-score tables published by Advancing Pretrial Policy &amp; Research in{" "}
         <a href={PSA_SOURCE.url} target="_blank" rel="noreferrer" className="text-accent hover:underline">
           How the PSA Works
         </a>
         . This is an educational simulation, not an official PSA tool: real scoring uses official records and each
         jurisdiction&apos;s definitions (for example, which offenses count as violent).
-      </p>
+        </p>
+      </PageHeader>
 
-      <div className="mt-6">
+      <div>
         <PsaSimulator />
       </div>
 

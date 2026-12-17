@@ -16,11 +16,13 @@ import { createHash, randomUUID } from "crypto";
 import { promises as fs } from "fs";
 import path from "path";
 import * as cheerio from "cheerio";
+import { isPretrial } from "./relevance";
 import { z } from "zod";
 import { betaZodOutputFormat } from "@anthropic-ai/sdk/helpers/beta/zod";
 import type {
   ExtractedReport,
   Metric,
+  SourceChange,
   SourceCheck,
   StateLaw,
   StatsSource,
@@ -55,6 +57,43 @@ async function writeJson(file: string, value: unknown) {
 
 const sha = (s: string | Buffer) =>
   createHash("sha256").update(s).digest("hex");
+
+// ---------- Page-text snapshots, so a change can be summarized ----------
+
+const SNAP_DIR = path.join(DATA_DIR, "snapshots");
+const snapFile = (url: string) => path.join(SNAP_DIR, `${sha(url).slice(0, 20)}.txt`);
+async function readSnapshot(url: string) {
+  try {
+    return (await fs.readFile(snapFile(url), "utf8")).split("\n");
+  } catch {
+    return null;
+  }
+}
+async function writeSnapshot(url: string, lines: string[]) {
+  await fs.mkdir(SNAP_DIR, { recursive: true });
+  await fs.writeFile(snapFile(url), lines.join("\n"));
+}
+
+/** Lines that change on every visit and say nothing (timestamps, counters, copyright). */
+const NOISE = /(last (updated|modified|reviewed)|updated on|as of \d|copyright|©|\b\d{1,2}:\d{2}\b|page views?|cookie|skip to)/i;
+const digitless = (l: string) => l.replace(/[\d,.]+/g, "#");
+
+/** New or edited lines in `now` compared with `before`, minus noise. */
+export function diffLines(before: string[], now: string[]) {
+  const old = new Set(before);
+  return now.filter((l) => !old.has(l) && l.length >= 25 && !NOISE.test(l));
+}
+
+function describeChange(newDocs: { url: string; title: string }[], added: string[], prevShape: Set<string>) {
+  const parts: string[] = [];
+  if (newDocs.length)
+    parts.push(`${newDocs.length} new ${newDocs.length === 1 ? "report" : "reports"} linked: ${newDocs.slice(0, 3).map((d) => d.title).join("; ")}${newDocs.length > 3 ? "; …" : ""}`);
+  const edited = added.filter((l) => prevShape.has(digitless(l))).length;
+  const fresh = added.length - edited;
+  if (fresh) parts.push(`${fresh} new ${fresh === 1 ? "line" : "lines"} of text`);
+  if (edited) parts.push(`${edited} ${edited === 1 ? "line" : "lines"} with updated numbers`);
+  return parts.length ? `${parts.join("; ")}.` : "";
+}
 
 async function fetchWithTimeout(url: string, ms = 30_000) {
   const ctrl = new AbortController();
@@ -102,6 +141,8 @@ export async function checkSource(
 
     let hash: string;
     let links: string[];
+    const titles: Record<string, string> = {};
+    const pageLines: string[] = [];
     if (type.includes("html")) {
       const html = await res.text();
       const $ = cheerio.load(html);
@@ -118,7 +159,27 @@ export async function checkSource(
         }
       });
       links = [...found].sort();
-      const text = $("main").text() || $("body").text();
+      $("a[href]").each((_, a) => {
+        const href = $(a).attr("href");
+        const label = $(a).text().replace(/\s+/g, " ").trim();
+        if (!href || !label) return;
+        try {
+          const abs = new URL(href, res.url).toString();
+          if (found.has(abs)) titles[abs] = label.slice(0, 160);
+        } catch {
+          /* ignore */
+        }
+      });
+      const root = $("main").length ? $("main") : $("body");
+      const seenLine = new Set<string>();
+      root.find("h1,h2,h3,h4,h5,p,li,td,th,dt,dd,caption,figcaption").each((_, el) => {
+        const line = $(el).text().replace(/\s+/g, " ").trim();
+        if (line && line.length < 600 && !seenLine.has(line)) {
+          seenLine.add(line);
+          pageLines.push(line);
+        }
+      });
+      const text = root.text();
       // Fingerprint the linked documents plus the visible text (minus whitespace noise).
       hash = sha(links.join("\n") + "\n" + text.replace(/\s+/g, " ").trim());
     } else {
@@ -128,13 +189,40 @@ export async function checkSource(
     }
 
     const isFirst = !prev?.contentHash;
-    const changed = !isFirst && hash !== prev.contentHash;
+    const hashChanged = !isFirst && hash !== prev.contentHash;
     const known = new Set(prev?.documentLinks ?? []);
+    // Only reports about pretrial count as new (court sites also post sentencing, juvenile, etc.).
+    const newDocuments = isFirst ? [] : links.filter((l) => !known.has(l) && (l === source.url || isPretrial(titles[l], l)));
+
+    // Compare page text with the saved snapshot. Without one yet, this check becomes the baseline.
+    let lastChange: SourceChange | undefined = prev?.lastChange;
+    let meaningful = newDocuments.length > 0;
+    if (pageLines.length) {
+      const before = await readSnapshot(source.url);
+      const added = before ? diffLines(before, pageLines).filter((l) => isPretrial(l)) : [];
+      const shape = new Set((before ?? []).map(digitless));
+      if (hashChanged && (added.length || newDocuments.length)) {
+        meaningful = true;
+        const newDocs = newDocuments.map((url) => ({ url, title: titles[url] ?? decodeURIComponent(url.split("/").pop() ?? url) }));
+        lastChange = { at: now, newDocuments: newDocs, added: added.slice(0, 20), summary: describeChange(newDocs, added, shape) };
+      }
+      await writeSnapshot(source.url, pageLines);
+    } else if (hashChanged) {
+      // A document source (PDF, spreadsheet) changed: there is no page text to compare.
+      meaningful = true;
+      lastChange = { at: now, newDocuments: [], added: [], summary: "The document at this address was replaced with a new version." };
+    } else if (newDocuments.length) {
+      const newDocs = newDocuments.map((url) => ({ url, title: titles[url] ?? url }));
+      lastChange = { at: now, newDocuments: newDocs, added: [], summary: describeChange(newDocs, [], new Set()) };
+    }
+    const changed = hashChanged && meaningful;
     return {
       ...base,
       contentHash: hash,
       documentLinks: links,
-      newDocuments: isFirst ? [] : links.filter((l) => !known.has(l)),
+      documentTitles: Object.keys(titles).length ? titles : prev?.documentTitles,
+      newDocuments,
+      lastChange,
       status: isFirst ? "new" : changed ? "changed" : "ok",
       lastChanged: isFirst ? now : changed ? now : base.lastChanged,
     };

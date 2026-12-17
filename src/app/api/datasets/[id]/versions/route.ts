@@ -1,8 +1,11 @@
+import { demoBlock } from "@/lib/demo";
 import { parseTable, MAX_UPLOAD_BYTES } from "@/lib/datasets/parse";
 import { addVersion, getMeta } from "@/lib/datasets/store";
 
 // Upload a newer extract of the same dataset, to track changes over time.
 export async function POST(req: Request, { params }: { params: Promise<{ id: string }> }) {
+  const blocked = demoBlock();
+  if (blocked) return blocked;
   const meta = await getMeta((await params).id);
   if (!meta) return Response.json({ error: "not found" }, { status: 404 });
   const form = await req.formData();

@@ -1,24 +1,27 @@
 import { Suspense } from "react";
+import { PageHeader } from "@/components/PageHeader";
 import Link from "next/link";
 import { getExtracted, getMonitor, getStates } from "@/lib/data";
 import { MonitorBadge } from "@/components/MonitorBadge";
 import { ReviewButtons, RunMonitorButton } from "@/components/MonitorControls";
 import { formatValue } from "@/lib/format";
+import { DemoNotice } from "@/components/DemoNotice";
+import { DEMO_MODE } from "@/lib/demo";
 
 export default function MonitorPage() {
   return (
     <div className="mx-auto max-w-6xl px-6 py-8">
-      <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
-        <div className="max-w-2xl">
-          <h1 className="text-3xl font-semibold">Source monitor</h1>
-          <p className="text-ink-2 mt-2 leading-relaxed">
+      <PageHeader icon="radar" eyebrow="Keeping data current" title="Source monitor" action={DEMO_MODE ? undefined : <RunMonitorButton />}>
             Every official court statistics page is fetched on a schedule and fingerprinted. When a page changes or a
             new report appears, it is flagged here; new PDF reports are read automatically and their pretrial figures
             are queued for review before they reach the charts.
-          </p>
-        </div>
-        <RunMonitorButton />
-      </div>
+      </PageHeader>
+      {DEMO_MODE && (
+        <DemoNotice>
+          Checking sources and approving figures are turned off in the online demo. The results below are from the last
+          check run on the author&apos;s computer.
+        </DemoNotice>
+      )}
       <Suspense fallback={<div className="mt-8 h-96 rounded-xl border border-rule bg-surface animate-pulse" />}>
         <MonitorContent />
       </Suspense>
@@ -68,7 +71,7 @@ async function MonitorContent() {
                       {r.reportTitle ?? r.documentUrl}
                     </a>
                   </div>
-                  <ReviewButtons id={r.id} />
+                  {!DEMO_MODE && <ReviewButtons id={r.id} />}
                 </div>
                 <table className="mt-3 text-sm w-full">
                   <tbody>
@@ -107,7 +110,7 @@ async function MonitorContent() {
                   </a>
                   <div className="text-xs text-ink-3 mt-0.5">{r.summary}</div>
                 </div>
-                <ReviewButtons id={r.id} dismissOnly />
+                {!DEMO_MODE && <ReviewButtons id={r.id} dismissOnly />}
               </li>
             ))}
           </ul>
