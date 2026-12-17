@@ -1,0 +1,10 @@
+# Never upload secrets or private data to the host.
+.env
+.env.*
+!.env.example
+data/datasets/
+node_modules/
+.next/
+removed/
+*.tsbuildinfo
+.DS_Store
