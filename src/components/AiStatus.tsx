@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
+import { STATIC_SITE } from "@/lib/site";
 
 let statusPromise: Promise<boolean> | null = null;
 
@@ -7,7 +8,9 @@ let statusPromise: Promise<boolean> | null = null;
 export function useAiEnabled(): boolean | null {
   const [enabled, setEnabled] = useState<boolean | null>(null);
   useEffect(() => {
-    statusPromise ??= fetch("/api/ai-status")
+    statusPromise ??= STATIC_SITE
+      ? Promise.resolve(false)
+      : fetch("/api/ai-status")
       .then((r) => r.json())
       .then((b: { enabled: boolean }) => b.enabled)
       .catch(() => true);

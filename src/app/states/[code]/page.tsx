@@ -11,6 +11,10 @@ import { ALL_STATES } from "@/lib/state-meta";
 import { groupMetrics } from "@/lib/format";
 import { FRAMEWORK_COLORS, FRAMEWORK_LABELS, type Citation } from "@/lib/types";
 
+export function generateStaticParams() {
+  return ALL_STATES.map((s) => ({ code: s.code }));
+}
+
 export default function StatePage(props: PageProps<"/states/[code]">) {
   return (
     <div className="mx-auto max-w-6xl px-6 py-8">

@@ -1,4 +1,5 @@
 "use client";
+import { sitePath } from "@/lib/site";
 import { useState } from "react";
 import type { CitationRegistry } from "@/lib/citations";
 
@@ -12,7 +13,7 @@ export interface PdfReport {
 
 let registryCache: Promise<CitationRegistry> | null = null;
 const loadRegistry = () =>
-  (registryCache ??= fetch("/api/citations")
+  (registryCache ??= fetch(sitePath("/api/citations"))
     .then((r) => r.json())
     .catch(() => {
       registryCache = null;

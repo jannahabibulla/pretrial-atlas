@@ -1,4 +1,6 @@
 "use client";
+import { STATIC_SITE, sitePath } from "@/lib/site";
+import type { AskData } from "@/lib/ask/run";
 import { useEffect, useRef, useState } from "react";
 import { Markdown } from "./Markdown";
 import { DownloadPdfButton } from "./DownloadPdfButton";
@@ -56,6 +58,12 @@ export function Chat({
     const ctrl = new AbortController();
     abortRef.current = ctrl;
     try {
+      if (engine && STATIC_SITE) {
+        const [{ runAsk }, data] = await Promise.all([import("@/lib/ask/run"), loadAskData()]);
+        const asks = next.filter((m) => m.role === "user").map((m) => m.content);
+        setMessages([...next, { role: "assistant", content: runAsk(asks, data) }]);
+        return;
+      }
       const res = await fetch(engine ? fallbackEndpoint! : endpoint, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -208,4 +216,12 @@ function Thinking() {
       Reading the state data…
     </div>
   );
+}
+
+let askData: Promise<AskData> | null = null;
+function loadAskData() {
+  return (askData ??= fetch(sitePath("/api/ask-data")).then((r) => {
+    if (!r.ok) throw new Error("Could not load the data.");
+    return r.json() as Promise<AskData>;
+  }));
 }

@@ -1,8 +1,8 @@
 import { Suspense } from "react";
 import { PageHeader } from "@/components/PageHeader";
-import { Chat } from "@/components/Chat";
+import { AssistantChat } from "@/components/AssistantChat";
 
-export default function AssistantPage(props: PageProps<"/assistant">) {
+export default function AssistantPage() {
   return (
     <div className="mx-auto max-w-4xl px-6 py-8">
       <PageHeader icon="chat" eyebrow="Ask the data" title="Data assistant">
@@ -11,13 +11,8 @@ export default function AssistantPage(props: PageProps<"/assistant">) {
         APA citations.
       </PageHeader>
       <Suspense fallback={null}>
-        <ChatWithQuery searchParams={props.searchParams} />
+        <AssistantChat />
       </Suspense>
     </div>
   );
-}
-
-async function ChatWithQuery({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
-  const q = (await searchParams).q;
-  return <Chat initialQuestion={typeof q === "string" ? q : undefined} fallbackEndpoint="/api/ask" />;
 }

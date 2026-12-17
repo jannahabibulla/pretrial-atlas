@@ -1,0 +1,24 @@
+State of Ohio Court Statistics
+Data Dashboards
+AboutThese dashboards were created to assist the public, media, and courts in accessing and using case statistics. They are intended to be a tool for courts to monitor and improve case management processes as well as to increase transparency and accessibility to the operation of the courts by the media and public.
+The data reported in these dashboards comes from the reports submitted to the Supreme Court. Validations are in place to help ensure consistent reporting procedures, though errors still happen. If you notice a reporting error, please follow the procedure outlined in the FAQ to correct the error.
+Current Year Data and General CompletenessIn addition to data going back 10 years, because the dashboards also contain data for the current year—and that necessarily means partial-year data—it is important for users to understand that current year data is incomplete, and not solely because it is partial-year data.
+Court of Appeals
+Courts of Common Pleas, General Division
+Courts of Common Pleas, Domestic Relations
+Courts of Common Pleas, Juvenile
+Courts of Common Pleas, Probate
+Municipal and County Courts
+Frequently Asked Questions
+Caseload statistical reports from the trial courts, submitted pursuant to Sup.R. 5.30, are received electronically through the Supreme Court’s eStats Web portal.
+When a court determines an error in their data exists, the Case Management Section of the Supreme Court should be notified by email at casemgmt@sc.ohio.gov or by phone at 614.387.9413. The Program Assistant will help correct any reporting errors.
+The Case Management Section of the Supreme Court offers a variety of services to assist Ohio’s courts. You may reach them by phone at 614.387.9413 or email at casemgmt@sc.ohio.gov.
+Please direct your questions to the Case Management Section of the Supreme Court. You may reach them by phone at 614.387.9413 or email at casemgmt@sc.ohio.gov.
+Contact Information
+Deputy Director, Court Services:Chris Geocaris, Esq.614.387.9414
+Policy Analyst:Diane Hayes614.387.9416
+Program Coordinator:Olivia Chadwick614.387.9410
+Associate Program ManagerLindsay Morris614.387.9421
+(Phone) 614.387.9410
+(Fax) 614.387.9409
+(Email) casemgmt@sc.ohio.gov

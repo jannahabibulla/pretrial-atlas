@@ -1,0 +1,73 @@
+Search Submit
+About About Court News Office of Court Administration Lawyer & Judicial Discipline Chief Justice’s Commission on the Profession Statistics & Reports JusticeView Data Dashboards Archived Reports & Statistics Reports Feedback Careers Judicial Branch Salaries Contact Us
+About
+Courts Courts Supreme Court Court of Appeals Trial Courts Circuit Court Family Court Probate Court Magistrate Court Municipal Court Master-In-Equity Court Treatment Court Court Officials Clerks of Court Register of Deeds Solicitors Public Defenders Court Interpreters Court Reporters Courthouse Search
+Courts
+Calendars Calendars Monthly View Terms of Court Calendar Search Judge Assignments Court Reporter Assignments
+Calendars
+Opinions & Orders Opinions & Orders Advance Sheets Opinions Judicial Advisory Opinions Advanced Opinion Search Court Orders All Court Orders Administrative Supreme Court Judicial/Legal Conduct Court Rule Maintenance Local Rules Court Order Search
+Opinions & Orders
+Resources
+Quick Links
+Public Index
+Livestream
+News
+Bar Admissions
+Feedback
+Translate / Traducir Language English Español Français Deutsch Português Русский
+Home
+Statistics & Reports
+Archived Reports & Statistics
+Monthly Reports
+JusticeView Data Dashboards
+Reports Feedback
+Back To Archived Reports & Statistics
+November 2026
+Common Pleas
+Summary of Pending Common Pleas Cases by Circuit/County
+Shows the number of cases pending at the end of the period and how many cases are of a certain age by county, circuit and statewide. Shows which circuits are meeting the benchmark.
+Download PDF
+Summary of Common Pleas Activity by Circuit/County
+Shows a summary of Common Pleas cases pending, added and disposed.
+Summary of Pending Common Pleas Cases by Circuit Benchmark GRAPH
+Shows a bar graph for each circuit and how close the circuit is to meeting the benchmark for pending cases. The goal is to have 80% of the circuit's pending cases at or above the benchmark.
+Family Court
+Summary of Pending Family Court Cases by Circuit/County
+Summary of Family Court Activity by Circuit/County
+Shows a summary of Family Court cases pending, added and disposed.
+Summary of Pending Family Court Cases by Circuit Benchmark GRAPH
+General Sessions
+Criminal Records Management Age of Pending Cases
+Criminal Records Summary of Activity by Circuit/County
+Shows a summary of criminal cases pending, added and disposed.
+Summary of Pending General Sessions Cases by Circuit Benchmark GRAPH
+Master-in-Equity
+Summary of Master-in-Equity Activity by County
+Shows the number of cases pending that have been referred to the master-in-equity as of the first of period, number of cases filed, number of cases disposed, and the number of cases pending as of the end of the period by county and statewide.
+Summary of Pending Master-in-Equity Cases by County
+Shows the number of cases pending at the end of the period and how many cases are of a certain age by county.
+Probate Court
+Estate Work Load Report
+Shows the number of cases pending as of the first of period, number of cases filed, number of cases disposed, and the number of cases pending as of the end of the period by county, circuit and statewide.
+Guardian/Conservator Work Load Report
+Conservator Work Load Report
+Mental Health Work Load Report
+Shows the number of cases added and number of cases resolved by county and statewide.
+Magistrate Reports
+Pending Criminal/Traffic Cases
+Pending Civil Cases
+Shows the number of cases pending at the end of the period by circuit, court agency and case type.
+Pending Criminal/Traffic Cases Greater than 18 months
+Shows the number of cases pending greater than 18 months by circuit, court agency and case type.
+Pending Civil Cases Greater than 18 months
+Pending Criminal/Traffic Cases (GRAPH)
+Shows a bar graph of pending cases by court agency.
+Pending Civil Cases (GRAPH)
+Pending Criminal/Traffic Cases Greater than 18 months (GRAPH)
+Shows a bar graph of cases pending greater than 18 months by court agency.
+Pending Civil Cases Greater than 18 months (Graph)
+Total Count of all Magistrate Court Pending Cases (Graph)
+Shows a bar graph of the total count of all magistrate court pending cases.
+Municipal Reports
+Total Count of all Municipal Court Pending Cases (GRAPH)
+Shows a bar graph of the total count of all municipal court pending cases.

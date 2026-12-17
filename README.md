@@ -108,6 +108,12 @@ To add or correct a state, edit `research/states-*.json`, `research/stats.json` 
 - Statistics are loaded for NJ, NY (statewide, NYC and outside NYC), CA, MD (statewide and Baltimore City), IL (OSPS counties and Cook County), CO, KY and NM. Coverage is uneven: IL has no statewide jail series, CA's annual jail data stops at 2021, CO has only 2019–2020 jail figures (later data sits behind a site that blocks automated access), and MD's statewide release shares cover fiscal 2016–2021. Each state's `notes` lists definitions and gaps.
 - 7 states (AR, GA, IA, MD, MS, NH, OK) have legal summaries that couldn't be fully checked against official text. Their pages say so, and each entry's `notes` lists the gaps.
 
+## Online demo (GitHub Pages)
+
+Live at **https://jannahabibulla.github.io/pretrial-atlas/**. Every push to GitHub rebuilds it (`.github/workflows/pages.yml`).
+
+GitHub Pages serves plain files with no server, so that build (`PAGES=1`) leaves out the parts that need one: uploading records (Investigations), checking sources and approving figures, AI chat, and summarizing from a web link. The map, state pages, data assistant (its built-in engine runs in the browser), Case comparison, PSA simulator, Updates, the summarizer (upload or paste) and every PDF download work.
+
 ## Before deploying publicly
 
 - Add user accounts and access control. There is no login yet, so anyone who can reach the server can upload and view datasets.

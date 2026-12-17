@@ -1,0 +1,32 @@
+Pretrial Release
+On this page
+OCA-DCJS Pretrial Release Data
+State law requires the Division of Criminal Justice Services (DCJS) and the Office of Court Administration (OCA) to provide information to the public that details pretrial release decisions made by judges at arraignment, including release on recognizance, bail, or non-monetary conditions, as well as remand to custody.
+DCJS and OCA publish combined data extracts to meet the statutory reporting obligations because neither agency maintains all the data necessary to fulfill the requirements under the bail reform law. The data contain information on arraignment dockets since 2020. New extracts are posted every January and July.
+View Pretrial Release Data
+This file contains data from Jan. 1, 2020, through Jun. 30, 2026, as reported by New York City criminal courts (excluding community courts), 61 city and two district courts outside of New York City, and all Superior Courts, which started reporting data in 2021. An additional file contains data for town and village justice courts outside of New York City, which started reporting in 2023.
+Supplemental Pretrial Release Data File
+DCJS and OCA also coordinated and compiled a Supplemental Pretrial Release Data File, which details cases arraigned in 2019, prior to the bail law changes, and cases arraigned from 2020 through 2025.
+Download Supplemental Pretrial Release Data File
+Supplemental Pretrial Release Data
+DCJS and OCA produce the Supplemental Pretrial Release Data on an annual basis, which details cases arraigned back to 2019, before the pretrial reforms took effect in New York State.
+Supplemental Pretrial Release Summary Tables 2019-2025 These tables present pretrial release decisions and final case dispositions for arraignments in New York City Criminal Courts (NYC) and City and District Courts outside of New York City (Non-NYC) from Jan. 1, 2019, through Dec. 31, 2025. Town and Village Justice Courts arraignment trends are available beginning July 1, 2023. Download
+Supplemental Pretrial Release Summary Tables 2019-2025
+These tables present pretrial release decisions and final case dispositions for arraignments in New York City Criminal Courts (NYC) and City and District Courts outside of New York City (Non-NYC) from Jan. 1, 2019, through Dec. 31, 2025. Town and Village Justice Courts arraignment trends are available beginning July 1, 2023.
+Download
+Supplemental Pretrial Release Data File Case-level CSV files for use in data analysis. Download
+Case-level CSV files for use in data analysis.
+Supplemental Pretrial Release Data Source Notes Definitions and disclaimers to help understand the Supplemental Pretrial Release Data File. Download
+Supplemental Pretrial Release Data Source Notes
+Definitions and disclaimers to help understand the Supplemental Pretrial Release Data File.
+Supplemental Pretrial Release Data Dictionary This spreadsheet contains the codebook for the Supplemental Pretrial Release Data File. Download
+Supplemental Pretrial Release Data Dictionary
+This spreadsheet contains the codebook for the Supplemental Pretrial Release Data File.
+Discovery Reform: Court Activity Dashboard
+Discovery Reform Annual Reports
+Criminal Procedure Law Article 245 (Discovery) established new, accelerated timeframes for the sharing of evidence between the prosecution and defense during the pretrial period. The law requires automatic discovery of materials, establishes a presumption of sharing, and sets specific timeframes for the sharing of evidence between the prosecution and defense during the pretrial period.
+2022 Report: Implementation of 2020 Discovery Law Changes Reports on implementation of the statute: the procedures used and resources needed to comply with the law; circumstances where discovery obligations were not met; and detail on case outcomes. Download
+2022 Report: Implementation of 2020 Discovery Law Changes
+Reports on implementation of the statute: the procedures used and resources needed to comply with the law; circumstances where discovery obligations were not met; and detail on case outcomes.
+2021 Report: Implementation of 2020 Discovery Law Changes Reports on implementation of the statute: the procedures used and resources needed to comply with the law; circumstances where discovery obligations were not met; and detail on case outcomes. Download
+2021 Report: Implementation of 2020 Discovery Law Changes

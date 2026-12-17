@@ -3,11 +3,12 @@ import { useState } from "react";
 import { extractText } from "@/lib/case/extract";
 import { summarize, summaryMarkdown, type Summary } from "@/lib/summarize";
 import { DownloadPdfButton } from "../DownloadPdfButton";
+import { STATIC_SITE } from "@/lib/site";
 
 type Mode = "link" | "file" | "text";
 
 export function SourceSummarizer() {
-  const [mode, setMode] = useState<Mode>("link");
+  const [mode, setMode] = useState<Mode>(STATIC_SITE ? "file" : "link");
   const [url, setUrl] = useState("");
   const [pasted, setPasted] = useState("");
   const [busy, setBusy] = useState(false);
@@ -53,7 +54,8 @@ export function SourceSummarizer() {
             ["file", "Upload a file"],
             ["text", "Paste text"],
           ] as [Mode, string][]
-        ).map(([m, label]) => (
+        )
+          .filter(([m]) => !(STATIC_SITE && m === "link")).map(([m, label]) => (
           <button
             key={m}
             role="tab"

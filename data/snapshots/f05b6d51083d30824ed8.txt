@@ -1,0 +1,42 @@
+VCSC MENU
+HOME
+ABOUT US
+MEETINGS
+NEWSLETTER
+PRETRIAL DATA PROJECT
+VCSC DATA DASHBOARD
+SG DATA
+REPORTS
+SWIFT
+TRAINING
+VIRTUAL TRAINING
+VCC
+VCSC MOBILE SITE
+WORKSHEETS
+OTHER LINKS
+Virginia Supreme Court
+Virginia General Assembly
+Virginia State Police
+Virginia Compensation Board
+Other Sentencing Commissions
+Contact Us
+VCSC 100 N. Ninth Street Richmond, VA 23219 VCSC Hotline (804)225-4398 Fax (804)786-3934 Email
+Text Us (804)393-9588
+Foia
+Privacy Policy
+Virginia Pretrial Data Project
+Virginia Pretrial Data Dashboard*
+Virginia Pretrial Data Projects
+2024 Pretrial Data Project
+2023 Pretrial Data Project
+2021-2022 Pretrial Data Project
+2019-2020 Pretrial Data Project
+2018 Pretrial Data Project
+2017 Pretrial Data Project
+Virginia Pretrial Supplementary Dataset (All Contact Events)
+* Disclaimer:
+Due to ongoing technical issues related to software licensing, the updated Virginia Pretrial Data Project Dashboard is temporarily unavailable on our agency’s public server. We are working to resolve these issues as quickly as possible. In the meantime, the updated workbook, which includes the dashboard, is available for download at the link below. Please note that the workbook is Tableau-based, so you may need to have Tableau software installed to open and view the dashboard. A free version of Tableau Public is available for download here:
+Link for Data Dashboard
+Please note that you cannot download or extract data directly from the downloaded workbook. We appreciate your patience and understanding as we work to resolve these technical issues. Once they have been addressed, the updated dashboard will be made available again on our agency’s public server.
+Thank you for your continued support and understanding. The completed publicly available data, final report, and appendices, including the data dictionary, for this year’s project remain available on our agency’s website.
+© Copyright 2012 Commonwealth of Virginia. Virginia Criminal Sentencing Commission. All rights reserved.

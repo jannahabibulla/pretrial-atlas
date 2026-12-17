@@ -1,0 +1,52 @@
+# Publishes the site to GitHub Pages (https://jannahabibulla.github.io/pretrial-atlas/)
+# every time code is pushed. The Pages site is plain files with no server, so the
+# server-only parts (uploads, source checks, AI chat, link fetching) are left out.
+name: Publish to GitHub Pages
+
+on:
+  push:
+    branches: [final-submission, main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Remove server-only parts
+        run: rm -rf src/app/api/ask src/app/api/chat src/app/api/ai-status src/app/api/datasets src/app/api/extracted src/app/api/fetch-source src/app/api/monitor "src/app/investigations/[id]"
+      - name: Build plain pages
+        run: npx next build
+        env:
+          PAGES: "1"
+          DEMO_MODE: "1"
+          NEXT_PUBLIC_STATIC_SITE: "1"
+          NEXT_PUBLIC_BASE_PATH: /pretrial-atlas
+      - run: touch out/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: out
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

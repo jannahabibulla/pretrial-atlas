@@ -32,7 +32,7 @@ export function mergeReforms(states: StateLaw[], detailed: ReformEvent[]): Refor
         date: `${r.year}-01-01`,
         year: r.year,
         exactDate: false,
-        title: r.description.split(/[.;:]/)[0].slice(0, 90),
+        title: shortTitle(r.description),
         description: r.description,
         major: false,
         source: null,
@@ -196,3 +196,20 @@ export function beforeAfterMarkdown(r: BeforeAfter, subject: string) {
 }
 
 const signed = (v: number) => `${v >= 0 ? "+" : "−"}${Math.abs(v).toLocaleString(undefined, { maximumFractionDigits: 1 })}`;
+
+// Periods that don't end a clause: "P.A. 101-652", "Rowe v. Raoul", "Sept. 18", "N.J. Const. art. I".
+const NOT_END = /(?:\b(?:v|vs|No|St|Const|art|Art|ch|Ch|Jan|Feb|Mar|Apr|Aug|Sept?|Oct|Nov|Dec|Gov|Sen|Rep)|\b[A-Z])\.$/;
+
+/** First clause of a reform description, cut at a word boundary, for use as a short title. */
+export function shortTitle(description: string, max = 90) {
+  let clause = description;
+  const end = /[.;:](?=\s|$)/g;
+  for (let m = end.exec(description); m; m = end.exec(description)) {
+    if (m[0] === "." && NOT_END.test(description.slice(0, m.index + 1))) continue;
+    clause = description.slice(0, m.index);
+    break;
+  }
+  clause = clause.trim();
+  if (clause.length <= max) return clause;
+  return `${clause.slice(0, clause.lastIndexOf(" ", max - 1)).replace(/[,;:\s]+$/, "")}…`;
+}
